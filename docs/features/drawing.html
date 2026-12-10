@@ -206,9 +206,70 @@
             </p>
         </section>
 
+        <section class="example">
+            <h2>Vectorized text</h2>
+            <p>
+                A vectorized font turns the glyphs of a system font into paths. Assigned to the
+                <code>FontRenderer</code> property, it draws text with outline and shadow through the usual
+                <code>TextOut</code>. Used directly, it adds the text to a path of the canvas, so that it
+                can be transformed, filled with a gradient or combined with other shapes.
+                Add <code>BGRAVectorize</code> and <code>BGRATypewriter</code> to the <code>uses</code> clause.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:text#vectorized --><pre class="code"><code><span class="k">procedure</span> DrawVectorizedText(bmp: TBGRABitmap);
+<span class="k">var</span>
+  renderer: TBGRAVectorizedFontRenderer;
+  font: TBGRAVectorizedFont;
+  ctx: TBGRACanvas2D;
+  grad: IBGRACanvasGradient2D;
+<span class="k">begin</span>
+  <span class="c">// TextOut with a vectorized font: outline and shadow</span>
+  renderer := TBGRAVectorizedFontRenderer.Create;
+  renderer.OutlineVisible := True;
+  renderer.OutlineColor := BGRA(<span class="n">16</span>, <span class="n">80</span>, <span class="n">48</span>);
+  renderer.OutlineWidth := <span class="n">2</span>;
+  renderer.ShadowVisible := True;
+  renderer.ShadowColor := BGRA(<span class="n">0</span>, <span class="n">0</span>, <span class="n">0</span>, <span class="n">110</span>);
+  renderer.ShadowOffset := Point(<span class="n">4</span>, <span class="n">4</span>);
+  renderer.ShadowRadius := <span class="n">4</span>;
+  bmp.FontRenderer := renderer; <span class="c">// now owned by the bitmap</span>
+  bmp.FontName := <span class="s">&#x27;Arial&#x27;</span>;
+  bmp.FontHeight := <span class="n">48</span>;
+  bmp.FontStyle := [fsBold];
+  bmp.TextOut(<span class="n">180</span>, <span class="n">15</span>, <span class="s">&#x27;BGRABitmap&#x27;</span>, BGRA(<span class="n">32</span>, <span class="n">191</span>, <span class="n">107</span>), taCenter);
+
+  <span class="c">// glyph outlines as a path: transformed and filled with a gradient</span>
+  font := TBGRAVectorizedFont.Create;
+  font.Name := <span class="s">&#x27;Arial&#x27;</span>;
+  font.EmHeight := <span class="n">50</span>;
+  font.Style := [fsBold, fsItalic];
+  ctx := bmp.Canvas2D;
+  ctx.save;
+  ctx.translate(<span class="n">180</span>, <span class="n">150</span>);
+  ctx.rotate(-<span class="n">0.15</span>);
+  ctx.beginPath;
+  font.CopyTextPathTo(ctx, <span class="s">&#x27;Vector text&#x27;</span>, <span class="n">0</span>, <span class="n">0</span>, twaMiddle);
+  grad := ctx.createLinearGradient(-<span class="n">150</span>, <span class="n">0</span>, <span class="n">150</span>, <span class="n">0</span>);
+  grad.addColorStop(<span class="n">0</span>, <span class="s">&#x27;#ff6f91&#x27;</span>);
+  grad.addColorStop(<span class="n">1</span>, <span class="s">&#x27;#0050a0&#x27;</span>);
+  ctx.fillStyle(grad);
+  ctx.fill;
+  ctx.restore;
+  font.Free;
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+                <img src="images/text-vectorized.png" width="360" height="220" alt="Text with outline and shadow, and rotated text filled with a gradient">
+            </div>
+            <p class="seeAlso">See also:
+                <a href="../doc/BGRAVectorize.TBGRAVectorizedFontRenderer.html">TBGRAVectorizedFontRenderer</a> and
+                <a href="../doc/BGRAVectorize.TBGRAVectorizedFont.html">TBGRAVectorizedFont</a>.
+            </p>
+        </section>
+
         <p class="sourceNote">
-            The complete program is in
-            <a href="https://github.com/bgrabitmap/bgrabitmap.github.io/blob/master/examples/drawing.lpr">examples/drawing.lpr</a>.
+            The complete programs are in
+            <a href="https://github.com/bgrabitmap/bgrabitmap.github.io/blob/master/examples/drawing.lpr">examples/drawing.lpr</a>
+            and <a href="https://github.com/bgrabitmap/bgrabitmap.github.io/blob/master/examples/text.lpr">examples/text.lpr</a>.
             More examples are in the <a href="https://wiki.freepascal.org/BGRABitmap_tutorial">BGRABitmap tutorial</a>.
         </p>
     </main>
