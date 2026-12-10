@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Advanced drawing with BGRABitmap: antialiased shapes, pen styles and arrows, gradients and an HTML5-like canvas, with code examples.">
+    <title>Advanced drawing - BGRABitmap</title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/features.css">
+</head>
+
+<body class="featureBody">
+    <header>
+        <nav class="navbar fixed-top navbar-expand navbar-light bg-light p-10px">
+            <a class="navbar-brand" href="../index.html">BGRABitmap<small>.</small></a>
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" href="../index.html#linkFeatures">Features</a></li>
+                <li class="nav-item"><a class="nav-link" href="../doc/index.html">Documentation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="featurePage">
+        <h1>Advanced drawing</h1>
+        <p class="lead">
+            Every shape of BGRABitmap is drawn with antialiasing and alpha blending,
+            with floating point coordinates. The examples below draw on a
+            <a href="../doc/BGRABitmap.TBGRABitmap.html">TBGRABitmap</a> created with
+            <code>TBGRABitmap.Create(360, 220, BGRAWhite)</code>; each picture was
+            produced by the code next to it.
+        </p>
+        <p>
+            Add <code>BGRABitmap</code> and <code>BGRABitmapTypes</code> to the <code>uses</code>
+            clause, as well as <code>BGRAGraphics</code> for pen styles,
+            <code>BGRAGradientScanner</code> and <code>BGRACanvas2D</code> when needed.
+            In a Lazarus form, draw the bitmap with <code>bmp.Draw(Canvas, 0, 0)</code>
+            or save it with <code>bmp.SaveToFile('image.png')</code>.
+        </p>
+
+        <section class="example">
+            <h2>Antialiased shapes</h2>
+            <p>
+                Shapes accept a pen color, a pen width and optionally a fill color. Colors have an
+                alpha channel, so overlapping shapes blend together. The join style and line cap
+                apply to lines and outlines.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:drawing#shapes --><pre class="code"><code><span class="k">procedure</span> DrawShapes(bmp: TBGRABitmap);
+<span class="k">begin</span>
+  <span class="c">// rounded rectangle with a 3 pixel border and a semi-transparent fill</span>
+  bmp.RoundRectAntialias(<span class="n">20</span>, <span class="n">20</span>, <span class="n">170</span>, <span class="n">120</span>, <span class="n">20</span>, <span class="n">20</span>,
+    BGRA(<span class="n">32</span>, <span class="n">120</span>, <span class="n">80</span>), <span class="n">3</span>, BGRA(<span class="n">32</span>, <span class="n">191</span>, <span class="n">107</span>, <span class="n">128</span>));
+
+  <span class="c">// ellipse drawn on top, the colors blend thanks to the alpha channel</span>
+  bmp.FillEllipseAntialias(<span class="n">200</span>, <span class="n">90</span>, <span class="n">90</span>, <span class="n">60</span>, BGRA(<span class="n">255</span>, <span class="n">160</span>, <span class="n">0</span>, <span class="n">160</span>));
+  bmp.EllipseAntialias(<span class="n">200</span>, <span class="n">90</span>, <span class="n">90</span>, <span class="n">60</span>, BGRA(<span class="n">200</span>, <span class="n">100</span>, <span class="n">0</span>), <span class="n">2</span>);
+
+  <span class="c">// thick polyline with round joins and caps</span>
+  bmp.JoinStyle := pjsRound;
+  bmp.LineCap := pecRound;
+  bmp.DrawPolyLineAntialias([PointF(<span class="n">40</span>, <span class="n">190</span>), PointF(<span class="n">120</span>, <span class="n">150</span>),
+    PointF(<span class="n">200</span>, <span class="n">195</span>), PointF(<span class="n">320</span>, <span class="n">140</span>)], BGRA(<span class="n">70</span>, <span class="n">70</span>, <span class="n">200</span>), <span class="n">12</span>);
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+                <img src="images/drawing-shapes.png" width="360" height="220" alt="Rounded rectangle, ellipse and thick polyline drawn with antialiasing">
+            </div>
+            <p class="seeAlso">See also:
+                <a href="../doc/BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a> for all drawing functions.
+            </p>
+        </section>
+
+        <section class="example">
+            <h2>Pen styles and arrows</h2>
+            <p>
+                Lines can be dashed with predefined styles or a custom pattern. Arrows can be added
+                at the start and at the end of any polyline, including splines computed
+                from a few points.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:drawing#pens --><pre class="code"><code><span class="k">procedure</span> DrawPens(bmp: TBGRABitmap);
+<span class="k">var</span>
+  y: integer;
+  style: TPenStyle;
+<span class="k">begin</span>
+  <span class="c">// predefined dash styles</span>
+  y := <span class="n">30</span>;
+  <span class="k">for</span> style <span class="k">in</span> [psSolid, psDash, psDot, psDashDot] <span class="k">do</span>
+  <span class="k">begin</span>
+    bmp.PenStyle := style;
+    bmp.DrawLineAntialias(<span class="n">20</span>, y, <span class="n">160</span>, y, BGRA(<span class="n">60</span>, <span class="n">60</span>, <span class="n">60</span>), <span class="n">4</span>);
+    inc(y, <span class="n">30</span>);
+  <span class="k">end</span>;
+
+  <span class="c">// custom dash pattern, expressed in multiples of the pen width</span>
+  bmp.CustomPenStyle := BGRAPenStyle(<span class="n">4</span>, <span class="n">1</span>, <span class="n">1</span>, <span class="n">1</span>);
+  bmp.DrawLineAntialias(<span class="n">20</span>, y, <span class="n">160</span>, y, BGRA(<span class="n">32</span>, <span class="n">191</span>, <span class="n">107</span>), <span class="n">4</span>);
+  bmp.PenStyle := psSolid;
+
+  <span class="c">// arrows at both ends of a curve</span>
+  bmp.ArrowStartAsTriangle(<span class="n">0</span>, True);
+  bmp.ArrowEndAsClassic;
+  bmp.ArrowEndSize := PointF(<span class="n">3</span>, <span class="n">3</span>);
+  bmp.LineCap := pecFlat;
+  bmp.DrawPolyLineAntialias(bmp.ComputeOpenedSpline([PointF(<span class="n">200</span>, <span class="n">190</span>),
+    PointF(<span class="n">220</span>, <span class="n">60</span>), PointF(<span class="n">290</span>, <span class="n">160</span>), PointF(<span class="n">330</span>, <span class="n">30</span>)], ssCrossing),
+    BGRA(<span class="n">200</span>, <span class="n">60</span>, <span class="n">60</span>), <span class="n">5</span>);
+  bmp.ArrowStartAsNone;
+  bmp.ArrowEndAsNone;
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+                <img src="images/drawing-pens.png" width="360" height="220" alt="Solid, dashed and dotted lines, and a curve with arrows">
+            </div>
+            <p class="seeAlso">See also:
+                <a href="../doc/BGRAPen.html">BGRAPen</a> and
+                <a href="../doc/BGRAArrow.TBGRAArrow.html">TBGRAArrow</a>.
+            </p>
+        </section>
+
+        <section class="example">
+            <h2>Gradients and textures</h2>
+            <p>
+                Gradients can fill a rectangle directly, or be used as a texture: any function
+                that accepts an <code>IBGRAScanner</code> can fill a shape with it.
+                Gradients are linear, reflected, diamond, radial or angular, with two or more colors.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:drawing#gradients --><pre class="code"><code><span class="k">procedure</span> DrawGradients(bmp: TBGRABitmap);
+<span class="k">var</span>
+  colors: TBGRAMultiGradient;
+  scanner: TBGRAGradientScanner;
+<span class="k">begin</span>
+  <span class="c">// linear gradient between two colors</span>
+  bmp.GradientFill(<span class="n">10</span>, <span class="n">10</span>, <span class="n">170</span>, <span class="n">105</span>, BGRA(<span class="n">32</span>, <span class="n">191</span>, <span class="n">107</span>), BGRA(<span class="n">0</span>, <span class="n">80</span>, <span class="n">160</span>),
+    gtLinear, PointF(<span class="n">10</span>, <span class="n">10</span>), PointF(<span class="n">170</span>, <span class="n">105</span>), dmSet);
+
+  <span class="c">// radial gradient, from the center to the given radius</span>
+  bmp.GradientFill(<span class="n">190</span>, <span class="n">10</span>, <span class="n">350</span>, <span class="n">105</span>, BGRA(<span class="n">255</span>, <span class="n">230</span>, <span class="n">120</span>), BGRA(<span class="n">200</span>, <span class="n">40</span>, <span class="n">60</span>),
+    gtRadial, PointF(<span class="n">270</span>, <span class="n">57</span>), PointF(<span class="n">350</span>, <span class="n">57</span>), dmSet);
+
+  <span class="c">// gradient with several colors, used as a texture to fill a shape</span>
+  colors := TBGRAMultiGradient.Create([CSSRed, CSSGold, CSSLimeGreen,
+    CSSDodgerBlue, CSSRed], [<span class="n">0</span>, <span class="n">0.25</span>, <span class="n">0.5</span>, <span class="n">0.75</span>, <span class="n">1</span>], True);
+  scanner := TBGRAGradientScanner.Create(colors, gtAngular,
+    PointF(<span class="n">180</span>, <span class="n">162</span>), PointF(<span class="n">260</span>, <span class="n">162</span>));
+  bmp.FillRoundRectAntialias(<span class="n">40</span>, <span class="n">120</span>, <span class="n">320</span>, <span class="n">205</span>, <span class="n">30</span>, <span class="n">30</span>, scanner);
+  scanner.Free;
+  colors.Free;
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+                <img src="images/drawing-gradients.png" width="360" height="220" alt="Linear, radial and angular gradients">
+            </div>
+            <p class="seeAlso">See also:
+                <a href="../doc/BGRAGradientScanner.TBGRAGradientScanner.html">TBGRAGradientScanner</a> and
+                <a href="../doc/BGRAGradientScanner.TBGRAMultiGradient.html">TBGRAMultiGradient</a>.
+            </p>
+        </section>
+
+        <section class="example">
+            <h2>HTML5-like canvas</h2>
+            <p>
+                The <code>Canvas2D</code> property provides the same functions as the canvas of HTML5:
+                paths with lines, arcs and Bézier curves, gradients, shadows and transformations.
+                Code written for a web canvas is easy to port.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:drawing#canvas2d --><pre class="code"><code><span class="k">procedure</span> DrawWithCanvas2D(bmp: TBGRABitmap);
+<span class="k">var</span>
+  ctx: TBGRACanvas2D;
+  grad: IBGRACanvasGradient2D;
+<span class="k">begin</span>
+  ctx := bmp.Canvas2D;
+
+  <span class="c">// heart shape made of Bézier curves</span>
+  ctx.beginPath;
+  ctx.moveTo(<span class="n">180</span>, <span class="n">75</span>);
+  ctx.bezierCurveTo(<span class="n">180</span>, <span class="n">40</span>, <span class="n">120</span>, <span class="n">30</span>, <span class="n">110</span>, <span class="n">75</span>);
+  ctx.bezierCurveTo(<span class="n">100</span>, <span class="n">120</span>, <span class="n">170</span>, <span class="n">160</span>, <span class="n">180</span>, <span class="n">195</span>);
+  ctx.bezierCurveTo(<span class="n">190</span>, <span class="n">160</span>, <span class="n">260</span>, <span class="n">120</span>, <span class="n">250</span>, <span class="n">75</span>);
+  ctx.bezierCurveTo(<span class="n">240</span>, <span class="n">30</span>, <span class="n">180</span>, <span class="n">40</span>, <span class="n">180</span>, <span class="n">75</span>);
+
+  <span class="c">// filled with a gradient and a soft shadow</span>
+  grad := ctx.createLinearGradient(<span class="n">110</span>, <span class="n">40</span>, <span class="n">250</span>, <span class="n">195</span>);
+  grad.addColorStop(<span class="n">0</span>, <span class="s">&#x27;#ff6f91&#x27;</span>);
+  grad.addColorStop(<span class="n">1</span>, <span class="s">&#x27;#c0144c&#x27;</span>);
+  ctx.fillStyle(grad);
+  ctx.shadowColor(<span class="s">&#x27;rgba(0,0,0,0.4)&#x27;</span>);
+  ctx.shadowBlur := <span class="n">12</span>;
+  ctx.shadowOffset := PointF(<span class="n">5</span>, <span class="n">5</span>);
+  ctx.fill;
+
+  <span class="c">// outline without shadow</span>
+  ctx.shadowColor(<span class="s">&#x27;transparent&#x27;</span>);
+  ctx.strokeStyle(<span class="s">&#x27;#7a0026&#x27;</span>);
+  ctx.lineWidth := <span class="n">3</span>;
+  ctx.stroke;
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+                <img src="images/drawing-canvas2d.png" width="360" height="220" alt="Heart shape with a gradient and a shadow">
+            </div>
+            <p class="seeAlso">See also:
+                <a href="../doc/BGRACanvas2D.TBGRACanvas2D.html">TBGRACanvas2D</a> and
+                <a href="../doc/BGRAPath.TBGRAPath.html">TBGRAPath</a>.
+            </p>
+        </section>
+
+        <p class="sourceNote">
+            The complete program is in
+            <a href="https://github.com/bgrabitmap/bgrabitmap.github.io/blob/master/examples/drawing.lpr">examples/drawing.lpr</a>.
+            More examples are in the <a href="https://wiki.freepascal.org/BGRABitmap_tutorial">BGRABitmap tutorial</a>.
+        </p>
+    </main>
+
+    <footer class="footer">
+        <div class="boxTextFooter">
+            <p>Made by the <a href="https://github.com/bgrabitmap" target="_blank" rel="noopener">BGRABitmap Team</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>
