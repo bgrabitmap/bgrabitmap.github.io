@@ -260,6 +260,21 @@ a.botonGetStarted:hover {
     color: #02d2b5;
 }
 
+/* the link of a card covers the whole card */
+.cardFeatures {
+    position: relative;
+    cursor: pointer;
+}
+
+.cardFeatures a::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+
 .cardFeatures:hover {
     transform: scale(0.9, 0.9);
 }
