@@ -3,6 +3,7 @@
     --sand: #f4ead5;
     --sand-dark: #eadcbd;
     --sand-light: #fbf6ea;
+    --text-muted: #5f5445;
 }
 
 body {
@@ -150,7 +151,7 @@ header {
 
 .boxHeader .textosHeader p {
     width: 65%;
-    color: #9c9c9c;
+    color: var(--text-muted);
     font-size: 14px;
 }
 
@@ -311,7 +312,7 @@ a.botonGetStarted:hover {
 
 .cardFeatures p {
     font-size: 12px;
-    color: #9c9c9c;
+    color: var(--text-muted);
 }
 
 
@@ -346,7 +347,7 @@ a.botonGetStarted:hover {
 .callToActions .contenido ul li {
     list-style: none;
     margin-bottom: 12px;
-    color: #9c9c9c;
+    color: var(--text-muted);
     font-size: 14px;
 }
 
@@ -364,7 +365,7 @@ a.botonGetStarted:hover {
 .contenido p {
     margin-bottom: 40px;
     width: 80%;
-    color: #9c9c9c;
+    color: var(--text-muted);
 }
 
 .boxCardCallToActions {
@@ -469,7 +470,7 @@ a.botonGetStarted:hover {
 .contenidoAbout p {
     margin-bottom: 10px;
     width: 80%;
-    color: #9c9c9c;
+    color: var(--text-muted);
 }
 
 
@@ -491,7 +492,7 @@ a.botonGetStarted:hover {
     width: 60%;
     margin: 15px auto;
     font-style: italic;
-    color: #9c9c9c;
+    color: var(--text-muted);
 }
 
 .carousel-indicators li {
@@ -578,7 +579,7 @@ a.botonGetStarted:hover {
 
 .boxTextFooter p {
     margin-bottom: 0;
-    color: #666666;
+    color: var(--text-muted);
 }
 
 .boxTextFooter p a {
