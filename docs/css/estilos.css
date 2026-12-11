@@ -271,7 +271,7 @@ a.botonGetStarted:hover {
 }
 
 .cardFeatures a {
-    color: #02d2b5;
+    color: #00695c;
 }
 
 /* the link of a card covers the whole card */
@@ -294,7 +294,7 @@ a.botonGetStarted:hover {
 }
 
 .cardFeatures span {
-    background: #00d2b5;
+    background: #00796b;
     color: #fff;
     width: 35px;
     height: 35px;
