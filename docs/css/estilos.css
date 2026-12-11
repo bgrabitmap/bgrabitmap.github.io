@@ -1,3 +1,15 @@
+/* Sand palette */
+:root {
+    --sand: #f4ead5;
+    --sand-dark: #eadcbd;
+    --sand-light: #fbf6ea;
+    --text-muted: #5f5445;
+}
+
+body {
+    background-color: var(--sand);
+}
+
 *,
  ::after,
  ::before {
@@ -109,7 +121,7 @@ header {
     height: 700px;
     width: 100%;
     position: relative;
-    background-color: #fff;
+    background-color: var(--sand);
     padding-top: 55px;
 }
 
@@ -139,7 +151,7 @@ header {
 
 .boxHeader .textosHeader p {
     width: 65%;
-    color: #9c9c9c;
+    color: var(--text-muted);
     font-size: 14px;
 }
 
@@ -176,6 +188,8 @@ a.botonGetStarted:hover {
     transform: translateX(0);
     opacity: 1;
     animation: animacion1 1s ease-out;
+    border-radius: 16px;
+    box-shadow: 0 6px 24px rgba(120, 90, 40, 0.18);
 }
 
 @keyframes animacion1 {
@@ -220,7 +234,7 @@ a.botonGetStarted:hover {
 }
 
 .bg-light {
-    background-color: #ffffff!important;
+    background-color: var(--sand)!important;
 }
 
 
@@ -228,7 +242,7 @@ a.botonGetStarted:hover {
 
 .boxFeatures {
     padding: 50px;
-    background-color: #f6f6f6;
+    background-color: var(--sand-dark);
     min-height: 80vh;
 }
 
@@ -244,7 +258,7 @@ a.botonGetStarted:hover {
 }
 
 .cardFeatures {
-    background: #ffffff;
+    background: var(--sand-light);
     width: 30%;
     border-radius: 3px;
     padding: 1.25rem;
@@ -298,7 +312,7 @@ a.botonGetStarted:hover {
 
 .cardFeatures p {
     font-size: 12px;
-    color: #9c9c9c;
+    color: var(--text-muted);
 }
 
 
@@ -306,7 +320,7 @@ a.botonGetStarted:hover {
 
 .boxCallToActions {
     padding-top: 50px;
-    background-color: #fff;
+    background-color: var(--sand);
     overflow: hidden;
     position: relative;
     min-height: 80vh;
@@ -333,7 +347,7 @@ a.botonGetStarted:hover {
 .callToActions .contenido ul li {
     list-style: none;
     margin-bottom: 12px;
-    color: #9c9c9c;
+    color: var(--text-muted);
     font-size: 14px;
 }
 
@@ -351,11 +365,11 @@ a.botonGetStarted:hover {
 .contenido p {
     margin-bottom: 40px;
     width: 80%;
-    color: #9c9c9c;
+    color: var(--text-muted);
 }
 
 .boxCardCallToActions {
-    background: #ffffff;
+    background: var(--sand-light);
     width: 38%;
     border-radius: 3px;
     padding: 1.25rem;
@@ -417,7 +431,7 @@ a.botonGetStarted:hover {
 
 .boxAbout {
     padding: 50px;
-    background-color: #f6f6f6;
+    background-color: var(--sand-dark);
     min-height: 80vh;
 }
 
@@ -456,7 +470,7 @@ a.botonGetStarted:hover {
 .contenidoAbout p {
     margin-bottom: 10px;
     width: 80%;
-    color: #9c9c9c;
+    color: var(--text-muted);
 }
 
 
@@ -478,7 +492,7 @@ a.botonGetStarted:hover {
     width: 60%;
     margin: 15px auto;
     font-style: italic;
-    color: #9c9c9c;
+    color: var(--text-muted);
 }
 
 .carousel-indicators li {
@@ -496,7 +510,7 @@ a.botonGetStarted:hover {
 }
 
 .carousel-item {
-    background-color: white;
+    background-color: var(--sand-light);
 }
 
 .carousel-item img {
@@ -510,12 +524,12 @@ a.botonGetStarted:hover {
 
 .boxContacto {
     padding: 50px;
-    background-color: #f6f6f6;
+    background-color: var(--sand-dark);
     min-height: 80vh;
 }
 
 .contacto {
-    background: white;
+    background: var(--sand-light);
     padding: 50px 40px;
     width: 80%;
     margin-top: 30px;
@@ -553,7 +567,7 @@ a.botonGetStarted:hover {
 /*  ESTILOS FOOTER*/
 
 .footer {
-    background: white;
+    background: var(--sand);
     padding: 25px;
 }
 
@@ -565,7 +579,7 @@ a.botonGetStarted:hover {
 
 .boxTextFooter p {
     margin-bottom: 0;
-    color: #666666;
+    color: var(--text-muted);
 }
 
 .boxTextFooter p a {
@@ -717,7 +731,7 @@ a.botonGetStarted:hover {
     }
     /* ESTILOS CONTACTO */
     .contacto {
-        background: white;
+        background: var(--sand-light);
         width: 90%;
         margin: 30px auto 0 auto;
     }

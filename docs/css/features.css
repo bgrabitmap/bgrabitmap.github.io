@@ -40,7 +40,7 @@
 .example {
     margin-top: 40px;
     padding-top: 20px;
-    border-top: 1px solid #e6e6e6;
+    border-top: 1px solid #e0d0ad;
 }
 
 .exampleBody {
@@ -54,7 +54,7 @@
     flex: 0 0 auto;
     max-width: 100%;
     height: auto;
-    border: 1px solid #e6e6e6;
+    border: 1px solid #e0d0ad;
     border-radius: 6px;
 }
 
@@ -63,7 +63,7 @@ pre.code {
     min-width: 0;
     margin: 0;
     padding: 14px 16px;
-    background-color: #f6f6f6;
+    background-color: var(--sand-light);
     border-left: 4px solid #20bf6b;
     border-radius: 4px;
     font-size: 13px;
