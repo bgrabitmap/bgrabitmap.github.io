@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vectorial shapes with BGRABitmap: drawing SVG at any size, building and saving SVG files, and paths from SVG data, with code examples.">
+    <title>Vectorial shapes - BGRABitmap</title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/features.css">
+</head>
+
+<body class="featureBody">
+    <header>
+        <nav class="navbar fixed-top navbar-expand navbar-light bg-light p-10px">
+            <a class="navbar-brand" href="../index.html">BGRABitmap<small>.</small></a>
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" href="../index.html#linkFeatures">Features</a></li>
+                <li class="nav-item"><a class="nav-link" href="../doc/index.html">Documentation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="featurePage">
+        <h1>Vectorial shapes</h1>
+        <p class="lead">
+            Vector graphics are described by shapes rather than pixels, so they stay sharp at any size.
+            BGRABitmap reads, draws, edits and writes SVG files with
+            <a href="../doc/BGRASVG.TBGRASVG.html">TBGRASVG</a>, and its paths understand the SVG path syntax.
+        </p>
+        <p>
+            Add <code>BGRABitmap</code>, <code>BGRABitmapTypes</code> and <code>BGRASVG</code> to the
+            <code>uses</code> clause, as well as <code>BGRASVGShapes</code>, <code>BGRASVGType</code> and
+            <code>BGRAUnits</code> to build an SVG, or <code>BGRAPath</code> and <code>BGRATransform</code> for paths.
+            The examples below draw on a <code>TBGRABitmap</code> of 360&times;220 pixels, passed as <code>bmp</code>.
+        </p>
+
+        <section class="example">
+            <h2>Drawing SVG at any size</h2>
+            <p>
+                An SVG can be loaded from a file, a stream or a string, and drawn on the <code>Canvas2D</code> of a
+                bitmap at its own size with <code>Draw</code>, or fitted in a rectangle with <code>StretchDraw</code>.
+                Gradients, strokes, transformations, groups and CSS styles are supported.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:vector#svg --><pre class="code"><code><span class="k">const</span>
+  BadgeSvg =
+    <span class="s">&#x27;&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 100 100&quot;&gt;&#x27;</span> +
+    <span class="s">&#x27;  &lt;defs&gt;&#x27;</span> +
+    <span class="s">&#x27;    &lt;linearGradient id=&quot;g&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;0&quot; y2=&quot;1&quot;&gt;&#x27;</span> +
+    <span class="s">&#x27;      &lt;stop offset=&quot;0&quot; stop-color=&quot;#7be0a8&quot;/&gt;&#x27;</span> +
+    <span class="s">&#x27;      &lt;stop offset=&quot;1&quot; stop-color=&quot;#1a9e58&quot;/&gt;&#x27;</span> +
+    <span class="s">&#x27;    &lt;/linearGradient&gt;&#x27;</span> +
+    <span class="s">&#x27;  &lt;/defs&gt;&#x27;</span> +
+    <span class="s">&#x27;  &lt;circle cx=&quot;50&quot; cy=&quot;50&quot; r=&quot;45&quot; fill=&quot;url(#g)&quot;&#x27;</span> +
+    <span class="s">&#x27;          stroke=&quot;#105030&quot; stroke-width=&quot;3&quot;/&gt;&#x27;</span> +
+    <span class="s">&#x27;  &lt;path d=&quot;M30 52 L45 67 L72 36&quot; fill=&quot;none&quot; stroke=&quot;white&quot;&#x27;</span> +
+    <span class="s">&#x27;        stroke-width=&quot;9&quot; stroke-linecap=&quot;round&quot;&#x27;</span> +
+    <span class="s">&#x27;        stroke-linejoin=&quot;round&quot;/&gt;&#x27;</span> +
+    <span class="s">&#x27;&lt;/svg&gt;&#x27;</span>;
+
+<span class="k">procedure</span> DrawSvg(bmp: TBGRABitmap);
+<span class="k">var</span>
+  svg: TBGRASVG;
+<span class="k">begin</span>
+  svg := TBGRASVG.CreateFromString(BadgeSvg);
+  <span class="c">// the same picture at three sizes, always sharp</span>
+  svg.StretchDraw(bmp.Canvas2D, <span class="n">20</span>, <span class="n">150</span>, <span class="n">50</span>, <span class="n">50</span>);
+  svg.StretchDraw(bmp.Canvas2D, <span class="n">90</span>, <span class="n">110</span>, <span class="n">90</span>, <span class="n">90</span>);
+  svg.StretchDraw(bmp.Canvas2D, <span class="n">195</span>, <span class="n">35</span>, <span class="n">165</span>, <span class="n">165</span>);
+  svg.Free;
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+                <img src="images/vector-svg.png" width="360" height="220" alt="The same SVG badge drawn at three sizes">
+            </div>
+            <p class="seeAlso">See also:
+                <a href="../doc/BGRASVG.TBGRASVG.html">TBGRASVG</a>, and
+                <a href="https://github.com/bgrabitmap/bgracontrols">BGRAControls</a> for SVG images and buttons in forms.
+            </p>
+        </section>
+
+        <section class="example">
+            <h2>Building and saving SVG</h2>
+            <p>
+                The <code>Content</code> of an SVG gives access to its elements: append shapes, set their colors,
+                stroke and transformation, then draw the result or save it as a standard SVG file that other
+                programs can open.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:vector#build --><pre class="code"><code><span class="k">procedure</span> BuildSvg(bmp: TBGRABitmap; AFileName: string);
+<span class="k">var</span>
+  svg: TBGRASVG;
+  i: integer;
+  petal: TSVGEllipse;
+<span class="k">begin</span>
+  svg := TBGRASVG.Create(<span class="n">200</span>, <span class="n">200</span>, cuPixel);
+  <span class="c">// a flower made of rotated ellipses</span>
+  <span class="k">for</span> i := <span class="n">0</span> <span class="k">to</span> <span class="n">7</span> <span class="k">do</span>
+  <span class="k">begin</span>
+    petal := svg.Content.AppendEllipse(<span class="n">0</span>, -<span class="n">45</span>, <span class="n">22</span>, <span class="n">45</span>);
+    petal.fillColor := BGRA(<span class="n">255</span>, <span class="n">120</span> + i * <span class="n">15</span>, <span class="n">60</span>, <span class="n">200</span>);
+    petal.strokeColor := BGRA(<span class="n">160</span>, <span class="n">60</span>, <span class="n">20</span>);
+    petal.strokeWidth := FloatWithCSSUnit(<span class="n">2</span>, cuCustom);
+    petal.matrix[cuCustom] := AffineMatrixTranslation(<span class="n">100</span>, <span class="n">100</span>) *
+      AffineMatrixRotationDeg(i * <span class="n">45</span>);
+  <span class="k">end</span>;
+  svg.Content.AppendCircle(<span class="n">100</span>, <span class="n">100</span>, <span class="n">22</span>).fillColor := BGRA(<span class="n">110</span>, <span class="n">70</span>, <span class="n">30</span>);
+
+  svg.StretchDraw(bmp.Canvas2D, <span class="n">80</span>, <span class="n">10</span>, <span class="n">200</span>, <span class="n">200</span>);
+  svg.SaveToFile(AFileName); <span class="c">// a standard SVG file</span>
+  svg.Free;
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+                <img src="images/vector-build.png" width="360" height="220" alt="Flower made of eight rotated semi-transparent ellipses">
+            </div>
+            <p class="seeAlso">See also:
+                <a href="../doc/BGRASVGShapes.TSVGContent.html">TSVGContent</a> and
+                <a href="../doc/BGRASVGType.TSVGElement.html">TSVGElement</a>.
+            </p>
+        </section>
+
+        <section class="example">
+            <h2>Paths from SVG data</h2>
+            <p>
+                A <a href="../doc/BGRAPath.TBGRAPath.html">TBGRAPath</a> can be created from the data of an SVG path,
+                with lines, Bézier curves and arcs. It is defined once and drawn as many times as needed, here with a
+                different matrix each time to move, scale and rotate it.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:vector#path --><pre class="code"><code><span class="k">procedure</span> DrawSvgPath(bmp: TBGRABitmap);
+<span class="k">const</span>
+  <span class="c">// a heart, as in the &quot;d&quot; attribute of an SVG path</span>
+  HeartData = <span class="s">&#x27;M 0,-15 C 0,-30 -25,-30 -25,-10 C -25,5 -10,15 0,25 &#x27;</span> +
+              <span class="s">&#x27;C 10,15 25,5 25,-10 C 25,-30 0,-30 0,-15 Z&#x27;</span>;
+<span class="k">var</span>
+  path: TBGRAPath;
+  i: integer;
+<span class="k">begin</span>
+  path := TBGRAPath.Create(HeartData);
+  <span class="k">for</span> i := <span class="n">0</span> <span class="k">to</span> <span class="n">4</span> <span class="k">do</span>
+    bmp.DrawPath(path,
+      AffineMatrixTranslation(<span class="n">35</span> + i * <span class="n">68</span>, <span class="n">110</span>) *
+      AffineMatrixScale(<span class="n">0.7</span> + i * <span class="n">0.2</span>, <span class="n">0.7</span> + i * <span class="n">0.2</span>) *
+      AffineMatrixRotationDeg(i * <span class="n">10</span> - <span class="n">20</span>),
+      BGRA(<span class="n">120</span>, <span class="n">0</span>, <span class="n">40</span>), <span class="n">2</span>, BGRA(<span class="n">255</span>, <span class="n">60</span> + i * <span class="n">30</span>, <span class="n">120</span>, <span class="n">220</span>));
+  path.Free;
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+                <img src="images/vector-path.png" width="360" height="220" alt="Five hearts of increasing size drawn from the same path">
+            </div>
+            <p class="seeAlso">See also:
+                <a href="../doc/BGRATransform.html">BGRATransform</a> for affine matrices, and the
+                <a href="drawing.html">advanced drawing</a> page for the HTML5-like canvas.
+            </p>
+        </section>
+
+        <p class="sourceNote">
+            The complete program is in
+            <a href="https://github.com/bgrabitmap/bgrabitmap.github.io/blob/master/examples/vector.lpr">examples/vector.lpr</a>.
+            The <a href="https://github.com/bgrabitmap/lazpaint">LazPaint</a> image editor uses these features
+            for its vector layers and SVG import.
+        </p>
+    </main>
+
+    <footer class="footer">
+        <div class="boxTextFooter">
+            <p>Made by the <a href="https://github.com/bgrabitmap" target="_blank" rel="noopener">BGRABitmap Team</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>
