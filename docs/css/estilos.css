@@ -1,3 +1,14 @@
+/* Sand palette */
+:root {
+    --sand: #f4ead5;
+    --sand-dark: #eadcbd;
+    --sand-light: #fbf6ea;
+}
+
+body {
+    background-color: var(--sand);
+}
+
 *,
  ::after,
  ::before {
@@ -109,7 +120,7 @@ header {
     height: 700px;
     width: 100%;
     position: relative;
-    background-color: #fff;
+    background-color: var(--sand);
     padding-top: 55px;
 }
 
@@ -176,6 +187,8 @@ a.botonGetStarted:hover {
     transform: translateX(0);
     opacity: 1;
     animation: animacion1 1s ease-out;
+    border-radius: 16px;
+    box-shadow: 0 6px 24px rgba(120, 90, 40, 0.18);
 }
 
 @keyframes animacion1 {
@@ -220,7 +233,7 @@ a.botonGetStarted:hover {
 }
 
 .bg-light {
-    background-color: #ffffff!important;
+    background-color: var(--sand)!important;
 }
 
 
@@ -228,7 +241,7 @@ a.botonGetStarted:hover {
 
 .boxFeatures {
     padding: 50px;
-    background-color: #f6f6f6;
+    background-color: var(--sand-dark);
     min-height: 80vh;
 }
 
@@ -244,7 +257,7 @@ a.botonGetStarted:hover {
 }
 
 .cardFeatures {
-    background: #ffffff;
+    background: var(--sand-light);
     width: 30%;
     border-radius: 3px;
     padding: 1.25rem;
@@ -306,7 +319,7 @@ a.botonGetStarted:hover {
 
 .boxCallToActions {
     padding-top: 50px;
-    background-color: #fff;
+    background-color: var(--sand);
     overflow: hidden;
     position: relative;
     min-height: 80vh;
@@ -355,7 +368,7 @@ a.botonGetStarted:hover {
 }
 
 .boxCardCallToActions {
-    background: #ffffff;
+    background: var(--sand-light);
     width: 38%;
     border-radius: 3px;
     padding: 1.25rem;
@@ -417,7 +430,7 @@ a.botonGetStarted:hover {
 
 .boxAbout {
     padding: 50px;
-    background-color: #f6f6f6;
+    background-color: var(--sand-dark);
     min-height: 80vh;
 }
 
@@ -496,7 +509,7 @@ a.botonGetStarted:hover {
 }
 
 .carousel-item {
-    background-color: white;
+    background-color: var(--sand-light);
 }
 
 .carousel-item img {
@@ -510,12 +523,12 @@ a.botonGetStarted:hover {
 
 .boxContacto {
     padding: 50px;
-    background-color: #f6f6f6;
+    background-color: var(--sand-dark);
     min-height: 80vh;
 }
 
 .contacto {
-    background: white;
+    background: var(--sand-light);
     padding: 50px 40px;
     width: 80%;
     margin-top: 30px;
@@ -553,7 +566,7 @@ a.botonGetStarted:hover {
 /*  ESTILOS FOOTER*/
 
 .footer {
-    background: white;
+    background: var(--sand);
     padding: 25px;
 }
 
@@ -717,7 +730,7 @@ a.botonGetStarted:hover {
     }
     /* ESTILOS CONTACTO */
     .contacto {
-        background: white;
+        background: var(--sand-light);
         width: 90%;
         margin: 30px auto 0 auto;
     }
