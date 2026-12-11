@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Layers with BGRABitmap: stacking bitmaps with opacity and offsets, blend modes, vector layers and layered file formats, with code examples.">
+    <title>Layers - BGRABitmap</title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/features.css">
+</head>
+
+<body class="featureBody">
+    <header>
+        <nav class="navbar fixed-top navbar-expand navbar-light bg-light p-10px">
+            <a class="navbar-brand" href="../index.html">BGRABitmap<small>.</small></a>
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" href="../index.html#linkFeatures">Features</a></li>
+                <li class="nav-item"><a class="nav-link" href="../doc/index.html">Documentation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="featurePage">
+        <h1>Layers</h1>
+        <p class="lead">
+            A <a href="../doc/BGRALayers.TBGRALayeredBitmap.html">TBGRALayeredBitmap</a> holds a stack of
+            layers, each with its opacity, blend mode, offset and visibility. It can be drawn on a bitmap or a
+            canvas, flattened into a single image, and saved in layered file formats.
+        </p>
+        <p>
+            Add <code>BGRABitmap</code>, <code>BGRABitmapTypes</code> and <code>BGRALayers</code> to the
+            <code>uses</code> clause. The examples below draw on a <code>TBGRABitmap</code> of 360&times;220
+            pixels, passed as <code>bmp</code>.
+        </p>
+
+        <section class="example">
+            <h2>Stacking layers</h2>
+            <p>
+                Layers are added from bottom to top. With <code>AddOwnedLayer</code>, the layered bitmap
+                becomes the owner of the bitmap and frees it; <code>AddLayer</code> makes a copy instead.
+                A layer can be smaller than the image and placed with an offset.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:layers#stack --><pre class="code"><code><span class="k">procedure</span> DrawLayerStack(bmp: TBGRABitmap);
+<span class="k">var</span>
+  image: TBGRALayeredBitmap;
+  background, shapes, stamp: TBGRABitmap;
+<span class="k">begin</span>
+  image := TBGRALayeredBitmap.Create(bmp.Width, bmp.Height);
+
+  <span class="c">// bottom layer: a vertical gradient</span>
+  background := TBGRABitmap.Create(bmp.Width, bmp.Height);
+  background.GradientFill(<span class="n">0</span>, <span class="n">0</span>, bmp.Width, bmp.Height, BGRA(<span class="n">220</span>, <span class="n">240</span>, <span class="n">255</span>),
+    BGRA(<span class="n">120</span>, <span class="n">180</span>, <span class="n">230</span>), gtLinear, PointF(<span class="n">0</span>, <span class="n">0</span>), PointF(<span class="n">0</span>, bmp.Height), dmSet);
+  image.AddOwnedLayer(background);
+
+  <span class="c">// second layer: shapes on a transparent background, half opaque</span>
+  shapes := TBGRABitmap.Create(bmp.Width, bmp.Height);
+  shapes.FillEllipseAntialias(<span class="n">120</span>, <span class="n">110</span>, <span class="n">80</span>, <span class="n">80</span>, BGRA(<span class="n">32</span>, <span class="n">191</span>, <span class="n">107</span>));
+  shapes.FillRoundRectAntialias(<span class="n">160</span>, <span class="n">50</span>, <span class="n">320</span>, <span class="n">170</span>, <span class="n">20</span>, <span class="n">20</span>, BGRA(<span class="n">255</span>, <span class="n">160</span>, <span class="n">0</span>));
+  image.AddOwnedLayer(shapes, <span class="n">160</span>);
+
+  <span class="c">// third layer: a smaller bitmap, placed with an offset</span>
+  stamp := TBGRABitmap.Create(<span class="n">80</span>, <span class="n">80</span>);
+  stamp.FillPolyAntialias([PointF(<span class="n">40</span>, <span class="n">0</span>), PointF(<span class="n">80</span>, <span class="n">80</span>), PointF(<span class="n">0</span>, <span class="n">80</span>)],
+    BGRA(<span class="n">192</span>, <span class="n">20</span>, <span class="n">76</span>));
+  image.AddOwnedLayer(stamp, Point(<span class="n">250</span>, <span class="n">120</span>));
+
+  <span class="c">// flatten all layers onto the destination bitmap</span>
+  image.Draw(bmp, <span class="n">0</span>, <span class="n">0</span>);
+  image.Free;
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+                <img src="images/layers-stack.png" width="360" height="220" alt="Gradient background, semi-transparent shapes and a triangle stacked as layers">
+            </div>
+            <p class="seeAlso">See also: <code>ComputeFlatImage</code> to get the result as a new bitmap, and the
+                <code>LayerOpacity</code>, <code>LayerOffset</code> and <code>LayerVisible</code> properties to change a layer afterwards.
+            </p>
+        </section>
+
+        <section class="example">
+            <h2>Blend modes</h2>
+            <p>
+                A blend mode defines how a layer combines with the layers below it, as in image editors.
+                From left to right: multiply, screen, overlay and difference, each applied to a red and a green
+                circle over the same gradient. About thirty modes are available, from lighten and darken to
+                color dodge, soft light and exclusion.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:layers#blend --><pre class="code"><code><span class="k">procedure</span> DrawBlendModes(bmp: TBGRABitmap);
+<span class="k">const</span>
+  Modes: <span class="k">array</span>[<span class="n">0</span>..<span class="n">3</span>] <span class="k">of</span> TBlendOperation =
+    (boMultiply, boScreen, boOverlay, boDifference);
+<span class="k">var</span>
+  image: TBGRALayeredBitmap;
+  background, circles: TBGRABitmap;
+  i: integer;
+<span class="k">begin</span>
+  image := TBGRALayeredBitmap.Create(bmp.Width, bmp.Height);
+
+  background := TBGRABitmap.Create(bmp.Width, bmp.Height);
+  background.GradientFill(<span class="n">0</span>, <span class="n">0</span>, bmp.Width, bmp.Height, BGRA(<span class="n">255</span>, <span class="n">220</span>, <span class="n">80</span>),
+    BGRA(<span class="n">40</span>, <span class="n">80</span>, <span class="n">160</span>), gtLinear, PointF(<span class="n">0</span>, <span class="n">0</span>), PointF(bmp.Width, <span class="n">0</span>), dmSet);
+  image.AddOwnedLayer(background);
+
+  <span class="c">// one layer per blend mode, each with the same circles</span>
+  <span class="k">for</span> i := <span class="n">0</span> <span class="k">to</span> High(Modes) <span class="k">do</span>
+  <span class="k">begin</span>
+    circles := TBGRABitmap.Create(<span class="n">80</span>, <span class="n">200</span>);
+    circles.FillEllipseAntialias(<span class="n">40</span>, <span class="n">50</span>, <span class="n">35</span>, <span class="n">35</span>, BGRA(<span class="n">230</span>, <span class="n">60</span>, <span class="n">60</span>));
+    circles.FillEllipseAntialias(<span class="n">40</span>, <span class="n">150</span>, <span class="n">35</span>, <span class="n">35</span>, BGRA(<span class="n">60</span>, <span class="n">200</span>, <span class="n">120</span>));
+    image.AddOwnedLayer(circles, Point(<span class="n">10</span> + i * <span class="n">88</span>, <span class="n">10</span>), Modes[i]);
+  <span class="k">end</span>;
+
+  image.Draw(bmp, <span class="n">0</span>, <span class="n">0</span>);
+  image.Free;
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+                <img src="images/layers-blend.png" width="360" height="220" alt="Red and green circles blended with multiply, screen, overlay and difference">
+            </div>
+            <p class="seeAlso">See also:
+                <a href="../doc/BGRABitmapTypes.html#TBlendOperation">TBlendOperation</a> for the list of blend modes.
+            </p>
+        </section>
+
+        <section class="example">
+            <h2>Vector layers</h2>
+            <p>
+                A layer can be rendered from an <em>original</em>: an object that describes its content, such as
+                a gradient, a set of vector shapes or an image with a transformation. The original stays
+                editable and the layer is rendered again at any resolution, without loss.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:layers#originals --><pre class="code"><code><span class="k">procedure</span> DrawVectorLayers(bmp: TBGRABitmap);
+<span class="k">var</span>
+  image: TBGRALayeredBitmap;
+  gradient: TBGRALayerGradientOriginal;
+  layer: integer;
+<span class="k">begin</span>
+  image := TBGRALayeredBitmap.Create(bmp.Width, bmp.Height);
+
+  <span class="c">// a gradient described by its parameters rather than its pixels</span>
+  gradient := TBGRALayerGradientOriginal.Create;
+  gradient.GradientType := gtRadial;
+  gradient.StartColor := BGRA(<span class="n">255</span>, <span class="n">255</span>, <span class="n">255</span>);
+  gradient.EndColor := BGRA(<span class="n">32</span>, <span class="n">191</span>, <span class="n">107</span>);
+  gradient.Origin := PointF(<span class="n">0</span>, <span class="n">0</span>);
+  gradient.XAxis := PointF(<span class="n">120</span>, <span class="n">0</span>);
+  gradient.YAxis := PointF(<span class="n">0</span>, <span class="n">60</span>);
+
+  <span class="c">// the layer is rendered from the original, here moved and rotated</span>
+  layer := image.AddLayerFromOwnedOriginal(gradient,
+    AffineMatrixTranslation(<span class="n">180</span>, <span class="n">110</span>) * AffineMatrixRotationDeg(-<span class="n">20</span>));
+
+  <span class="c">// the original stays editable: change it and render the layer again</span>
+  gradient.EndColor := BGRA(<span class="n">0</span>, <span class="n">80</span>, <span class="n">160</span>);
+  image.RenderLayerFromOriginal(layer);
+
+  image.Draw(bmp, <span class="n">0</span>, <span class="n">0</span>);
+  image.Free;
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+                <img src="images/layers-originals.png" width="360" height="220" alt="Rotated elliptic radial gradient rendered from an original">
+            </div>
+            <p class="seeAlso">See also:
+                <a href="../doc/BGRALayerOriginal.TBGRALayerCustomOriginal.html">TBGRALayerCustomOriginal</a> and
+                <a href="../doc/BGRAGradientOriginal.TBGRALayerGradientOriginal.html">TBGRALayerGradientOriginal</a>.
+            </p>
+        </section>
+
+        <section class="example">
+            <h2>Layered files</h2>
+            <p>
+                Layered images can be saved and loaded with their layers, names, opacities and blend modes.
+                OpenRaster, LazPaint, PhoXo and layered SVG files can be read and written; Paint.NET files can be read.
+                The <a href="https://github.com/bgrabitmap/lazpaint">LazPaint</a> image editor is built on these layers.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:layers#files --><pre class="code"><code><span class="k">procedure</span> SaveAndLoad(AFileName: string);
+<span class="k">var</span>
+  image: TBGRALayeredBitmap;
+  layer: TBGRABitmap;
+<span class="k">begin</span>
+  <span class="c">// the format depends on the extension: register the ones you need,</span>
+  <span class="c">// here OpenRaster (.ora); also LazPaint (.lzp), Paint.NET (.pdn), PhoXo, SVG</span>
+  RegisterOpenRasterFormat;
+
+  image := TBGRALayeredBitmap.Create(<span class="n">100</span>, <span class="n">100</span>);
+  layer := TBGRABitmap.Create(<span class="n">100</span>, <span class="n">100</span>, BGRA(<span class="n">32</span>, <span class="n">191</span>, <span class="n">107</span>));
+  image.AddOwnedLayer(layer, boMultiply, <span class="n">128</span>);
+  image.LayerName[<span class="n">0</span>] := <span class="s">&#x27;Green&#x27;</span>;
+
+  image.SaveToFile(AFileName);
+  image.Free;
+
+  image := TBGRALayeredBitmap.Create;
+  image.LoadFromFile(AFileName);
+  Assert(image.NbLayers = <span class="n">1</span>);
+  Assert(image.LayerName[<span class="n">0</span>] = <span class="s">&#x27;Green&#x27;</span>);
+  Assert(image.BlendOperation[<span class="n">0</span>] = boMultiply);
+  image.Free;
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+            </div>
+            <p class="seeAlso">See also:
+                <a href="../doc/BGRAOpenRaster.html">BGRAOpenRaster</a>.
+            </p>
+        </section>
+
+        <p class="sourceNote">
+            The complete program is in
+            <a href="https://github.com/bgrabitmap/bgrabitmap.github.io/blob/master/examples/layers.lpr">examples/layers.lpr</a>.
+        </p>
+    </main>
+
+    <footer class="footer">
+        <div class="boxTextFooter">
+            <p>Made by the <a href="https://github.com/bgrabitmap" target="_blank" rel="noopener">BGRABitmap Team</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>
