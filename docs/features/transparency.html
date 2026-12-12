@@ -79,12 +79,16 @@
             <p>
                 A mask is a grayscale image applied to the alpha channel: white keeps the pixels, black makes them
                 transparent and gray values are in between. Here a radial gradient makes a picture fade out
-                towards its borders.
+                towards its borders. The mask is a <code>TGrayscaleMask</code>, with one byte per pixel
+                (unit <code>BGRAGrayscaleMask</code>), filled with a gradient scanner (unit
+                <code>BGRAGradientScanner</code>).
             </p>
             <div class="exampleBody">
                 <!-- snippet:transparency#fade --><pre class="code"><code><span class="k">procedure</span> DrawFade(bmp: TBGRABitmap);
 <span class="k">var</span>
-  mask: TBGRABitmap;
+  mask: TGrayscaleMask;
+  gradient: TBGRAGradientScanner;
+  brush: TUniversalBrush;
   i: integer;
 <span class="k">begin</span>
   <span class="c">// an opaque picture</span>
@@ -95,11 +99,13 @@
     bmp.FillEllipseAntialias(<span class="n">30</span> + i * <span class="n">50</span>, <span class="n">110</span> + <span class="n">40</span> * sin(i), <span class="n">22</span>, <span class="n">22</span>,
       BGRA(<span class="n">255</span>, <span class="n">255</span>, <span class="n">255</span>, <span class="n">120</span>));
 
-  <span class="c">// the mask: white is kept, black becomes transparent</span>
-  mask := TBGRABitmap.Create(bmp.Width, bmp.Height, BGRABlack);
-  mask.GradientFill(<span class="n">0</span>, <span class="n">0</span>, mask.Width, mask.Height,
-    BGRAWhite, BGRABlack, gtRadial,
-    PointF(<span class="n">180</span>, <span class="n">110</span>), PointF(<span class="n">360</span>, <span class="n">110</span>), dmSet);
+  <span class="c">// the mask, one byte per pixel: white is kept, black becomes transparent</span>
+  mask := TGrayscaleMask.Create(bmp.Width, bmp.Height);
+  gradient := TBGRAGradientScanner.Create(BGRAWhite, BGRABlack, gtRadial,
+    PointF(<span class="n">180</span>, <span class="n">110</span>), PointF(<span class="n">360</span>, <span class="n">110</span>));
+  mask.ScannerBrush(brush, gradient, dmSet);
+  mask.Fill(brush);
+  gradient.Free;
   bmp.ApplyMask(mask);
   mask.Free;
 <span class="k">end</span>;
@@ -107,8 +113,10 @@
                 <img src="images/transparency-fade.png" width="360" height="220" alt="A colorful picture fading to transparent towards its borders">
             </div>
             <p class="seeAlso">See also:
-                <a href="../doc/BGRAGrayscaleMask.TGrayscaleMask.html">TGrayscaleMask</a>, which stores a mask
-                with one byte per pixel, and <code>ApplyGlobalOpacity</code>.
+                <a href="../doc/BGRAGrayscaleMask.TGrayscaleMask.html">TGrayscaleMask</a>,
+                <a href="../doc/BGRAGradientScanner.TBGRAGradientScanner.html">TBGRAGradientScanner</a>
+                and <code>ApplyGlobalOpacity</code>. A <code>TBGRABitmap</code> in shades of gray
+                can also be used as a mask.
             </p>
         </section>
 
