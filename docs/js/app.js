@@ -102,6 +102,8 @@ window.onload = function() {
     }
 }
 
+const AVATAR_FALLBACK = 'images/avatar.svg';
+
 async function fillSite() {
     await getQuotes()
         .then((quotes) => {
@@ -112,17 +114,20 @@ async function fillSite() {
               const quote = row.data();
               let string = '';
               let indicator = '';
+              // generic avatar when there is none or when it cannot be loaded
+              const avatar = quote.avatar ? quote.avatar : AVATAR_FALLBACK;
+              const onError = `this.onerror=null;this.src='${AVATAR_FALLBACK}'`;
 
               if (index == 0) {
                   string += `
                       <div class="carousel-item active">
-                          <img class="d-block mx-auto" src="${quote.avatar}" alt=""> 
+                          <img class="d-block mx-auto" src="${avatar}" alt="${quote.name}" onerror="${onError}"> 
                   `;
                   indicator = `<li data-target="#carouselExampleIndicators" data-slide-to="${index}" class="active"></li>`;
               } else {
                   string += `
                       <div class="carousel-item">
-                          <img class="d-block mx-auto" src="${quote.avatar}" alt="${quote.name}"> 
+                          <img class="d-block mx-auto" src="${avatar}" alt="${quote.name}" onerror="${onError}"> 
                   `;
                   indicator = `<li data-target="#carouselExampleIndicators" data-slide-to="${index}"></li>`;
               }
