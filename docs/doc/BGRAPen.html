@@ -6,19 +6,19 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
-<h1 class="unit">Unit BGRAPen
-<p class="float-boton"><a class="boton" href="https://github.com/bgrabitmap/bgrabitmap/blob/master/bgrabitmap/bgrapen.pas">📄 Source code</a></p></h1>
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
+<h1 class="unit">Unit BGRAPen</h1>
 <div class="sections">
-<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Uses">Uses</a></div><div class="one_section"><a class="section" href="#PasDoc-Classes">Structures</a></div><div class="one_section"><a class="section" href="#PasDoc-FuncsProcs">Functions and Procedures</a></div><div class="one_section"><a class="section" href="#PasDoc-Types">Types</a></div><div class="one_section">Constants</div><div class="one_section"><a class="section" href="#PasDoc-Variables">Variables</a></div></div>
-<span id="PasDoc-Description"></span><script type="text/javascript" src="navigation.js"></script>
-<h2 class="description">Description</h2>
+<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Uses">Uses</a></div><div class="one_section"><a class="section" href="#PasDoc-Classes">Classes, Interfaces, Objects and Records</a></div><div class="one_section"><a class="section" href="#PasDoc-FuncsProcs">Functions and Procedures</a></div><div class="one_section"><a class="section" href="#PasDoc-Types">Types</a></div><div class="one_section"><a class="section" href="#PasDoc-Variables">Variables</a></div></div>
+<span id="PasDoc-Description"></span><h2 class="description">Description</h2>
 <p>
 Configuration and computation of pen style and width, as well as line caps and join styles.</p>
 <p>
@@ -27,7 +27,7 @@ Configuration and computation of pen style and width, as well as line caps and j
 <p>A line consists in two points. A polyline consists in one or more lines, defined by two points or more. A poly-polyline consists in a series of polylines, defined by polyline points separated by empty points (see <a class="normal" href="BGRABitmapTypes.html#EmptyPointF">EmptyPointF</a> and <a class="normal" href="BGRABitmapTypes.html#EmptyPoint">EmptyPoint</a>)</p>
 <span id="PasDoc-Uses"></span><h2 class="uses">Uses</h2>
 <ul class="useslist"><li>SysUtils</li><li><a href="BGRAGraphics.html">BGRAGraphics</a></li><li><a href="BGRABitmapTypes.html">BGRABitmapTypes</a></li><li><a href="BGRATransform.html">BGRATransform</a></li></ul><h2 class="overview">Overview</h2>
-<span id="PasDoc-Classes"></span><h3 class="cio">Structures</h3>
+<span id="PasDoc-Classes"></span><h3 class="cio">Classes, Interfaces, Objects and Records</h3>
 <table class="classestable wide_list">
 <tr class="listheader">
 <th class="itemname">Name</th>
@@ -40,96 +40,95 @@ Configuration and computation of pen style and width, as well as line caps and j
 </table>
 <span id="PasDoc-FuncsProcs"></span><h3 class="summary">Functions and Procedures</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="itemcode"><code>procedure <strong><a href="#BGRADrawLineAliased-TBGRACustomBitmap-integer-integer-integer-integer-TBGRAPixel-boolean-TDrawMode-">BGRADrawLineAliased</a></strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; c: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; DrawLastPixel: boolean; ADrawMode: <a href="BGRABitmapTypes.html#TDrawMode">TDrawMode</a> = <a href="BGRABitmapTypes.html#dmDrawWithTransparency">dmDrawWithTransparency</a>); deprecated;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code>procedure <strong><a href="BGRAPen.html#BGRADrawLineAliased-TBGRACustomBitmap-integer-integer-integer-integer-TBGRAPixel-boolean-TDrawMode-">BGRADrawLineAliased</a></strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; c: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; DrawLastPixel: boolean; ADrawMode: <a href="BGRABitmapTypes.html#TDrawMode">TDrawMode</a> = <a href="BGRABitmapTypes.html#dmDrawWithTransparency">dmDrawWithTransparency</a>); deprecated;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code>procedure <strong><a href="#BGRADrawLineAntialias-TBGRACustomBitmap-integer-integer-integer-integer-TBGRAPixel-boolean-boolean-">BGRADrawLineAntialias</a></strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; c: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; DrawLastPixel: boolean; LinearBlend : boolean = false); overload; deprecated;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code>procedure <strong><a href="BGRAPen.html#BGRADrawLineAntialias-TBGRACustomBitmap-integer-integer-integer-integer-TBGRAPixel-boolean-boolean-">BGRADrawLineAntialias</a></strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; c: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; DrawLastPixel: boolean; LinearBlend : boolean = false); overload; deprecated;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code>procedure <strong><a href="#BGRADrawLineAntialias-TBGRACustomBitmap-integer-integer-integer-integer-TBGRAPixel-TBGRAPixel-integer-boolean-integer-boolean-">BGRADrawLineAntialias</a></strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; c1, c2: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; dashLen: integer; DrawLastPixel: boolean; var DashPos: integer; LinearBlend : boolean = false); overload; deprecated;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code>procedure <strong><a href="BGRAPen.html#BGRADrawLineAntialias-TBGRACustomBitmap-integer-integer-integer-integer-TBGRAPixel-TBGRAPixel-integer-boolean-integer-boolean-">BGRADrawLineAntialias</a></strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; c1, c2: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; dashLen: integer; DrawLastPixel: boolean; var DashPos: integer; LinearBlend : boolean = false); overload; deprecated;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code>procedure <strong><a href="#BGRAEraseLineAliased-TBGRACustomBitmap-integer-integer-integer-integer-byte-boolean-">BGRAEraseLineAliased</a></strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; alpha: byte; DrawLastPixel: boolean); deprecated;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code>procedure <strong><a href="BGRAPen.html#BGRAEraseLineAliased-TBGRACustomBitmap-integer-integer-integer-integer-byte-boolean-">BGRAEraseLineAliased</a></strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; alpha: byte; DrawLastPixel: boolean); deprecated;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code>procedure <strong><a href="#BGRAEraseLineAntialias-TBGRACustomBitmap-integer-integer-integer-integer-byte-boolean-">BGRAEraseLineAntialias</a></strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; calpha: byte; DrawLastPixel: boolean); overload; deprecated;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code>procedure <strong><a href="BGRAPen.html#BGRAEraseLineAntialias-TBGRACustomBitmap-integer-integer-integer-integer-byte-boolean-">BGRAEraseLineAntialias</a></strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; calpha: byte; DrawLastPixel: boolean); overload; deprecated;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code>function <strong><a href="#BGRAToPenStyle-TBGRAPenStyle-">BGRAToPenStyle</a></strong>(ACustomPenStyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>): <a href="BGRAGraphics.html#TPenStyle">TPenStyle</a>;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAPen.html#BGRAToPenStyle-TBGRAPenStyle-">BGRAToPenStyle</a></strong>(ACustomPenStyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>): <a href="BGRAGraphics.html#TPenStyle">TPenStyle</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code>function <strong><a href="#ComputeWidePolylinePoints-arrayofTPointF-single-TBGRAPixel-TPenEndCap-TPenJoinStyle-TBGRAPenStyle-TBGRAPolyLineOptions-single-TBGRACustomArrow-">ComputeWidePolylinePoints</a></strong>(const linepts: array of <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; width: single; pencolor: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; linecap: <a href="#TPenEndCap">TPenEndCap</a>; joinstyle: <a href="#TPenJoinStyle">TPenJoinStyle</a>; const penstyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>; options: <a href="#TBGRAPolyLineOptions">TBGRAPolyLineOptions</a>; miterLimit: single = 2; arrow: <a href="BGRABitmapTypes.TBGRACustomArrow.html">TBGRACustomArrow</a> = nil): <a href="BGRABitmapTypes.html#ArrayOfTPointF">ArrayOfTPointF</a>;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAPen.html#ComputeWidePolylinePoints-arrayofTPointF-single-TBGRAPixel-TPenEndCap-TPenJoinStyle-TBGRAPenStyle-TBGRAPolyLineOptions-single-TBGRACustomArrow-">ComputeWidePolylinePoints</a></strong>(const linepts: array of <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; width: single; pencolor: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; linecap: <a href="BGRAPen.html#TPenEndCap">TPenEndCap</a>; joinstyle: <a href="BGRAPen.html#TPenJoinStyle">TPenJoinStyle</a>; const penstyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>; options: <a href="BGRAPen.html#TBGRAPolyLineOptions">TBGRAPolyLineOptions</a>; miterLimit: single = 2; arrow: <a href="BGRABitmapTypes.TBGRACustomArrow.html">TBGRACustomArrow</a> = nil): <a href="BGRABitmapTypes.html#ArrayOfTPointF">ArrayOfTPointF</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code>function <strong><a href="#ComputeWidePolyPolylinePoints-arrayofTPointF-single-TBGRAPixel-TPenEndCap-TPenJoinStyle-TBGRAPenStyle-TBGRAPolyLineOptions-single-TBGRACustomArrow-">ComputeWidePolyPolylinePoints</a></strong>(const linepts: array of <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; width: single; pencolor: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; linecap: <a href="#TPenEndCap">TPenEndCap</a>; joinstyle: <a href="#TPenJoinStyle">TPenJoinStyle</a>; const penstyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>; options: <a href="#TBGRAPolyLineOptions">TBGRAPolyLineOptions</a>; miterLimit: single = 2; arrow: <a href="BGRABitmapTypes.TBGRACustomArrow.html">TBGRACustomArrow</a> = nil): <a href="BGRABitmapTypes.html#ArrayOfTPointF">ArrayOfTPointF</a>;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAPen.html#ComputeWidePolyPolylinePoints-arrayofTPointF-single-TBGRAPixel-TPenEndCap-TPenJoinStyle-TBGRAPenStyle-TBGRAPolyLineOptions-single-TBGRACustomArrow-">ComputeWidePolyPolylinePoints</a></strong>(const linepts: array of <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; width: single; pencolor: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; linecap: <a href="BGRAPen.html#TPenEndCap">TPenEndCap</a>; joinstyle: <a href="BGRAPen.html#TPenJoinStyle">TPenJoinStyle</a>; const penstyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>; options: <a href="BGRAPen.html#TBGRAPolyLineOptions">TBGRAPolyLineOptions</a>; miterLimit: single = 2; arrow: <a href="BGRABitmapTypes.TBGRACustomArrow.html">TBGRACustomArrow</a> = nil): <a href="BGRABitmapTypes.html#ArrayOfTPointF">ArrayOfTPointF</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code>function <strong><a href="#CreateBrushTexture-TBGRACustomBitmap-TBrushStyle-TBGRAPixel-TBGRAPixel-integer-integer-single-">CreateBrushTexture</a></strong>(prototype: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; brushstyle: <a href="BGRAGraphics.html#TBrushStyle">TBrushStyle</a>; PatternColor, BackgroundColor: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; width: integer = 8; height: integer = 8; penwidth: single = 1): <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAPen.html#CreateBrushTexture-TBGRACustomBitmap-TBrushStyle-TBGRAPixel-TBGRAPixel-integer-integer-single-">CreateBrushTexture</a></strong>(prototype: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; brushstyle: <a href="BGRAGraphics.html#TBrushStyle">TBrushStyle</a>; PatternColor, BackgroundColor: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; width: integer = 8; height: integer = 8; penwidth: single = 1): <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code>function <strong><a href="#DuplicatePenStyle-arrayofsingle-">DuplicatePenStyle</a></strong>(ACustomPenStyle: array of single): <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAPen.html#DuplicatePenStyle-arrayofsingle-">DuplicatePenStyle</a></strong>(ACustomPenStyle: array of single): <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code>function <strong><a href="#GetAlphaJoinFactor-byte-">GetAlphaJoinFactor</a></strong>(alpha: byte): single;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAPen.html#GetAlphaJoinFactor-byte-">GetAlphaJoinFactor</a></strong>(alpha: byte): single;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code>function <strong><a href="#IsClearPenStyle-TBGRAPenStyle-">IsClearPenStyle</a></strong>(ACustomPenStyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>): boolean;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAPen.html#IsClearPenStyle-TBGRAPenStyle-">IsClearPenStyle</a></strong>(ACustomPenStyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>): boolean;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code>function <strong><a href="#IsSolidPenStyle-TBGRAPenStyle-">IsSolidPenStyle</a></strong>(ACustomPenStyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>): boolean;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAPen.html#IsSolidPenStyle-TBGRAPenStyle-">IsSolidPenStyle</a></strong>(ACustomPenStyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>): boolean;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code>function <strong><a href="#PenStyleEqual-TBGRAPenStyle-TBGRAPenStyle-">PenStyleEqual</a></strong>(AStyle1, AStyle2: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>): boolean;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAPen.html#PenStyleEqual-TBGRAPenStyle-TBGRAPenStyle-">PenStyleEqual</a></strong>(AStyle1, AStyle2: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>): boolean;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code>function <strong><a href="#PenStyleToBGRA-TPenStyle-">PenStyleToBGRA</a></strong>(APenStyle: <a href="BGRAGraphics.html#TPenStyle">TPenStyle</a>): <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAPen.html#PenStyleToBGRA-TPenStyle-">PenStyleToBGRA</a></strong>(APenStyle: <a href="BGRAGraphics.html#TPenStyle">TPenStyle</a>): <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
 </table>
 <span id="PasDoc-Types"></span><h3 class="summary">Types</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#TBGRAPolyLineOption">TBGRAPolyLineOption</a></strong> = (...);</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAPen.html#TBGRAPolyLineOption">TBGRAPolyLineOption</a></strong> = (...);</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code><strong><a href="#TBGRAPolyLineOptions">TBGRAPolyLineOptions</a></strong> = set of <a href="#TBGRAPolyLineOption">TBGRAPolyLineOption</a>;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAPen.html#TBGRAPolyLineOptions">TBGRAPolyLineOptions</a></strong> = set of <a href="BGRAPen.html#TBGRAPolyLineOption">TBGRAPolyLineOption</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#TComputeArrowHeadProc-TPointF-TPointF-single-single-">TComputeArrowHeadProc</a></strong> = function(const APosition: <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; const ADirection: <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; const AWidth: single; const ACurrentPos: single): <a href="BGRABitmapTypes.html#ArrayOfTPointF">ArrayOfTPointF</a> of object;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAPen.html#TComputeArrowHeadProc">TComputeArrowHeadProc</a></strong> = function(const APosition: <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; const ADirection: <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; const AWidth: single; const ACurrentPos: single): <a href="BGRABitmapTypes.html#ArrayOfTPointF">ArrayOfTPointF</a> of object;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code><strong><a href="#TPenEndCap">TPenEndCap</a></strong> = <a href="BGRAGraphics.html#TPenEndCap">BGRAGraphics.TPenEndCap</a>;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAPen.html#TPenEndCap">TPenEndCap</a></strong> = <a href="BGRAGraphics.html#TPenEndCap">BGRAGraphics.TPenEndCap</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#TPenJoinStyle">TPenJoinStyle</a></strong> = <a href="BGRAGraphics.html#TPenJoinStyle">BGRAGraphics.TPenJoinStyle</a>;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAPen.html#TPenJoinStyle">TPenJoinStyle</a></strong> = <a href="BGRAGraphics.html#TPenJoinStyle">BGRAGraphics.TPenJoinStyle</a>;</code></td>
 </tr>
 </table>
 <span id="PasDoc-Variables"></span><h3 class="summary">Variables</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#ClearPenStyle">ClearPenStyle</a></strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAPen.html#ClearPenStyle">ClearPenStyle</a></strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code><strong><a href="#DashDotDotPenStyle">DashDotDotPenStyle</a></strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAPen.html#DashDotDotPenStyle">DashDotDotPenStyle</a></strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#DashDotPenStyle">DashDotPenStyle</a></strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAPen.html#DashDotPenStyle">DashDotPenStyle</a></strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code><strong><a href="#DashPenStyle">DashPenStyle</a></strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAPen.html#DashPenStyle">DashPenStyle</a></strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#DotPenStyle">DotPenStyle</a></strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAPen.html#DotPenStyle">DotPenStyle</a></strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code><strong><a href="#SolidPenStyle">SolidPenStyle</a></strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAPen.html#SolidPenStyle">SolidPenStyle</a></strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
 </table>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <h3 class="detail">Functions and Procedures</h3>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="BGRADrawLineAliased-TBGRACustomBitmap-integer-integer-integer-integer-TBGRAPixel-boolean-TDrawMode-"></span><code>procedure <strong>BGRADrawLineAliased</strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; c: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; DrawLastPixel: boolean; ADrawMode: <a href="BGRABitmapTypes.html#TDrawMode">TDrawMode</a> = <a href="BGRABitmapTypes.html#dmDrawWithTransparency">dmDrawWithTransparency</a>); deprecated;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -137,8 +136,8 @@ Configuration and computation of pen style and width, as well as line caps and j
 aliased version</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="BGRADrawLineAntialias-TBGRACustomBitmap-integer-integer-integer-integer-TBGRAPixel-boolean-boolean-"></span><code>procedure <strong>BGRADrawLineAntialias</strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; c: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; DrawLastPixel: boolean; LinearBlend : boolean = false); overload; deprecated;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -146,8 +145,8 @@ aliased version</p>
 antialiased version</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="BGRADrawLineAntialias-TBGRACustomBitmap-integer-integer-integer-integer-TBGRAPixel-TBGRAPixel-integer-boolean-integer-boolean-"></span><code>procedure <strong>BGRADrawLineAntialias</strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; c1, c2: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; dashLen: integer; DrawLastPixel: boolean; var DashPos: integer; LinearBlend : boolean = false); overload; deprecated;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -155,47 +154,47 @@ antialiased version</p>
 antialiased version with bicolor dashes (to draw a frame)</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="BGRAEraseLineAliased-TBGRACustomBitmap-integer-integer-integer-integer-byte-boolean-"></span><code>procedure <strong>BGRAEraseLineAliased</strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; alpha: byte; DrawLastPixel: boolean); deprecated;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="hint_directive">Warning: this symbol is deprecated.</p><p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="BGRAEraseLineAntialias-TBGRACustomBitmap-integer-integer-integer-integer-byte-boolean-"></span><code>procedure <strong>BGRAEraseLineAntialias</strong>(dest: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; x1, y1, x2, y2: integer; calpha: byte; DrawLastPixel: boolean); overload; deprecated;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="hint_directive">Warning: this symbol is deprecated.</p><p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="BGRAToPenStyle-TBGRAPenStyle-"></span><code>function <strong>BGRAToPenStyle</strong>(ACustomPenStyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>): <a href="BGRAGraphics.html#TPenStyle">TPenStyle</a>;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="itemcode"><span id="ComputeWidePolylinePoints-arrayofTPointF-single-TBGRAPixel-TPenEndCap-TPenJoinStyle-TBGRAPenStyle-TBGRAPolyLineOptions-single-TBGRACustomArrow-"></span><code>function <strong>ComputeWidePolylinePoints</strong>(const linepts: array of <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; width: single; pencolor: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; linecap: <a href="#TPenEndCap">TPenEndCap</a>; joinstyle: <a href="#TPenJoinStyle">TPenJoinStyle</a>; const penstyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>; options: <a href="#TBGRAPolyLineOptions">TBGRAPolyLineOptions</a>; miterLimit: single = 2; arrow: <a href="BGRABitmapTypes.TBGRACustomArrow.html">TBGRACustomArrow</a> = nil): <a href="BGRABitmapTypes.html#ArrayOfTPointF">ArrayOfTPointF</a>;</code></td>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="ComputeWidePolylinePoints-arrayofTPointF-single-TBGRAPixel-TPenEndCap-TPenJoinStyle-TBGRAPenStyle-TBGRAPolyLineOptions-single-TBGRACustomArrow-"></span><code>function <strong>ComputeWidePolylinePoints</strong>(const linepts: array of <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; width: single; pencolor: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; linecap: <a href="BGRAPen.html#TPenEndCap">TPenEndCap</a>; joinstyle: <a href="BGRAPen.html#TPenJoinStyle">TPenJoinStyle</a>; const penstyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>; options: <a href="BGRAPen.html#TBGRAPolyLineOptions">TBGRAPolyLineOptions</a>; miterLimit: single = 2; arrow: <a href="BGRABitmapTypes.TBGRACustomArrow.html">TBGRACustomArrow</a> = nil): <a href="BGRABitmapTypes.html#ArrayOfTPointF">ArrayOfTPointF</a>;</code></td>
 </tr>
 <tr><td colspan="1">
 <p>
 Compute the path for a polyline</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="itemcode"><span id="ComputeWidePolyPolylinePoints-arrayofTPointF-single-TBGRAPixel-TPenEndCap-TPenJoinStyle-TBGRAPenStyle-TBGRAPolyLineOptions-single-TBGRACustomArrow-"></span><code>function <strong>ComputeWidePolyPolylinePoints</strong>(const linepts: array of <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; width: single; pencolor: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; linecap: <a href="#TPenEndCap">TPenEndCap</a>; joinstyle: <a href="#TPenJoinStyle">TPenJoinStyle</a>; const penstyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>; options: <a href="#TBGRAPolyLineOptions">TBGRAPolyLineOptions</a>; miterLimit: single = 2; arrow: <a href="BGRABitmapTypes.TBGRACustomArrow.html">TBGRACustomArrow</a> = nil): <a href="BGRABitmapTypes.html#ArrayOfTPointF">ArrayOfTPointF</a>;</code></td>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="ComputeWidePolyPolylinePoints-arrayofTPointF-single-TBGRAPixel-TPenEndCap-TPenJoinStyle-TBGRAPenStyle-TBGRAPolyLineOptions-single-TBGRACustomArrow-"></span><code>function <strong>ComputeWidePolyPolylinePoints</strong>(const linepts: array of <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; width: single; pencolor: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; linecap: <a href="BGRAPen.html#TPenEndCap">TPenEndCap</a>; joinstyle: <a href="BGRAPen.html#TPenJoinStyle">TPenJoinStyle</a>; const penstyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>; options: <a href="BGRAPen.html#TBGRAPolyLineOptions">TBGRAPolyLineOptions</a>; miterLimit: single = 2; arrow: <a href="BGRABitmapTypes.TBGRACustomArrow.html">TBGRACustomArrow</a> = nil): <a href="BGRABitmapTypes.html#ArrayOfTPointF">ArrayOfTPointF</a>;</code></td>
 </tr>
 <tr><td colspan="1">
 <p>
 Compute the path for a poly-polyline</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="CreateBrushTexture-TBGRACustomBitmap-TBrushStyle-TBGRAPixel-TBGRAPixel-integer-integer-single-"></span><code>function <strong>CreateBrushTexture</strong>(prototype: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; brushstyle: <a href="BGRAGraphics.html#TBrushStyle">TBrushStyle</a>; PatternColor, BackgroundColor: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; width: integer = 8; height: integer = 8; penwidth: single = 1): <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -203,15 +202,15 @@ Compute the path for a poly-polyline</p>
 create standard brush texture</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="DuplicatePenStyle-arrayofsingle-"></span><code>function <strong>DuplicatePenStyle</strong>(ACustomPenStyle: array of single): <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="GetAlphaJoinFactor-byte-"></span><code>function <strong>GetAlphaJoinFactor</strong>(alpha: byte): single;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -219,15 +218,15 @@ create standard brush texture</p>
 length added to ensure accepable alpha join (using <a class="normal" href="BGRAPolygon.TBGRAMultishapeFiller.html">TBGRAMultishapeFiller</a> is still better)</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="IsClearPenStyle-TBGRAPenStyle-"></span><code>function <strong>IsClearPenStyle</strong>(ACustomPenStyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>): boolean;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="IsSolidPenStyle-TBGRAPenStyle-"></span><code>function <strong>IsSolidPenStyle</strong>(ACustomPenStyle: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>): boolean;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -235,23 +234,23 @@ length added to ensure accepable alpha join (using <a class="normal" href="BGRAP
 check special pen styles</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="PenStyleEqual-TBGRAPenStyle-TBGRAPenStyle-"></span><code>function <strong>PenStyleEqual</strong>(AStyle1, AStyle2: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>): boolean;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="PenStyleToBGRA-TPenStyle-"></span><code>function <strong>PenStyleToBGRA</strong>(APenStyle: <a href="BGRAGraphics.html#TPenStyle">TPenStyle</a>): <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
 <h3 class="detail">Types</h3>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="TBGRAPolyLineOption"></span><code><strong>TBGRAPolyLineOption</strong> = (...);</code></td>
 </tr>
 <tr><td colspan="1">
@@ -270,37 +269,37 @@ check special pen styles</p>
 </ul>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="itemcode"><span id="TBGRAPolyLineOptions"></span><code><strong>TBGRAPolyLineOptions</strong> = set of <a href="#TBGRAPolyLineOption">TBGRAPolyLineOption</a>;</code></td>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="TBGRAPolyLineOptions"></span><code><strong>TBGRAPolyLineOptions</strong> = set of <a href="BGRAPen.html#TBGRAPolyLineOption">TBGRAPolyLineOption</a>;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="itemcode"><span id="TComputeArrowHeadProc-TPointF-TPointF-single-single-"></span><code><strong>TComputeArrowHeadProc</strong> = function(const APosition: <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; const ADirection: <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; const AWidth: single; const ACurrentPos: single): <a href="BGRABitmapTypes.html#ArrayOfTPointF">ArrayOfTPointF</a> of object;</code></td>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="TComputeArrowHeadProc"></span><code><strong>TComputeArrowHeadProc</strong> = function(const APosition: <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; const ADirection: <a href="BGRABitmapTypes.html#TPointF">TPointF</a>; const AWidth: single; const ACurrentPos: single): <a href="BGRABitmapTypes.html#ArrayOfTPointF">ArrayOfTPointF</a> of object;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="TPenEndCap"></span><code><strong>TPenEndCap</strong> = <a href="BGRAGraphics.html#TPenEndCap">BGRAGraphics.TPenEndCap</a>;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="TPenJoinStyle"></span><code><strong>TPenJoinStyle</strong> = <a href="BGRAGraphics.html#TPenJoinStyle">BGRAGraphics.TPenJoinStyle</a>;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
 <h3 class="detail">Variables</h3>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="ClearPenStyle"></span><code><strong>ClearPenStyle</strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -308,8 +307,8 @@ check special pen styles</p>
 predefined pen styles</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="DashDotDotPenStyle"></span><code><strong>DashDotDotPenStyle</strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -317,8 +316,8 @@ predefined pen styles</p>
 predefined pen styles</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="DashDotPenStyle"></span><code><strong>DashDotPenStyle</strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -326,8 +325,8 @@ predefined pen styles</p>
 predefined pen styles</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="DashPenStyle"></span><code><strong>DashPenStyle</strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -335,8 +334,8 @@ predefined pen styles</p>
 predefined pen styles</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="DotPenStyle"></span><code><strong>DotPenStyle</strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -344,8 +343,8 @@ predefined pen styles</p>
 predefined pen styles</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="SolidPenStyle"></span><code><strong>SolidPenStyle</strong>: <a href="BGRABitmapTypes.html#TBGRAPenStyle">TBGRAPenStyle</a>;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -353,4 +352,5 @@ predefined pen styles</p>
 predefined pen styles</p>
 </td></tr>
 </table>
-</div></div></body></html>
+</div></main>
+</body></html>

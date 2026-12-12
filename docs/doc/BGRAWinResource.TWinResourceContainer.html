@@ -6,23 +6,24 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
 <span id="TWinResourceContainer"></span><h1 class="cio">Class TWinResourceContainer</h1>
 <div class="sections">
-<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section"><a class="section" href="#PasDoc-Fields">Fields</a></div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div><div class="one_section">Properties</div></div>
+<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section"><a class="section" href="#PasDoc-Fields">Fields</a></div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div></div>
 <span id="PasDoc-Description"></span><h2 class="unit">Unit</h2>
 <p class="unitlink">
 <a href="BGRAWinResource.html">BGRAWinResource</a></p>
 <h2 class="declaration">Declaration</h2>
 <p class="declaration">
 <code>type TWinResourceContainer = class(<a class="normal" href="BGRAMultiFileType.TMultiFileContainer.html">TMultiFileContainer</a>)</code></p>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <p>
 Container for Windows <a class="normal" href="introduction.html#Resources">resources</a>.</p>
@@ -51,172 +52,173 @@ Container for Windows <a class="normal" href="introduction.html#Resources">resou
 
 <p></p>
 <span id="PasDoc-Hierarchy"></span><h2 class="hierarchy">Hierarchy</h2>
-<ul class="hierarchy"><li class="ancestor"><a class="normal" href="BGRAMultiFileType.TMultiFileContainer.html">TMultiFileContainer</a></li>
+<ul class="hierarchy"><li class="ancestor"><a class="normal" href="BGRAClasses.html#TPersistent">TPersistent</a></li>
+<li class="ancestor"><a class="normal" href="BGRAMultiFileType.TMultiFileContainer.html">TMultiFileContainer</a></li>
 <li class="thisitem">TWinResourceContainer</li></ul><h2 class="overview">Overview</h2>
 <span id="PasDoc-Fields"></span><h3 class="summary">Fields</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code><strong><a href="#FHiddenEntries">FHiddenEntries</a></strong>: <a href="BGRAMultiFileType.html#TMultiFileEntryList">TMultiFileEntryList</a>;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code><strong><a href="BGRAWinResource.TWinResourceContainer.html#FHiddenEntries">FHiddenEntries</a></strong>: <a href="BGRAMultiFileType.html#TMultiFileEntryList">TMultiFileEntryList</a>;</code></td>
 </tr>
 </table>
 <span id="PasDoc-Methods"></span><h3 class="summary">Methods</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>destructor <strong><a href="#Destroy">Destroy</a></strong>; <a href="BGRAMultiFileType.TMultiFileContainer.html#Destroy">override</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>destructor <strong><a href="BGRAWinResource.TWinResourceContainer.html#Destroy">Destroy</a></strong>; override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#IndexOf-utf8string-utf8string-integer-boolean-">IndexOf</a></strong>(AName: utf8string; AExtenstion: utf8string; ALanguageId: integer; ACaseSensitive: boolean = True): integer; overload;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAWinResource.TWinResourceContainer.html#IndexOf-utf8string-utf8string-boolean-">IndexOf</a></strong>(AName: utf8string; AExtenstion: utf8string; ACaseSensitive: boolean = True): integer; override;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#IndexOf-utf8string-utf8string-boolean-">IndexOf</a></strong>(AName: utf8string; AExtenstion: utf8string; ACaseSensitive: boolean = True): integer; <a href="BGRAMultiFileType.TMultiFileContainer.html#IndexOf-utf8string-utf8string-boolean-">override</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAWinResource.TWinResourceContainer.html#IndexOf-utf8string-utf8string-integer-boolean-">IndexOf</a></strong>(AName: utf8string; AExtenstion: utf8string; ALanguageId: integer; ACaseSensitive: boolean = True): integer; overload;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#CreateEntry-utf8string-utf8string-TStream-">CreateEntry</a></strong>(AName: utf8string; AExtension: utf8string; AContent: <a href="BGRAClasses.html#TStream">TStream</a>): <a href="BGRAMultiFileType.TMultiFileEntry.html">TMultiFileEntry</a>; <a href="BGRAMultiFileType.TMultiFileContainer.html#CreateEntry-utf8string-utf8string-TStream-">override</a>;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAWinResource.TWinResourceContainer.html#CreateEntry-utf8string-utf8string-TStream-">CreateEntry</a></strong>(AName: utf8string; AExtension: utf8string; AContent: <a href="BGRAClasses.html#TStream">TStream</a>): <a href="BGRAMultiFileType.TMultiFileEntry.html">TMultiFileEntry</a>; override;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#CreateEntry-utf8string-utf8string-TStream-integer-">CreateEntry</a></strong>(AName: utf8string; AExtension: utf8string; AContent: <a href="BGRAClasses.html#TStream">TStream</a>; ALanguageId: integer): <a href="BGRAMultiFileType.TMultiFileEntry.html">TMultiFileEntry</a>; overload;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAWinResource.TWinResourceContainer.html#CreateEntry-utf8string-utf8string-TStream-integer-">CreateEntry</a></strong>(AName: utf8string; AExtension: utf8string; AContent: <a href="BGRAClasses.html#TStream">TStream</a>; ALanguageId: integer): <a href="BGRAMultiFileType.TMultiFileEntry.html">TMultiFileEntry</a>; overload;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#Clear">Clear</a></strong>; <a href="BGRAMultiFileType.TMultiFileContainer.html#Clear">override</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAWinResource.TWinResourceContainer.html#Clear">Clear</a></strong>; override;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#Delete-integer-">Delete</a></strong>(AIndex: integer); <a href="BGRAMultiFileType.TMultiFileContainer.html#Delete-integer-">override</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAWinResource.TWinResourceContainer.html#Delete-integer-">Delete</a></strong>(AIndex: integer); override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#LoadFromStream-TStream-">LoadFromStream</a></strong>(AStream: <a href="BGRAClasses.html#TStream">TStream</a>); <a href="BGRAMultiFileType.TMultiFileContainer.html#LoadFromStream-TStream-">override</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAWinResource.TWinResourceContainer.html#LoadFromStream-TStream-">LoadFromStream</a></strong>(AStream: <a href="BGRAClasses.html#TStream">TStream</a>); override;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#SaveToStream-TStream-">SaveToStream</a></strong>(ADestination: <a href="BGRAClasses.html#TStream">TStream</a>); <a href="BGRAMultiFileType.TMultiFileContainer.html#SaveToStream-TStream-">override</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAWinResource.TWinResourceContainer.html#SaveToStream-TStream-">SaveToStream</a></strong>(ADestination: <a href="BGRAClasses.html#TStream">TStream</a>); override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#ClearHiddenEntries">ClearHiddenEntries</a></strong>;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAWinResource.TWinResourceContainer.html#ClearHiddenEntries">ClearHiddenEntries</a></strong>;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#Init">Init</a></strong>; <a href="BGRAMultiFileType.TMultiFileContainer.html#Init">override</a>;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAWinResource.TWinResourceContainer.html#Init">Init</a></strong>; override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#RemoveHidden-TCustomResourceEntry-">RemoveHidden</a></strong>(AEntry: <a href="BGRAWinResource.TCustomResourceEntry.html">TCustomResourceEntry</a>);</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAWinResource.TWinResourceContainer.html#RemoveHidden-TCustomResourceEntry-">RemoveHidden</a></strong>(AEntry: <a href="BGRAWinResource.TCustomResourceEntry.html">TCustomResourceEntry</a>);</code></td>
 </tr>
 </table>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <h3 class="detail">Fields</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="FHiddenEntries"></span><code><strong>FHiddenEntries</strong>: <a href="BGRAMultiFileType.html#TMultiFileEntryList">TMultiFileEntryList</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
 <h3 class="detail">Methods</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="Destroy"></span><code>destructor <strong>Destroy</strong>; <a href="BGRAMultiFileType.TMultiFileContainer.html#Destroy">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="Destroy"></span><code>destructor <strong>Destroy</strong>; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="IndexOf-utf8string-utf8string-boolean-"></span><code>function <strong>IndexOf</strong>(AName: utf8string; AExtenstion: utf8string; ACaseSensitive: boolean = True): integer; override;</code></td>
+</tr>
+<tr><td colspan="2">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="IndexOf-utf8string-utf8string-integer-boolean-"></span><code>function <strong>IndexOf</strong>(AName: utf8string; AExtenstion: utf8string; ALanguageId: integer; ACaseSensitive: boolean = True): integer; overload;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="IndexOf-utf8string-utf8string-boolean-"></span><code>function <strong>IndexOf</strong>(AName: utf8string; AExtenstion: utf8string; ACaseSensitive: boolean = True): integer; <a href="BGRAMultiFileType.TMultiFileContainer.html#IndexOf-utf8string-utf8string-boolean-">override</a>;</code></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="CreateEntry-utf8string-utf8string-TStream-"></span><code>function <strong>CreateEntry</strong>(AName: utf8string; AExtension: utf8string; AContent: <a href="BGRAClasses.html#TStream">TStream</a>): <a href="BGRAMultiFileType.TMultiFileEntry.html">TMultiFileEntry</a>; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><span id="CreateEntry-utf8string-utf8string-TStream-"></span><code>function <strong>CreateEntry</strong>(AName: utf8string; AExtension: utf8string; AContent: <a href="BGRAClasses.html#TStream">TStream</a>): <a href="BGRAMultiFileType.TMultiFileEntry.html">TMultiFileEntry</a>; <a href="BGRAMultiFileType.TMultiFileContainer.html#CreateEntry-utf8string-utf8string-TStream-">override</a>;</code></td>
-</tr>
-<tr><td colspan="2">
-<p class="nodescription">This item has no description.</p></td></tr>
-</table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="CreateEntry-utf8string-utf8string-TStream-integer-"></span><code>function <strong>CreateEntry</strong>(AName: utf8string; AExtension: utf8string; AContent: <a href="BGRAClasses.html#TStream">TStream</a>; ALanguageId: integer): <a href="BGRAMultiFileType.TMultiFileEntry.html">TMultiFileEntry</a>; overload;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="Clear"></span><code>procedure <strong>Clear</strong>; <a href="BGRAMultiFileType.TMultiFileContainer.html#Clear">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="Clear"></span><code>procedure <strong>Clear</strong>; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="Delete-integer-"></span><code>procedure <strong>Delete</strong>(AIndex: integer); <a href="BGRAMultiFileType.TMultiFileContainer.html#Delete-integer-">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="Delete-integer-"></span><code>procedure <strong>Delete</strong>(AIndex: integer); override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="LoadFromStream-TStream-"></span><code>procedure <strong>LoadFromStream</strong>(AStream: <a href="BGRAClasses.html#TStream">TStream</a>); <a href="BGRAMultiFileType.TMultiFileContainer.html#LoadFromStream-TStream-">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="LoadFromStream-TStream-"></span><code>procedure <strong>LoadFromStream</strong>(AStream: <a href="BGRAClasses.html#TStream">TStream</a>); override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="SaveToStream-TStream-"></span><code>procedure <strong>SaveToStream</strong>(ADestination: <a href="BGRAClasses.html#TStream">TStream</a>); <a href="BGRAMultiFileType.TMultiFileContainer.html#SaveToStream-TStream-">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="SaveToStream-TStream-"></span><code>procedure <strong>SaveToStream</strong>(ADestination: <a href="BGRAClasses.html#TStream">TStream</a>); override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="ClearHiddenEntries"></span><code>procedure <strong>ClearHiddenEntries</strong>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><span id="Init"></span><code>procedure <strong>Init</strong>; <a href="BGRAMultiFileType.TMultiFileContainer.html#Init">override</a>;</code></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="Init"></span><code>procedure <strong>Init</strong>; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="RemoveHidden-TCustomResourceEntry-"></span><code>procedure <strong>RemoveHidden</strong>(AEntry: <a href="BGRAWinResource.TCustomResourceEntry.html">TCustomResourceEntry</a>);</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-</div></div></body></html>
+</div></main>
+</body></html>

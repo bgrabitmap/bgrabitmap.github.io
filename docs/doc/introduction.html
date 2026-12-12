@@ -6,13 +6,15 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
 <h1 class="externalitem">📚 Getting started</h1>
   <h2 class=""><span id="SecFirst"></span>Introduction</h2>
 
@@ -22,7 +24,7 @@
 <p><h2 class=""><span id="Install"></span>How to install</h2>
 
 
-<p>There are various ways to <a class="normal" href="#Install">install</a>.
+<p>There are various ways to <a class="normal" href="introduction.html#Install">install</a>.
 
 <p></p>
 
@@ -32,12 +34,28 @@
   <li><p>Get a fresh installation of Lazarus and <a class="normal" href="BGRABitmap.html">BGRABitmap</a> with <a href="http://wiki.lazarus.freepascal.org/fpcupdeluxe">FPCUpDeluxe</a>.</p></li>
 </ul>
 
-<p>The source code can be browser on the <a href="https://github.com/bgrabitmap/bgrabitmap">repository</a>.
+<p>The source code can be browsed on the <a href="https://github.com/bgrabitmap/bgrabitmap">repository</a>.
 
 <p><h2 class=""><span id="Start"></span>Quick start</h2>
 
 
 <p>Include <a class="normal" href="BGRABitmap.html">BGRABitmap</a> and <a class="normal" href="BGRABitmapTypes.html">BGRABitmapTypes</a> in the <strong>uses</strong> clause. If you are using LCL types, add also <a class="normal" href="BGRAGraphics.html">BGRAGraphics</a> unit.
+
+<p></p>
+
+<pre class="longcode">
+<span class="pascal_keyword">uses</span> BGRABitmap, BGRABitmapTypes;
+
+<span class="pascal_keyword">var</span>
+  bmp: TBGRABitmap;
+<span class="pascal_keyword">begin</span>
+  bmp := TBGRABitmap.Create(<span class="pascal_numeric">200</span>, <span class="pascal_numeric">100</span>, BGRAWhite);
+  bmp.FillEllipseAntialias(<span class="pascal_numeric">100</span>, <span class="pascal_numeric">50</span>, <span class="pascal_numeric">80</span>, <span class="pascal_numeric">40</span>, BGRA(<span class="pascal_numeric">0</span>, <span class="pascal_numeric">121</span>, <span class="pascal_numeric">107</span>));
+  bmp.SaveToFile(<span class="pascal_string">'ellipse.png'</span>);
+  bmp.Free;
+<span class="pascal_keyword">end</span>;</pre>
+
+<p>
 
 <p>Create <a class="normal" href="BGRABitmap.TBGRABitmap.html">TBGRABitmap</a> instances for each image. This class derives from <a class="normal" href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>.
 
@@ -45,7 +63,37 @@
 
 <p>The <strong>Canvas2D</strong> property of type <a class="normal" href="BGRACanvas2D.TBGRACanvas2D.html">TBGRACanvas2D</a> provides a canvas with 2d transformation and <a href="https://wiki.freepascal.org/BGRABitmap_tutorial_14">similar to HTML5</a>.
 
+<p>The website has <a href="https://bgrabitmap.github.io/#linkFeatures">pages with examples</a> for each kind of feature:
+
+<p></p>
+
+<ul class="paragraph_spacing">
+  <li><p><a href="https://bgrabitmap.github.io/features/drawing.html">Advanced drawing</a>: shapes, gradients, text and the HTML5-like canvas</p></li>
+  <li><p><a href="https://bgrabitmap.github.io/features/layers.html">Layers</a>: blend modes and layered files</p></li>
+  <li><p><a href="https://bgrabitmap.github.io/features/filters.html">Image adjustments</a>: filters and direct pixel access</p></li>
+  <li><p><a href="https://bgrabitmap.github.io/features/vector.html">Vectorial shapes</a>: SVG and paths</p></li>
+  <li><p><a href="https://bgrabitmap.github.io/features/transparency.html">Transparency</a>: alpha channel, masks and PNG files</p></li>
+  <li><p><a href="https://bgrabitmap.github.io/features/performance.html">Performance</a>: tips to keep drawing fast</p></li>
+</ul>
+
 <p>Here is a nice <a href="https://msegui.net/tutoriels/bgrabitmap-lazarus/tutoriel.html">introduction to BGRABitmap</a> in French.
+
+<p><h2 class=""><span id="MainClasses"></span>Main classes</h2>
+
+
+<p></p>
+
+<ul class="paragraph_spacing">
+  <li><p><a class="normal" href="BGRABitmap.TBGRABitmap.html">TBGRABitmap</a> (unit <a class="normal" href="BGRABitmap.html">BGRABitmap</a>): image with an alpha channel, with drawing functions and filters. Its methods are inherited from <a class="normal" href="BGRADefaultBitmap.TBGRADefaultBitmap.html">TBGRADefaultBitmap</a>, <a class="normal" href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a> and <a class="normal" href="BGRABitmapTypes.TCustomUniversalBitmap.html">TCustomUniversalBitmap</a>.</p></li>
+  <li><p><a class="normal" href="BGRACanvas2D.TBGRACanvas2D.html">TBGRACanvas2D</a> (unit <a class="normal" href="BGRACanvas2D.html">BGRACanvas2D</a>): canvas similar to HTML5, given by the <strong>Canvas2D</strong> property.</p></li>
+  <li><p><a class="normal" href="BGRAPath.TBGRAPath.html">TBGRAPath</a> (unit <a class="normal" href="BGRAPath.html">BGRAPath</a>): path made of lines, curves and arcs, that can also be defined with SVG syntax.</p></li>
+  <li><p><a class="normal" href="BGRASVG.TBGRASVG.html">TBGRASVG</a> (unit <a class="normal" href="BGRASVG.html">BGRASVG</a>): reads, draws, edits and writes SVG files.</p></li>
+  <li><p><a class="normal" href="BGRALayers.TBGRALayeredBitmap.html">TBGRALayeredBitmap</a> (unit <a class="normal" href="BGRALayers.html">BGRALayers</a>): image made of layers. File formats with layers are registered in units such as <a class="normal" href="BGRAOpenRaster.html">BGRAOpenRaster</a> and <a class="normal" href="BGRALazPaint.html">BGRALazPaint</a>.</p></li>
+  <li><p><a class="normal" href="BGRAGrayscaleMask.TGrayscaleMask.html">TGrayscaleMask</a> (unit <a class="normal" href="BGRAGrayscaleMask.html">BGRAGrayscaleMask</a>): mask with one byte per pixel, to apply transparency.</p></li>
+  <li><p><a class="normal" href="BGRAGradientScanner.TBGRAGradientScanner.html">TBGRAGradientScanner</a> (unit <a class="normal" href="BGRAGradientScanner.html">BGRAGradientScanner</a>): gradient that can be used to fill shapes.</p></li>
+  <li><p><a class="normal" href="BGRAAnimatedGif.TBGRAAnimatedGif.html">TBGRAAnimatedGif</a> (unit <a class="normal" href="BGRAAnimatedGif.html">BGRAAnimatedGif</a>): animated GIF images.</p></li>
+  <li><p><a class="normal" href="BGRATransform.html">BGRATransform</a> unit: affine transformations, used to move, rotate and scale.</p></li>
+</ul>
 
 <p><h2 class=""><span id="PixelFormats"></span>Pixel formats</h2>
 
@@ -57,9 +105,11 @@
   <li><p><a class="normal" href="BGRAGrayscaleMask.TGrayscaleMask.html">TGrayscaleMask</a>: linear 8 bit grayscale. It now has drawing functions, so you can prepare a mask in 8 bit per pixel, avoiding to consume memory</p></li>
   <li><p><a class="normal" href="ExpandedBitmap.TExpandedBitmap.html">TExpandedBitmap</a>: linear RGB, 16 bit per channel. It has more precision than <a class="normal" href="BGRABitmap.TBGRABitmap.html">TBGRABitmap</a> and is linear, so that <a class="normal" href="BGRABitmapTypes.html#dmLinearBlend">dmLinearBlend</a> and <a class="normal" href="BGRABitmapTypes.html#dmDrawWithTransparency">dmDrawWithTransparency</a> are equivalent.</p></li>
   <li><p><a class="normal" href="LinearRGBABitmap.TLinearRGBABitmap.html">TLinearRGBABitmap</a>: linear RGB, 32 bit per channel (single precision float). It has even more precision. Not really recommended though as it uses a lot of memory.</p></li>
-  <li><p><a class="normal" href="WordXYZABitmap.TWordXYZABitmap.html">TWordXYZABitmap</a>: XYZ, 16 bit per channel. Can store any real and reflect color with great precision (see below for remarks about XYZ).</p></li>
+  <li><p><a class="normal" href="WordXYZABitmap.TWordXYZABitmap.html">TWordXYZABitmap</a>: XYZ, 16 bit per channel. Can store any real and reflected color with great precision (see remarks about XYZ below).</p></li>
   <li><p><a class="normal" href="XYZABitmap.TXYZABitmap.html">TXYZABitmap</a>: XYZ, 32 bit per channel (single precision float). It has even more precision and also a wider range, so that it can store fluorescent colors and light sources that would otherwise saturate.</p></li>
 </ul>
+
+<p>XYZ describes colors as they are perceived, independently of any screen, Y being the luminance. Converting from or to XYZ depends on a reference white, which is D50 with a 2° observer by default. It can be changed with <a class="normal" href="BGRABitmapTypes.html#SetReferenceWhite-TXYZReferenceWhite-">SetReferenceWhite</a>.
 
 <p><h2 class=""><span id="Resources"></span>More resources</h2>
 
@@ -68,4 +118,5 @@
 
 <p>There is also an <a href="https://gilles-vasseur.developpez.com/tutoriels/transitions/bgra1/">image transitions tutorial</a> in French.
 
-<p>Lazarus forum has a <a href="https://forum.lazarus.freepascal.org/index.php/board,46.0.html">category</a> for <a class="normal" href="BGRABitmap.html">BGRABitmap</a>. To report bugs, please check <a href="https://github.com/bgrabitmap/bgrabitmap/issues">issues</a> on GitHub.</div></div></body></html>
+<p>Lazarus forum has a <a href="https://forum.lazarus.freepascal.org/index.php/board,46.0.html">category</a> for <a class="normal" href="BGRABitmap.html">BGRABitmap</a>. To report bugs, please check <a href="https://github.com/bgrabitmap/bgrabitmap/issues">issues</a> on GitHub.</div></main>
+</body></html>

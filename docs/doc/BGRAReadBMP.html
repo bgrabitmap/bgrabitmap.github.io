@@ -6,24 +6,24 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
-<h1 class="unit">Unit BGRAReadBMP
-<p class="float-boton"><a class="boton" href="https://github.com/bgrabitmap/bgrabitmap/blob/master/bgrabitmap/bgrareadbmp.pas">📄 Source code</a></p></h1>
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
+<h1 class="unit">Unit BGRAReadBMP</h1>
 <div class="sections">
-<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Uses">Uses</a></div><div class="one_section"><a class="section" href="#PasDoc-Classes">Structures</a></div><div class="one_section"><a class="section" href="#PasDoc-FuncsProcs">Functions and Procedures</a></div><div class="one_section"><a class="section" href="#PasDoc-Types">Types</a></div><div class="one_section">Constants</div><div class="one_section">Variables</div></div>
-<span id="PasDoc-Description"></span><script type="text/javascript" src="navigation.js"></script>
-<h2 class="description">Description</h2>
+<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Uses">Uses</a></div><div class="one_section"><a class="section" href="#PasDoc-Classes">Classes, Interfaces, Objects and Records</a></div><div class="one_section"><a class="section" href="#PasDoc-FuncsProcs">Functions and Procedures</a></div><div class="one_section"><a class="section" href="#PasDoc-Types">Types</a></div></div>
+<span id="PasDoc-Description"></span><h2 class="description">Description</h2>
 <p>
 BMP reader implementation</p>
 <span id="PasDoc-Uses"></span><h2 class="uses">Uses</h2>
 <ul class="useslist"><li>FPImage</li><li><a href="BGRAClasses.html">BGRAClasses</a></li><li>SysUtils</li><li>BMPcomn</li><li><a href="BGRABitmapTypes.html">BGRABitmapTypes</a></li></ul><h2 class="overview">Overview</h2>
-<span id="PasDoc-Classes"></span><h3 class="cio">Structures</h3>
+<span id="PasDoc-Classes"></span><h3 class="cio">Classes, Interfaces, Objects and Records</h3>
 <table class="classestable wide_list">
 <tr class="listheader">
 <th class="itemname">Name</th>
@@ -34,71 +34,74 @@ BMP reader implementation</p>
 <td class="itemdesc">Reader for BMP format</td>
 </tr>
 <tr class="list2">
-<td class="itemname">Packed Record&nbsp;<a class="bold" href="BGRAReadBMP.TMinimumBitmapHeader.html"><code>TMinimumBitmapHeader</code></a></td>
-<td class="itemdesc">Minimum header for BMP format (non OS/2)</td>
+<td class="itemname">Packed Record&nbsp;<a class="bold" href="BGRAReadBMP.TBitmapInfoHeaderV4.html"><code>TBitmapInfoHeaderV4</code></a></td>
+<td class="itemdesc">&nbsp;</td>
 </tr>
 <tr class="list">
+<td class="itemname">Packed Record&nbsp;<a class="bold" href="BGRAReadBMP.TMinimumBitmapHeader.html"><code>TMinimumBitmapHeader</code></a></td>
+<td class="itemdesc">Minimum header for BMP format (non OS/2 v1)</td>
+</tr>
+<tr class="list2">
 <td class="itemname">Packed Record&nbsp;<a class="bold" href="BGRAReadBMP.TOS2BitmapHeader.html"><code>TOS2BitmapHeader</code></a></td>
-<td class="itemdesc">Header for OS/2 bitmap format</td>
+<td class="itemdesc">Header for OS/2 v1 bitmap format</td>
 </tr>
 </table>
 <span id="PasDoc-FuncsProcs"></span><h3 class="summary">Functions and Procedures</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="itemcode"><code>function <strong><a href="#MakeBitmapFileHeader-TStream-">MakeBitmapFileHeader</a></strong>(AData: <a href="BGRAClasses.html#TStream">TStream</a>): <a href="#TBitMapFileHeader">TBitMapFileHeader</a>;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAReadBMP.html#MakeBitmapFileHeader-TStream-">MakeBitmapFileHeader</a></strong>(AData: <a href="BGRAClasses.html#TStream">TStream</a>): <a href="BGRAReadBMP.html#TBitMapFileHeader">TBitMapFileHeader</a>;</code></td>
 </tr>
 </table>
 <span id="PasDoc-Types"></span><h3 class="summary">Types</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#TBitMapFileHeader">TBitMapFileHeader</a></strong> = BMPcomn.TBitMapFileHeader;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAReadBMP.html#TBitMapFileHeader">TBitMapFileHeader</a></strong> = BMPcomn.TBitMapFileHeader;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code><strong><a href="#TBitMapInfoHeader">TBitMapInfoHeader</a></strong> = BMPcomn.TBitMapInfoHeader;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAReadBMP.html#TBitMapInfoHeader">TBitMapInfoHeader</a></strong> = BMPcomn.TBitMapInfoHeader;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#TBitmapSubFormat">TBitmapSubFormat</a></strong> = (...);</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAReadBMP.html#TBitmapSubFormat">TBitmapSubFormat</a></strong> = (...);</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code><strong><a href="#TBMPTransparencyOption">TBMPTransparencyOption</a></strong> = (...);</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAReadBMP.html#TBMPTransparencyOption">TBMPTransparencyOption</a></strong> = (...);</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#TProgressProc-integer-boolean-">TProgressProc</a></strong> = procedure(Percent: integer; var ShouldContinue: boolean) of object;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAReadBMP.html#TProgressProc">TProgressProc</a></strong> = procedure(Percent: integer; var ShouldContinue: boolean) of object;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code><strong><a href="#TReadScanlineProc-Integer-TStream-">TReadScanlineProc</a></strong> = procedure(Row : Integer; Stream : <a href="BGRAClasses.html#TStream">TStream</a>) of object;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAReadBMP.html#TReadScanlineProc">TReadScanlineProc</a></strong> = procedure(Row : Integer; Stream : <a href="BGRAClasses.html#TStream">TStream</a>) of object;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#TWriteScanlineProc-Integer-TFPCustomImage-">TWriteScanlineProc</a></strong> = procedure(Row : Integer; Img : TFPCustomImage) of object;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAReadBMP.html#TWriteScanlineProc">TWriteScanlineProc</a></strong> = procedure(Row : Integer; Img : TFPCustomImage) of object;</code></td>
 </tr>
 </table>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <h3 class="detail">Functions and Procedures</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="itemcode"><span id="MakeBitmapFileHeader-TStream-"></span><code>function <strong>MakeBitmapFileHeader</strong>(AData: <a href="BGRAClasses.html#TStream">TStream</a>): <a href="#TBitMapFileHeader">TBitMapFileHeader</a>;</code></td>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="MakeBitmapFileHeader-TStream-"></span><code>function <strong>MakeBitmapFileHeader</strong>(AData: <a href="BGRAClasses.html#TStream">TStream</a>): <a href="BGRAReadBMP.html#TBitMapFileHeader">TBitMapFileHeader</a>;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
 <h3 class="detail">Types</h3>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="TBitMapFileHeader"></span><code><strong>TBitMapFileHeader</strong> = BMPcomn.TBitMapFileHeader;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="TBitMapInfoHeader"></span><code><strong>TBitMapInfoHeader</strong> = BMPcomn.TBitMapInfoHeader;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="TBitmapSubFormat"></span><code><strong>TBitmapSubFormat</strong> = (...);</code></td>
 </tr>
 <tr><td colspan="1">
@@ -113,8 +116,8 @@ BMP reader implementation</p>
 </ul>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="TBMPTransparencyOption"></span><code><strong>TBMPTransparencyOption</strong> = (...);</code></td>
 </tr>
 <tr><td colspan="1">
@@ -129,25 +132,26 @@ BMP reader implementation</p>
 </ul>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="itemcode"><span id="TProgressProc-integer-boolean-"></span><code><strong>TProgressProc</strong> = procedure(Percent: integer; var ShouldContinue: boolean) of object;</code></td>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="TProgressProc"></span><code><strong>TProgressProc</strong> = procedure(Percent: integer; var ShouldContinue: boolean) of object;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="itemcode"><span id="TReadScanlineProc-Integer-TStream-"></span><code><strong>TReadScanlineProc</strong> = procedure(Row : Integer; Stream : <a href="BGRAClasses.html#TStream">TStream</a>) of object;</code></td>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="TReadScanlineProc"></span><code><strong>TReadScanlineProc</strong> = procedure(Row : Integer; Stream : <a href="BGRAClasses.html#TStream">TStream</a>) of object;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="itemcode"><span id="TWriteScanlineProc-Integer-TFPCustomImage-"></span><code><strong>TWriteScanlineProc</strong> = procedure(Row : Integer; Img : TFPCustomImage) of object;</code></td>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="TWriteScanlineProc"></span><code><strong>TWriteScanlineProc</strong> = procedure(Row : Integer; Img : TFPCustomImage) of object;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-</div></div></body></html>
+</div></main>
+</body></html>

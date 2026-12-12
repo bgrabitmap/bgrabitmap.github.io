@@ -6,13 +6,15 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
 <span id="TCustomSerializedObject"></span><h1 class="cio">Class TCustomSerializedObject</h1>
 <div class="sections">
 <div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section"><a class="section" href="#PasDoc-Fields">Fields</a></div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div><div class="one_section"><a class="section" href="#PasDoc-Properties">Properties</a></div></div>
@@ -22,7 +24,6 @@
 <h2 class="declaration">Declaration</h2>
 <p class="declaration">
 <code>type TCustomSerializedObject = class(TObject)</code></p>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <p>
 Abstract class for a serialized .NET object</p>
@@ -31,244 +32,244 @@ Abstract class for a serialized .NET object</p>
 <li class="thisitem">TCustomSerializedObject</li></ul><h2 class="overview">Overview</h2>
 <span id="PasDoc-Fields"></span><h3 class="summary">Fields</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code><strong><a href="#FContainer">FContainer</a></strong>: <a href="BGRADNetDeserial.TDotNetDeserialization.html">TDotNetDeserialization</a>;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code><strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#FContainer">FContainer</a></strong>: <a href="BGRADNetDeserial.TDotNetDeserialization.html">TDotNetDeserialization</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code><strong><a href="#idObject">idObject</a></strong>:   LongWord;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code><strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#idObject">idObject</a></strong>:   LongWord;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code><strong><a href="#inToString">inToString</a></strong>: boolean;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code><strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#inToString">inToString</a></strong>: boolean;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code><strong><a href="#refCount">refCount</a></strong>:   integer;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code><strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#refCount">refCount</a></strong>:   integer;</code></td>
 </tr>
 </table>
 <span id="PasDoc-Methods"></span><h3 class="summary">Methods</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>constructor <strong><a href="#Create-TDotNetDeserialization-">Create</a></strong>(container: <a href="BGRADNetDeserial.TDotNetDeserialization.html">TDotNetDeserialization</a>); virtual;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>constructor <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#Create-TDotNetDeserialization-">Create</a></strong>(container: <a href="BGRADNetDeserial.TDotNetDeserialization.html">TDotNetDeserialization</a>); virtual;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetFieldIndex-string-">GetFieldIndex</a></strong>(Name: string): integer;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldIndex-string-">GetFieldIndex</a></strong>(Name: string): integer;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetFieldAsString-string-">GetFieldAsString</a></strong>(Name: string): string; overload;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldAsString-LongWord-">GetFieldAsString</a></strong>(Index: LongWord): string; overload; virtual; abstract;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetFieldAsString-LongWord-">GetFieldAsString</a></strong>(Index: LongWord): string; overload; virtual; abstract;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldAsString-string-">GetFieldAsString</a></strong>(Name: string): string; overload;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetFieldCount">GetFieldCount</a></strong>: LongWord; virtual; abstract;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldCount">GetFieldCount</a></strong>: LongWord; virtual; abstract;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetFieldName-LongWord-">GetFieldName</a></strong>(Index: LongWord): string; virtual; abstract;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldName-LongWord-">GetFieldName</a></strong>(Index: LongWord): string; virtual; abstract;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetFieldTypeAsString-LongWord-">GetFieldTypeAsString</a></strong>(Index: LongWord): string; virtual; abstract;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldTypeAsString-LongWord-">GetFieldTypeAsString</a></strong>(Index: LongWord): string; virtual; abstract;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetTypeAsString">GetTypeAsString</a></strong>: string; virtual; abstract;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#GetTypeAsString">GetTypeAsString</a></strong>: string; virtual; abstract;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#IsReferenceType-LongWord-">IsReferenceType</a></strong>(index: LongWord): boolean; virtual; abstract;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#IsReferenceType-LongWord-">IsReferenceType</a></strong>(index: LongWord): boolean; virtual; abstract;</code></td>
 </tr>
 </table>
 <span id="PasDoc-Properties"></span><h3 class="summary">Properties</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>property <strong><a href="#FieldAsString">FieldAsString</a></strong>[Index: LongWord]: string read <a href="#GetFieldAsString-string-">GetFieldAsString</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#FieldAsString">FieldAsString</a></strong>[Index: LongWord]: string read <a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldAsString-string-">GetFieldAsString</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>property <strong><a href="#FieldByNameAsString">FieldByNameAsString</a></strong>[Name: string]: string read <a href="#GetFieldAsString-string-">GetFieldAsString</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#FieldByNameAsString">FieldByNameAsString</a></strong>[Name: string]: string read <a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldAsString-string-">GetFieldAsString</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>property <strong><a href="#FieldCount">FieldCount</a></strong>: LongWord read <a href="#GetFieldCount">GetFieldCount</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#FieldCount">FieldCount</a></strong>: LongWord read <a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldCount">GetFieldCount</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>property <strong><a href="#FieldName">FieldName</a></strong>[Index: LongWord]: string read <a href="#GetFieldName-LongWord-">GetFieldName</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#FieldName">FieldName</a></strong>[Index: LongWord]: string read <a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldName-LongWord-">GetFieldName</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>property <strong><a href="#FieldTypeAsString">FieldTypeAsString</a></strong>[Index: LongWord]: string read <a href="#GetFieldTypeAsString-LongWord-">GetFieldTypeAsString</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#FieldTypeAsString">FieldTypeAsString</a></strong>[Index: LongWord]: string read <a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldTypeAsString-LongWord-">GetFieldTypeAsString</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>property <strong><a href="#TypeAsString">TypeAsString</a></strong>: string read <a href="#GetTypeAsString">GetTypeAsString</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRADNetDeserial.TCustomSerializedObject.html#TypeAsString">TypeAsString</a></strong>: string read <a href="BGRADNetDeserial.TCustomSerializedObject.html#GetTypeAsString">GetTypeAsString</a>;</code></td>
 </tr>
 </table>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <h3 class="detail">Fields</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="FContainer"></span><code><strong>FContainer</strong>: <a href="BGRADNetDeserial.TDotNetDeserialization.html">TDotNetDeserialization</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="idObject"></span><code><strong>idObject</strong>:   LongWord;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="inToString"></span><code><strong>inToString</strong>: boolean;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="refCount"></span><code><strong>refCount</strong>:   integer;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
 <h3 class="detail">Methods</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="Create-TDotNetDeserialization-"></span><code>constructor <strong>Create</strong>(container: <a href="BGRADNetDeserial.TDotNetDeserialization.html">TDotNetDeserialization</a>); virtual;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="GetFieldIndex-string-"></span><code>function <strong>GetFieldIndex</strong>(Name: string): integer;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><span id="GetFieldAsString-string-"></span><code>function <strong>GetFieldAsString</strong>(Name: string): string; overload;</code></td>
-</tr>
-<tr><td colspan="2">
-<p class="nodescription">This item has no description.</p></td></tr>
-</table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="GetFieldAsString-LongWord-"></span><code>function <strong>GetFieldAsString</strong>(Index: LongWord): string; overload; virtual; abstract;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="GetFieldAsString-string-"></span><code>function <strong>GetFieldAsString</strong>(Name: string): string; overload;</code></td>
+</tr>
+<tr><td colspan="2">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="GetFieldCount"></span><code>function <strong>GetFieldCount</strong>: LongWord; virtual; abstract;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="GetFieldName-LongWord-"></span><code>function <strong>GetFieldName</strong>(Index: LongWord): string; virtual; abstract;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="GetFieldTypeAsString-LongWord-"></span><code>function <strong>GetFieldTypeAsString</strong>(Index: LongWord): string; virtual; abstract;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="GetTypeAsString"></span><code>function <strong>GetTypeAsString</strong>: string; virtual; abstract;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="IsReferenceType-LongWord-"></span><code>function <strong>IsReferenceType</strong>(index: LongWord): boolean; virtual; abstract;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
 <h3 class="detail">Properties</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="FieldAsString"></span><code>property <strong>FieldAsString</strong>[Index: LongWord]: string read <a href="#GetFieldAsString-string-">GetFieldAsString</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="FieldAsString"></span><code>property <strong>FieldAsString</strong>[Index: LongWord]: string read <a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldAsString-string-">GetFieldAsString</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="FieldByNameAsString"></span><code>property <strong>FieldByNameAsString</strong>[Name: string]: string read <a href="#GetFieldAsString-string-">GetFieldAsString</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="FieldByNameAsString"></span><code>property <strong>FieldByNameAsString</strong>[Name: string]: string read <a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldAsString-string-">GetFieldAsString</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="FieldCount"></span><code>property <strong>FieldCount</strong>: LongWord read <a href="#GetFieldCount">GetFieldCount</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="FieldCount"></span><code>property <strong>FieldCount</strong>: LongWord read <a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldCount">GetFieldCount</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="FieldName"></span><code>property <strong>FieldName</strong>[Index: LongWord]: string read <a href="#GetFieldName-LongWord-">GetFieldName</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="FieldName"></span><code>property <strong>FieldName</strong>[Index: LongWord]: string read <a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldName-LongWord-">GetFieldName</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="FieldTypeAsString"></span><code>property <strong>FieldTypeAsString</strong>[Index: LongWord]: string read <a href="#GetFieldTypeAsString-LongWord-">GetFieldTypeAsString</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="FieldTypeAsString"></span><code>property <strong>FieldTypeAsString</strong>[Index: LongWord]: string read <a href="BGRADNetDeserial.TCustomSerializedObject.html#GetFieldTypeAsString-LongWord-">GetFieldTypeAsString</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="TypeAsString"></span><code>property <strong>TypeAsString</strong>: string read <a href="#GetTypeAsString">GetTypeAsString</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="TypeAsString"></span><code>property <strong>TypeAsString</strong>: string read <a href="BGRADNetDeserial.TCustomSerializedObject.html#GetTypeAsString">GetTypeAsString</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-</div></div></body></html>
+</div></main>
+</body></html>

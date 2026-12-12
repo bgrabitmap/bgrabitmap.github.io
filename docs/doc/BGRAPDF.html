@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>BGRABitmap: BGRAPDF</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
+
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
+</head>
+<body>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div style="clear: both"></div>
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
+<h1 class="unit">Unit BGRAPDF</h1>
+<div class="sections">
+<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Uses">Uses</a></div><div class="one_section"><a class="section" href="#PasDoc-Classes">Classes, Interfaces, Objects and Records</a></div><div class="one_section"><a class="section" href="#PasDoc-Types">Types</a></div><div class="one_section"><a class="section" href="#PasDoc-Constants">Constants</a></div></div>
+<span id="PasDoc-Description"></span><h2 class="description">Description</h2>
+<p>
+<strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong>*
+
+<p>(c) 2025 - Massimo Magnano
+
+<p><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong><strong></strong>
+
+<p>PDF Document that allows you to specify ColorSpace and BitPerComponent of an image</p>
+<span id="PasDoc-Uses"></span><h2 class="uses">Uses</h2>
+<ul class="useslist"><li>Classes</li><li>SysUtils</li><li>fpPDF</li></ul><h2 class="overview">Overview</h2>
+<span id="PasDoc-Classes"></span><h3 class="cio">Classes, Interfaces, Objects and Records</h3>
+<table class="classestable wide_list">
+<tr class="listheader">
+<th class="itemname">Name</th>
+<th class="itemdesc">Description</th>
+</tr>
+<tr class="list">
+<td class="itemname">Class&nbsp;<a class="bold" href="BGRAPDF.TBGRAPDFDocument.html"><code>TBGRAPDFDocument</code></a></td>
+<td class="itemdesc"><code>TBGRAPDFDocument</code></td>
+</tr>
+<tr class="list2">
+<td class="itemname">Class&nbsp;<a class="bold" href="BGRAPDF.TBGRAPDFImageItem.html"><code>TBGRAPDFImageItem</code></a></td>
+<td class="itemdesc"><code>TBGRAPDFImageItem</code></td>
+</tr>
+</table>
+<span id="PasDoc-Types"></span><h3 class="summary">Types</h3>
+<table class="summary wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAPDF.html#TPDFColorSpace">TPDFColorSpace</a></strong> = (...);</code></td>
+</tr>
+</table>
+<span id="PasDoc-Constants"></span><h3 class="summary">Constants</h3>
+<table class="summary wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAPDF.html#PDFColorSpace">PDFColorSpace</a></strong> : array[<a href="BGRAPDF.html#TPDFColorSpace">TPDFColorSpace</a>] of String = (
+      'DeviceCMYK', 
+      'DeviceGray',
+      'DeviceN',
+      'DeviceRGB',
+      'CalGray',     
+      'CalRGB',
+      'Lab',
+      'ICCBased',
+      'Indexed',     
+      'Pattern',
+      'Separation');</code></td>
+</tr>
+</table>
+<h2 class="description">Description</h2>
+<h3 class="detail">Types</h3>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="TPDFColorSpace"></span><code><strong>TPDFColorSpace</strong> = (...);</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p><h6 class="description_section">Values</h6>
+<ul>
+<li>
+<span id="csDeviceCMYK">csDeviceCMYK</span></li>
+<li>
+<span id="csDeviceGray">csDeviceGray</span>: Device-dependent names</li>
+<li>
+<span id="csDeviceN">csDeviceN</span></li>
+<li>
+<span id="csDeviceRGB">csDeviceRGB</span></li>
+<li>
+<span id="csCalGray">csCalGray</span></li>
+<li>
+<span id="csCalRGB">csCalRGB</span>: Device-independent names</li>
+<li>
+<span id="csLab">csLab</span></li>
+<li>
+<span id="csICCBased">csICCBased</span></li>
+<li>
+<span id="csIndexed">csIndexed</span></li>
+<li>
+<span id="csPattern">csPattern</span>: Special names</li>
+<li>
+<span id="csSeparation">csSeparation</span></li>
+</ul>
+</td></tr>
+</table>
+<h3 class="detail">Constants</h3>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="PDFColorSpace"></span><code><strong>PDFColorSpace</strong> : array[<a href="BGRAPDF.html#TPDFColorSpace">TPDFColorSpace</a>] of String = (
+      'DeviceCMYK', 
+      'DeviceGray',
+      'DeviceN',
+      'DeviceRGB',
+      'CalGray',     
+      'CalRGB',
+      'Lab',
+      'ICCBased',
+      'Indexed',     
+      'Pattern',
+      'Separation');</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+</div></main>
+</body></html>

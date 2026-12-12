@@ -6,23 +6,24 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
 <span id="TBGRAColorQuantizer"></span><h1 class="cio">Class TBGRAColorQuantizer</h1>
 <div class="sections">
-<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section">Fields</div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div><div class="one_section">Properties</div></div>
+<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div></div>
 <span id="PasDoc-Description"></span><h2 class="unit">Unit</h2>
 <p class="unitlink">
 <a href="BGRAColorQuantization.html">BGRAColorQuantization</a></p>
 <h2 class="declaration">Declaration</h2>
 <p class="declaration">
 <code>type TBGRAColorQuantizer = class(<a class="normal" href="BGRAPalette.TBGRACustomColorQuantizer.html">TBGRACustomColorQuantizer</a>)</code></p>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <p>
 Implementation of color quantization.</p>
@@ -52,176 +53,176 @@ Implementation of color quantization.</p>
 <li class="thisitem">TBGRAColorQuantizer</li></ul><h2 class="overview">Overview</h2>
 <span id="PasDoc-Methods"></span><h3 class="summary">Methods</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>constructor <strong><a href="#Create-TBGRACustomBitmap-TAlphaChannelPaletteOption-">Create</a></strong>(ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; AAlpha: <a href="BGRABitmapTypes.html#TAlphaChannelPaletteOption">TAlphaChannelPaletteOption</a>); <a href="BGRAPalette.TBGRACustomColorQuantizer.html#Create-TBGRACustomBitmap-TAlphaChannelPaletteOption-">override</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>constructor <strong><a href="BGRAColorQuantization.TBGRAColorQuantizer.html#Create-TBGRACustomBitmap-TAlphaChannelPaletteOption-">Create</a></strong>(ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; AAlpha: <a href="BGRABitmapTypes.html#TAlphaChannelPaletteOption">TAlphaChannelPaletteOption</a>); override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>constructor <strong><a href="#Create-TBGRACustomPalette-boolean-">Create</a></strong>(APalette: <a href="BGRAPalette.TBGRACustomPalette.html">TBGRACustomPalette</a>; ASeparateAlphaChannel: boolean); <a href="BGRAPalette.TBGRACustomColorQuantizer.html#Create-TBGRACustomPalette-boolean-">override</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>constructor <strong><a href="BGRAColorQuantization.TBGRAColorQuantizer.html#Create-TBGRACustomBitmap-TAlphaChannelPaletteOption-integer-">Create</a></strong>(ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; AAlpha: <a href="BGRABitmapTypes.html#TAlphaChannelPaletteOption">TAlphaChannelPaletteOption</a>; AReductionColorCount: integer); override;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>constructor <strong><a href="#Create-TBGRACustomBitmap-TAlphaChannelPaletteOption-integer-">Create</a></strong>(ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; AAlpha: <a href="BGRABitmapTypes.html#TAlphaChannelPaletteOption">TAlphaChannelPaletteOption</a>; AReductionColorCount: integer); <a href="BGRAPalette.TBGRACustomColorQuantizer.html#Create-TBGRACustomBitmap-TAlphaChannelPaletteOption-integer-">override</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>constructor <strong><a href="BGRAColorQuantization.TBGRAColorQuantizer.html#Create-TBGRACustomPalette-boolean-">Create</a></strong>(APalette: <a href="BGRAPalette.TBGRACustomPalette.html">TBGRACustomPalette</a>; ASeparateAlphaChannel: boolean); override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>constructor <strong><a href="#Create-TBGRACustomPalette-boolean-integer-">Create</a></strong>(APalette: <a href="BGRAPalette.TBGRACustomPalette.html">TBGRACustomPalette</a>; ASeparateAlphaChannel: boolean; AReductionColorCount: integer); <a href="BGRAPalette.TBGRACustomColorQuantizer.html#Create-TBGRACustomPalette-boolean-integer-">override</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>constructor <strong><a href="BGRAColorQuantization.TBGRAColorQuantizer.html#Create-TBGRACustomPalette-boolean-integer-">Create</a></strong>(APalette: <a href="BGRAPalette.TBGRACustomPalette.html">TBGRACustomPalette</a>; ASeparateAlphaChannel: boolean; AReductionColorCount: integer); override;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>destructor <strong><a href="#Destroy">Destroy</a></strong>; override;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>destructor <strong><a href="BGRAColorQuantization.TBGRAColorQuantizer.html#Destroy">Destroy</a></strong>; override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetDitheredBitmap-TDitheringAlgorithm-TBGRACustomBitmap-TRect-">GetDitheredBitmap</a></strong>(AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; ABounds: <a href="BGRAClasses.html#TRect">TRect</a>): <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; overload; <a href="BGRAPalette.TBGRACustomColorQuantizer.html#GetDitheredBitmap-TDitheringAlgorithm-TBGRACustomBitmap-TRect-">override</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAColorQuantization.TBGRAColorQuantizer.html#GetDitheredBitmap-TDitheringAlgorithm-TBGRACustomBitmap-TRect-">GetDitheredBitmap</a></strong>(AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; ABounds: <a href="BGRAClasses.html#TRect">TRect</a>): <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; overload; override;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetDitheredBitmapIndexedData-integer-TRawImageByteOrder-TDitheringAlgorithm-TBGRACustomBitmap-PtrInt-">GetDitheredBitmapIndexedData</a></strong>(ABitDepth: integer; AByteOrder: <a href="BGRABitmapTypes.html#TRawImageByteOrder">TRawImageByteOrder</a>; AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; out AScanlineSize: PtrInt): Pointer; overload; <a href="BGRAPalette.TBGRACustomColorQuantizer.html#GetDitheredBitmapIndexedData-integer-TRawImageByteOrder-TDitheringAlgorithm-TBGRACustomBitmap-PtrInt-">override</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAColorQuantization.TBGRAColorQuantizer.html#GetDitheredBitmapIndexedData-integer-TRawImageByteOrder-TDitheringAlgorithm-TBGRACustomBitmap-PtrInt-">GetDitheredBitmapIndexedData</a></strong>(ABitDepth: integer; AByteOrder: <a href="BGRABitmapTypes.html#TRawImageByteOrder">TRawImageByteOrder</a>; AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; out AScanlineSize: PtrInt): Pointer; overload; override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetPalette">GetPalette</a></strong>: <a href="BGRAPalette.TBGRACustomApproxPalette.html">TBGRACustomApproxPalette</a>; <a href="BGRAPalette.TBGRACustomColorQuantizer.html#GetPalette">override</a>;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAColorQuantization.TBGRAColorQuantizer.html#GetPalette">GetPalette</a></strong>: <a href="BGRAPalette.TBGRACustomApproxPalette.html">TBGRACustomApproxPalette</a>; override;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetReductionColorCount">GetReductionColorCount</a></strong>: integer; <a href="BGRAPalette.TBGRACustomColorQuantizer.html#GetReductionColorCount">override</a>;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAColorQuantization.TBGRAColorQuantizer.html#GetReductionColorCount">GetReductionColorCount</a></strong>: integer; override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetSourceColor-integer-">GetSourceColor</a></strong>(AIndex: integer): <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; <a href="BGRAPalette.TBGRACustomColorQuantizer.html#GetSourceColor-integer-">override</a>;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAColorQuantization.TBGRAColorQuantizer.html#GetSourceColor-integer-">GetSourceColor</a></strong>(AIndex: integer): <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; override;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetSourceColorCount">GetSourceColorCount</a></strong>: Integer; <a href="BGRAPalette.TBGRACustomColorQuantizer.html#GetSourceColorCount">override</a>;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAColorQuantization.TBGRAColorQuantizer.html#GetSourceColorCount">GetSourceColorCount</a></strong>: Integer; override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#ApplyDitheringInplace-TDitheringAlgorithm-TBGRACustomBitmap-TRect-">ApplyDitheringInplace</a></strong>(AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; ABounds: <a href="BGRAClasses.html#TRect">TRect</a>); <a href="BGRAPalette.TBGRACustomColorQuantizer.html#ApplyDitheringInplace-TDitheringAlgorithm-TBGRACustomBitmap-TRect-">override</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAColorQuantization.TBGRAColorQuantizer.html#ApplyDitheringInplace-TDitheringAlgorithm-TBGRACustomBitmap-TRect-">ApplyDitheringInplace</a></strong>(AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; ABounds: <a href="BGRAClasses.html#TRect">TRect</a>); override;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#SaveBitmapToStream-TDitheringAlgorithm-TBGRACustomBitmap-TStream-TBGRAImageFormat-">SaveBitmapToStream</a></strong>(AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; AStream: <a href="BGRAClasses.html#TStream">TStream</a>; AFormat: <a href="BGRABitmapTypes.html#TBGRAImageFormat">TBGRAImageFormat</a>); <a href="BGRAPalette.TBGRACustomColorQuantizer.html#SaveBitmapToStream-TDitheringAlgorithm-TBGRACustomBitmap-TStream-TBGRAImageFormat-">override</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAColorQuantization.TBGRAColorQuantizer.html#SaveBitmapToStream-TDitheringAlgorithm-TBGRACustomBitmap-TStream-TBGRAImageFormat-">SaveBitmapToStream</a></strong>(AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; AStream: <a href="BGRAClasses.html#TStream">TStream</a>; AFormat: <a href="BGRABitmapTypes.html#TBGRAImageFormat">TBGRAImageFormat</a>); override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#SetReductionColorCount-Integer-">SetReductionColorCount</a></strong>(AValue: Integer); <a href="BGRAPalette.TBGRACustomColorQuantizer.html#SetReductionColorCount-Integer-">override</a>;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAColorQuantization.TBGRAColorQuantizer.html#SetReductionColorCount-Integer-">SetReductionColorCount</a></strong>(AValue: Integer); override;</code></td>
 </tr>
 </table>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <h3 class="detail">Methods</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="Create-TBGRACustomBitmap-TAlphaChannelPaletteOption-"></span><code>constructor <strong>Create</strong>(ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; AAlpha: <a href="BGRABitmapTypes.html#TAlphaChannelPaletteOption">TAlphaChannelPaletteOption</a>); <a href="BGRAPalette.TBGRACustomColorQuantizer.html#Create-TBGRACustomBitmap-TAlphaChannelPaletteOption-">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="Create-TBGRACustomBitmap-TAlphaChannelPaletteOption-"></span><code>constructor <strong>Create</strong>(ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; AAlpha: <a href="BGRABitmapTypes.html#TAlphaChannelPaletteOption">TAlphaChannelPaletteOption</a>); override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="Create-TBGRACustomPalette-boolean-"></span><code>constructor <strong>Create</strong>(APalette: <a href="BGRAPalette.TBGRACustomPalette.html">TBGRACustomPalette</a>; ASeparateAlphaChannel: boolean); <a href="BGRAPalette.TBGRACustomColorQuantizer.html#Create-TBGRACustomPalette-boolean-">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="Create-TBGRACustomBitmap-TAlphaChannelPaletteOption-integer-"></span><code>constructor <strong>Create</strong>(ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; AAlpha: <a href="BGRABitmapTypes.html#TAlphaChannelPaletteOption">TAlphaChannelPaletteOption</a>; AReductionColorCount: integer); override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="Create-TBGRACustomBitmap-TAlphaChannelPaletteOption-integer-"></span><code>constructor <strong>Create</strong>(ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; AAlpha: <a href="BGRABitmapTypes.html#TAlphaChannelPaletteOption">TAlphaChannelPaletteOption</a>; AReductionColorCount: integer); <a href="BGRAPalette.TBGRACustomColorQuantizer.html#Create-TBGRACustomBitmap-TAlphaChannelPaletteOption-integer-">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="Create-TBGRACustomPalette-boolean-"></span><code>constructor <strong>Create</strong>(APalette: <a href="BGRAPalette.TBGRACustomPalette.html">TBGRACustomPalette</a>; ASeparateAlphaChannel: boolean); override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="Create-TBGRACustomPalette-boolean-integer-"></span><code>constructor <strong>Create</strong>(APalette: <a href="BGRAPalette.TBGRACustomPalette.html">TBGRACustomPalette</a>; ASeparateAlphaChannel: boolean; AReductionColorCount: integer); <a href="BGRAPalette.TBGRACustomColorQuantizer.html#Create-TBGRACustomPalette-boolean-integer-">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="Create-TBGRACustomPalette-boolean-integer-"></span><code>constructor <strong>Create</strong>(APalette: <a href="BGRAPalette.TBGRACustomPalette.html">TBGRACustomPalette</a>; ASeparateAlphaChannel: boolean; AReductionColorCount: integer); override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="Destroy"></span><code>destructor <strong>Destroy</strong>; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="GetDitheredBitmap-TDitheringAlgorithm-TBGRACustomBitmap-TRect-"></span><code>function <strong>GetDitheredBitmap</strong>(AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; ABounds: <a href="BGRAClasses.html#TRect">TRect</a>): <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; overload; <a href="BGRAPalette.TBGRACustomColorQuantizer.html#GetDitheredBitmap-TDitheringAlgorithm-TBGRACustomBitmap-TRect-">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="GetDitheredBitmap-TDitheringAlgorithm-TBGRACustomBitmap-TRect-"></span><code>function <strong>GetDitheredBitmap</strong>(AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; ABounds: <a href="BGRAClasses.html#TRect">TRect</a>): <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; overload; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="GetDitheredBitmapIndexedData-integer-TRawImageByteOrder-TDitheringAlgorithm-TBGRACustomBitmap-PtrInt-"></span><code>function <strong>GetDitheredBitmapIndexedData</strong>(ABitDepth: integer; AByteOrder: <a href="BGRABitmapTypes.html#TRawImageByteOrder">TRawImageByteOrder</a>; AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; out AScanlineSize: PtrInt): Pointer; overload; <a href="BGRAPalette.TBGRACustomColorQuantizer.html#GetDitheredBitmapIndexedData-integer-TRawImageByteOrder-TDitheringAlgorithm-TBGRACustomBitmap-PtrInt-">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="GetDitheredBitmapIndexedData-integer-TRawImageByteOrder-TDitheringAlgorithm-TBGRACustomBitmap-PtrInt-"></span><code>function <strong>GetDitheredBitmapIndexedData</strong>(ABitDepth: integer; AByteOrder: <a href="BGRABitmapTypes.html#TRawImageByteOrder">TRawImageByteOrder</a>; AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; out AScanlineSize: PtrInt): Pointer; overload; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><span id="GetPalette"></span><code>function <strong>GetPalette</strong>: <a href="BGRAPalette.TBGRACustomApproxPalette.html">TBGRACustomApproxPalette</a>; <a href="BGRAPalette.TBGRACustomColorQuantizer.html#GetPalette">override</a>;</code></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="GetPalette"></span><code>function <strong>GetPalette</strong>: <a href="BGRAPalette.TBGRACustomApproxPalette.html">TBGRACustomApproxPalette</a>; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><span id="GetReductionColorCount"></span><code>function <strong>GetReductionColorCount</strong>: integer; <a href="BGRAPalette.TBGRACustomColorQuantizer.html#GetReductionColorCount">override</a>;</code></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="GetReductionColorCount"></span><code>function <strong>GetReductionColorCount</strong>: integer; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><span id="GetSourceColor-integer-"></span><code>function <strong>GetSourceColor</strong>(AIndex: integer): <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; <a href="BGRAPalette.TBGRACustomColorQuantizer.html#GetSourceColor-integer-">override</a>;</code></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="GetSourceColor-integer-"></span><code>function <strong>GetSourceColor</strong>(AIndex: integer): <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><span id="GetSourceColorCount"></span><code>function <strong>GetSourceColorCount</strong>: Integer; <a href="BGRAPalette.TBGRACustomColorQuantizer.html#GetSourceColorCount">override</a>;</code></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="GetSourceColorCount"></span><code>function <strong>GetSourceColorCount</strong>: Integer; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="ApplyDitheringInplace-TDitheringAlgorithm-TBGRACustomBitmap-TRect-"></span><code>procedure <strong>ApplyDitheringInplace</strong>(AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; ABounds: <a href="BGRAClasses.html#TRect">TRect</a>); <a href="BGRAPalette.TBGRACustomColorQuantizer.html#ApplyDitheringInplace-TDitheringAlgorithm-TBGRACustomBitmap-TRect-">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="ApplyDitheringInplace-TDitheringAlgorithm-TBGRACustomBitmap-TRect-"></span><code>procedure <strong>ApplyDitheringInplace</strong>(AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; ABounds: <a href="BGRAClasses.html#TRect">TRect</a>); override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="SaveBitmapToStream-TDitheringAlgorithm-TBGRACustomBitmap-TStream-TBGRAImageFormat-"></span><code>procedure <strong>SaveBitmapToStream</strong>(AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; AStream: <a href="BGRAClasses.html#TStream">TStream</a>; AFormat: <a href="BGRABitmapTypes.html#TBGRAImageFormat">TBGRAImageFormat</a>); <a href="BGRAPalette.TBGRACustomColorQuantizer.html#SaveBitmapToStream-TDitheringAlgorithm-TBGRACustomBitmap-TStream-TBGRAImageFormat-">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="SaveBitmapToStream-TDitheringAlgorithm-TBGRACustomBitmap-TStream-TBGRAImageFormat-"></span><code>procedure <strong>SaveBitmapToStream</strong>(AAlgorithm: <a href="BGRABitmapTypes.html#TDitheringAlgorithm">TDitheringAlgorithm</a>; ABitmap: <a href="BGRABitmapTypes.TBGRACustomBitmap.html">TBGRACustomBitmap</a>; AStream: <a href="BGRAClasses.html#TStream">TStream</a>; AFormat: <a href="BGRABitmapTypes.html#TBGRAImageFormat">TBGRAImageFormat</a>); override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><span id="SetReductionColorCount-Integer-"></span><code>procedure <strong>SetReductionColorCount</strong>(AValue: Integer); <a href="BGRAPalette.TBGRACustomColorQuantizer.html#SetReductionColorCount-Integer-">override</a>;</code></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="SetReductionColorCount-Integer-"></span><code>procedure <strong>SetReductionColorCount</strong>(AValue: Integer); override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-</div></div></body></html>
+</div></main>
+</body></html>
