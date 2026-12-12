@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Performance with BGRABitmap: direct pixel access, drawing once and copying, and choosing between speed and quality, with code examples.">
+    <title>Performance - BGRABitmap</title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/features.css">
+</head>
+
+<body class="featureBody">
+    <header>
+        <nav class="navbar fixed-top navbar-expand navbar-light bg-light p-10px">
+            <a class="navbar-brand" href="../index.html">BGRABitmap<small>.</small></a>
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" href="../index.html#linkFeatures">Features</a></li>
+                <li class="nav-item"><a class="nav-link" href="../doc/index.html">Documentation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="featurePage">
+        <h1>Performance</h1>
+        <p class="lead">
+            BGRABitmap stores pixels in memory in a simple format and draws them itself, without depending on
+            the operating system. Knowing a few techniques helps to keep programs fast, even on modest hardware.
+        </p>
+        <p>
+            Add <code>BGRABitmap</code> and <code>BGRABitmapTypes</code> to the <code>uses</code> clause.
+            The examples below draw on a <code>TBGRABitmap</code> of 360&times;220 pixels, passed as <code>bmp</code>.
+        </p>
+
+        <section class="example">
+            <h2>Direct pixel access</h2>
+            <p>
+                <code>ScanLine[y]</code> gives a pointer to the first pixel of a row, and the pixels of the row
+                follow each other in memory. Writing them through a pointer is much faster than calling
+                <code>SetPixel</code> for each one. Call <code>InvalidateBitmap</code> afterwards.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:performance#pixels --><pre class="code"><code><span class="k">procedure</span> DrawPlasma(bmp: TBGRABitmap);
+<span class="k">var</span>
+  x, y: integer;
+  p: PBGRAPixel;
+  v: single;
+<span class="k">begin</span>
+  <span class="k">for</span> y := <span class="n">0</span> <span class="k">to</span> bmp.Height - <span class="n">1</span> <span class="k">do</span>
+  <span class="k">begin</span>
+    p := bmp.ScanLine[y]; <span class="c">// first pixel of the row</span>
+    <span class="k">for</span> x := <span class="n">0</span> <span class="k">to</span> bmp.Width - <span class="n">1</span> <span class="k">do</span>
+    <span class="k">begin</span>
+      v := sin(x / <span class="n">17</span>) + sin(y / <span class="n">13</span>) + sin((x + y) / <span class="n">29</span>); <span class="c">// -3..3</span>
+      p^ := BGRA(round(<span class="n">128</span> + <span class="n">40</span> * v), round(<span class="n">128</span> + <span class="n">100</span> * sin(v)),
+        round(<span class="n">170</span> - <span class="n">25</span> * v));
+      inc(p); <span class="c">// next pixel</span>
+    <span class="k">end</span>;
+  <span class="k">end</span>;
+  bmp.InvalidateBitmap; <span class="c">// the pixels were changed directly</span>
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+                <img src="images/performance-pixels.png" width="360" height="220" alt="Colorful plasma computed pixel by pixel">
+            </div>
+            <p class="seeAlso">See also:
+                <a href="../doc/BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>, the
+                <a href="https://wiki.freepascal.org/BGRABitmap_tutorial_4">tutorial about direct pixel access</a>,
+                and <code>Data</code> to go through all pixels at once, taking into account <code>LineOrder</code>
+                because, depending on the platform, rows can be stored from bottom to top.
+            </p>
+        </section>
+
+        <section class="example">
+            <h2>Draw once, copy many times</h2>
+            <p>
+                Antialiased shapes, text and effects take time to compute. When the same element appears many times,
+                or in each frame of an animation, draw it once on a small bitmap and copy it with
+                <code>PutImage</code>, which only blends pixels.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:performance#sprites --><pre class="code"><code><span class="k">procedure</span> DrawSprites(bmp: TBGRABitmap);
+<span class="k">var</span>
+  sprite: TBGRABitmap;
+  i: integer;
+<span class="k">begin</span>
+  <span class="c">// the antialiased drawing is done once...</span>
+  sprite := TBGRABitmap.Create(<span class="n">24</span>, <span class="n">24</span>);
+  sprite.FillEllipseAntialias(<span class="n">11.5</span>, <span class="n">11.5</span>, <span class="n">10</span>, <span class="n">10</span>, BGRA(<span class="n">0</span>, <span class="n">121</span>, <span class="n">107</span>));
+  sprite.FillEllipseAntialias(<span class="n">8</span>, <span class="n">8</span>, <span class="n">3.5</span>, <span class="n">3.5</span>, BGRA(<span class="n">255</span>, <span class="n">255</span>, <span class="n">255</span>, <span class="n">190</span>));
+
+  <span class="c">// ...then the result is copied many times, which is much faster</span>
+  RandSeed := <span class="n">1</span>;
+  <span class="k">for</span> i := <span class="n">1</span> <span class="k">to</span> <span class="n">300</span> <span class="k">do</span>
+    bmp.PutImage(Random(bmp.Width - <span class="n">24</span>), Random(bmp.Height - <span class="n">24</span>),
+      sprite, dmDrawWithTransparency);
+  sprite.Free;
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+                <img src="images/performance-sprites.png" width="360" height="220" alt="Three hundred copies of the same shaded ball">
+            </div>
+            <p class="seeAlso">See also:
+                <code>PutImage</code> with <code>dmSet</code> to copy without blending, the fastest of all, and
+                <a href="layers.html">layers</a> to keep the parts of a picture apart.
+            </p>
+        </section>
+
+        <section class="example">
+            <h2>Choosing between speed and quality</h2>
+            <p>
+                Many operations let you choose. To resize an image, <code>rmSimpleStretch</code> repeats or skips
+                pixels, while <code>rmFineResample</code> interpolates them with the filter of
+                <code>ResampleFilter</code>. Likewise, filters have fast variants, and antialiasing can be
+                left out where edges are straight.
+            </p>
+            <div class="exampleBody">
+                <!-- snippet:performance#resample --><pre class="code"><code><span class="k">procedure</span> ShowResample(bmp, icon: TBGRABitmap);
+<span class="k">var</span>
+  big: TBGRABitmap;
+<span class="k">begin</span>
+  <span class="c">// fastest: each pixel becomes a square</span>
+  big := icon.Resample(<span class="n">160</span>, <span class="n">160</span>, rmSimpleStretch);
+  bmp.PutImage(<span class="n">10</span>, <span class="n">30</span>, big, dmDrawWithTransparency);
+  big.Free;
+
+  <span class="c">// smoother, but slower: pixels are interpolated</span>
+  icon.ResampleFilter := rfBestQuality;
+  big := icon.Resample(<span class="n">160</span>, <span class="n">160</span>, rmFineResample);
+  bmp.PutImage(<span class="n">190</span>, <span class="n">30</span>, big, dmDrawWithTransparency);
+  big.Free;
+<span class="k">end</span>;
+</code></pre><!-- /snippet -->
+                <img src="images/performance-resample.png" width="360" height="220" alt="A small smiley enlarged five times, pixelated on the left and smooth on the right">
+            </div>
+            <p class="seeAlso">See also:
+                <a href="../doc/BGRABitmapTypes.html#TResampleMode">TResampleMode</a> and
+                <a href="../doc/BGRABitmapTypes.html#TResampleFilter">TResampleFilter</a>.
+            </p>
+        </section>
+
+        <p class="sourceNote">
+            The complete program is in
+            <a href="https://github.com/bgrabitmap/bgrabitmap.github.io/blob/master/examples/performance.lpr">examples/performance.lpr</a>.
+        </p>
+    </main>
+
+    <footer class="footer">
+        <div class="boxTextFooter">
+            <p>Made by the <a href="https://github.com/bgrabitmap" target="_blank" rel="noopener">BGRABitmap Team</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>
