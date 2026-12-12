@@ -42,7 +42,6 @@ procedure DrawFade(bmp: TBGRABitmap);
 var
   mask: TGrayscaleMask;
   gradient: TBGRAGradientScanner;
-  brush: TUniversalBrush;
   i: integer;
 begin
   // an opaque picture
@@ -57,8 +56,7 @@ begin
   mask := TGrayscaleMask.Create(bmp.Width, bmp.Height);
   gradient := TBGRAGradientScanner.Create(BGRAWhite, BGRABlack, gtRadial,
     PointF(180, 110), PointF(360, 110));
-  mask.ScannerBrush(brush, gradient, dmSet);
-  mask.Fill(brush);
+  mask.Fill(gradient, dmSet);
   gradient.Free;
   bmp.ApplyMask(mask);
   mask.Free;

@@ -88,7 +88,6 @@
 <span class="k">var</span>
   mask: TGrayscaleMask;
   gradient: TBGRAGradientScanner;
-  brush: TUniversalBrush;
   i: integer;
 <span class="k">begin</span>
   <span class="c">// an opaque picture</span>
@@ -103,8 +102,7 @@
   mask := TGrayscaleMask.Create(bmp.Width, bmp.Height);
   gradient := TBGRAGradientScanner.Create(BGRAWhite, BGRABlack, gtRadial,
     PointF(<span class="n">180</span>, <span class="n">110</span>), PointF(<span class="n">360</span>, <span class="n">110</span>));
-  mask.ScannerBrush(brush, gradient, dmSet);
-  mask.Fill(brush);
+  mask.Fill(gradient, dmSet);
   gradient.Free;
   bmp.ApplyMask(mask);
   mask.Free;
