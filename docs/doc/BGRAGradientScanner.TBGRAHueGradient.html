@@ -6,23 +6,24 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
 <span id="TBGRAHueGradient"></span><h1 class="cio">Class TBGRAHueGradient</h1>
 <div class="sections">
-<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section">Fields</div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div><div class="one_section">Properties</div></div>
+<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div></div>
 <span id="PasDoc-Description"></span><h2 class="unit">Unit</h2>
 <p class="unitlink">
 <a href="BGRAGradientScanner.html">BGRAGradientScanner</a></p>
 <h2 class="declaration">Declaration</h2>
 <p class="declaration">
 <code>type TBGRAHueGradient = class(<a class="normal" href="BGRAGradientScanner.TBGRASimpleGradient.html">TBGRASimpleGradient</a>)</code></p>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <p>
 Hue gradient between two colors</p>
@@ -33,122 +34,122 @@ Hue gradient between two colors</p>
 <li class="thisitem">TBGRAHueGradient</li></ul><h2 class="overview">Overview</h2>
 <span id="PasDoc-Methods"></span><h3 class="summary">Methods</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>constructor <strong><a href="#Create-TExpandedPixel-TExpandedPixel-THueGradientOptions-">Create</a></strong>(Color1,Color2: <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>constructor <strong><a href="BGRAGradientScanner.TBGRAHueGradient.html#Create-TBGRAPixel-TBGRAPixel-THueGradientOptions-">Create</a></strong>(Color1,Color2: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>constructor <strong><a href="#Create-THSLAPixel-THSLAPixel-THueGradientOptions-">Create</a></strong>(Color1,Color2: <a href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a>; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>constructor <strong><a href="BGRAGradientScanner.TBGRAHueGradient.html#Create-TExpandedPixel-TExpandedPixel-THueGradientOptions-">Create</a></strong>(Color1,Color2: <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>constructor <strong><a href="#Create-Word-Word-Word-Word-THueGradientOptions-">Create</a></strong>(AHue1,AHue2: Word; Saturation,Lightness: Word; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>constructor <strong><a href="BGRAGradientScanner.TBGRAHueGradient.html#Create-THSLAPixel-THSLAPixel-THueGradientOptions-">Create</a></strong>(Color1,Color2: <a href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a>; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>constructor <strong><a href="#Create-TBGRAPixel-TBGRAPixel-THueGradientOptions-">Create</a></strong>(Color1,Color2: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>constructor <strong><a href="BGRAGradientScanner.TBGRAHueGradient.html#Create-Word-Word-Word-Word-THueGradientOptions-">Create</a></strong>(AHue1,AHue2: Word; Saturation,Lightness: Word; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetAverageColor">GetAverageColor</a></strong>: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; <a href="BGRAGradientScanner.TBGRASimpleGradient.html#GetAverageColor">override</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAGradientScanner.TBGRAHueGradient.html#GetAverageColor">GetAverageColor</a></strong>: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetAverageExpandedColor">GetAverageExpandedColor</a></strong>: <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; <a href="BGRAGradientScanner.TBGRASimpleGradient.html#GetAverageExpandedColor">override</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAGradientScanner.TBGRAHueGradient.html#GetAverageExpandedColor">GetAverageExpandedColor</a></strong>: <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; override;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetMonochrome">GetMonochrome</a></strong>: boolean; <a href="BGRAGradientScanner.TBGRASimpleGradient.html#GetMonochrome">override</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAGradientScanner.TBGRAHueGradient.html#GetMonochrome">GetMonochrome</a></strong>: boolean; override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#InterpolateToBGRA-word-">InterpolateToBGRA</a></strong>(position: word): <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; <a href="BGRAGradientScanner.TBGRASimpleGradient.html#InterpolateToBGRA-word-">override</a>;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAGradientScanner.TBGRAHueGradient.html#InterpolateToBGRA-word-">InterpolateToBGRA</a></strong>(position: word): <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; override;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#InterpolateToExpanded-word-">InterpolateToExpanded</a></strong>(position: word): <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; <a href="BGRAGradientScanner.TBGRASimpleGradient.html#InterpolateToExpanded-word-">override</a>;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAGradientScanner.TBGRAHueGradient.html#InterpolateToExpanded-word-">InterpolateToExpanded</a></strong>(position: word): <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; override;</code></td>
 </tr>
 </table>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <h3 class="detail">Methods</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="Create-TExpandedPixel-TExpandedPixel-THueGradientOptions-"></span><code>constructor <strong>Create</strong>(Color1,Color2: <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
-</tr>
-<tr><td colspan="2">
-<p class="nodescription">This item has no description.</p></td></tr>
-</table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="Create-THSLAPixel-THSLAPixel-THueGradientOptions-"></span><code>constructor <strong>Create</strong>(Color1,Color2: <a href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a>; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
-</tr>
-<tr><td colspan="2">
-<p class="nodescription">This item has no description.</p></td></tr>
-</table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="Create-Word-Word-Word-Word-THueGradientOptions-"></span><code>constructor <strong>Create</strong>(AHue1,AHue2: Word; Saturation,Lightness: Word; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
-</tr>
-<tr><td colspan="2">
-<p class="nodescription">This item has no description.</p></td></tr>
-</table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="Create-TBGRAPixel-TBGRAPixel-THueGradientOptions-"></span><code>constructor <strong>Create</strong>(Color1,Color2: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="GetAverageColor"></span><code>function <strong>GetAverageColor</strong>: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; <a href="BGRAGradientScanner.TBGRASimpleGradient.html#GetAverageColor">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="Create-TExpandedPixel-TExpandedPixel-THueGradientOptions-"></span><code>constructor <strong>Create</strong>(Color1,Color2: <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
+</tr>
+<tr><td colspan="2">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="Create-THSLAPixel-THSLAPixel-THueGradientOptions-"></span><code>constructor <strong>Create</strong>(Color1,Color2: <a href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a>; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
+</tr>
+<tr><td colspan="2">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="Create-Word-Word-Word-Word-THueGradientOptions-"></span><code>constructor <strong>Create</strong>(AHue1,AHue2: Word; Saturation,Lightness: Word; options: <a href="BGRAGradientScanner.html#THueGradientOptions">THueGradientOptions</a>); overload;</code></td>
+</tr>
+<tr><td colspan="2">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="GetAverageColor"></span><code>function <strong>GetAverageColor</strong>: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="inheritdescription">This item has no description. Showing description inherited from <a class="normal" href="BGRABitmapTypes.TBGRACustomGradient.html#GetAverageColor">TBGRACustomGradient.GetAverageColor</a>.</p><p>
 Returns the average color of the gradient</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="GetAverageExpandedColor"></span><code>function <strong>GetAverageExpandedColor</strong>: <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; <a href="BGRAGradientScanner.TBGRASimpleGradient.html#GetAverageExpandedColor">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="GetAverageExpandedColor"></span><code>function <strong>GetAverageExpandedColor</strong>: <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="inheritdescription">This item has no description. Showing description inherited from <a class="normal" href="BGRABitmapTypes.TBGRACustomGradient.html#GetAverageExpandedColor">TBGRACustomGradient.GetAverageExpandedColor</a>.</p><p>
 Returns the average expanded color of the gradient</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="GetMonochrome"></span><code>function <strong>GetMonochrome</strong>: boolean; <a href="BGRAGradientScanner.TBGRASimpleGradient.html#GetMonochrome">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="GetMonochrome"></span><code>function <strong>GetMonochrome</strong>: boolean; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="inheritdescription">This item has no description. Showing description inherited from <a class="normal" href="BGRABitmapTypes.TBGRACustomGradient.html#GetMonochrome">TBGRACustomGradient.GetMonochrome</a>.</p><p>
 Returns whether the gradient has only one color</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><span id="InterpolateToBGRA-word-"></span><code>function <strong>InterpolateToBGRA</strong>(position: word): <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; <a href="BGRAGradientScanner.TBGRASimpleGradient.html#InterpolateToBGRA-word-">override</a>;</code></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="InterpolateToBGRA-word-"></span><code>function <strong>InterpolateToBGRA</strong>(position: word): <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><span id="InterpolateToExpanded-word-"></span><code>function <strong>InterpolateToExpanded</strong>(position: word): <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; <a href="BGRAGradientScanner.TBGRASimpleGradient.html#InterpolateToExpanded-word-">override</a>;</code></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="InterpolateToExpanded-word-"></span><code>function <strong>InterpolateToExpanded</strong>(position: word): <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-</div></div></body></html>
+</div></main>
+</body></html>

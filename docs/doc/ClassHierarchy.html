@@ -6,16 +6,16 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
-<h1 class="allitems">Class Hierarchy
-<p class="float-boton"><a class="boton" href="GVClasses.svg">🔍 Hierarchy graph</a></p></h1>
-<script type="text/javascript" src="navigation.js"></script>
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
+<h1 class="allitems">Class Hierarchy</h1>
 <ul class="hierarchylevel">
 <li>IInterface<ul class="hierarchylevel">
 <li><a class="bold" href="BGRAOpenGL.html#IBGLFont">IBGLFont</a><ul class="hierarchylevel">
@@ -122,6 +122,9 @@
 <li>TFPReaderPCX<ul class="hierarchylevel">
 <li><a class="bold" href="BGRAReadPCX.TBGRAReaderPCX.html">TBGRAReaderPCX</a></ul>
 </li>
+<li>TFPReaderPNM<ul class="hierarchylevel">
+<li><a class="bold" href="BGRAReadPNM.TBGRAReaderPNM.html">TBGRAReaderPNM</a></ul>
+</li>
 <li>TFPReaderPSD<ul class="hierarchylevel">
 <li><a class="bold" href="BGRAReadPSD.TBGRAReaderPSD.html">TBGRAReaderPSD</a></ul>
 </li>
@@ -166,7 +169,7 @@
 <li><a class="bold" href="avifbgra.EAvifException.html">EAvifException</a><li><a class="bold" href="BGRAGifFormat.EColorQuantizerMissing.html">EColorQuantizerMissing</a></ul>
 </li>
 <li><a class="bold" href="BGRABitmapTypes.TAffineBox.html">TAffineBox</a><li><a class="bold" href="BGRACanvasGL.TAttributeVariable.html">TAttributeVariable</a><ul class="hierarchylevel">
-<li><a class="bold" href="BGRAOpenGL3D.TAttributeVariableInteger.html">TAttributeVariableInteger</a><li><a class="bold" href="BGRAOpenGL3D.TAttributeVariablePoint.html">TAttributeVariablePoint</a><li><a class="bold" href="BGRAOpenGL3D.TAttributeVariablePoint3D.html">TAttributeVariablePoint3D</a><li><a class="bold" href="BGRAOpenGL3D.TAttributeVariablePointF.html">TAttributeVariablePointF</a><li><a class="bold" href="BGRAOpenGL3D.TAttributeVariableSingle.html">TAttributeVariableSingle</a></ul>
+<li><a class="bold" href="BGRAOpenGL3D.TAttributeVariableColor.html">TAttributeVariableColor</a><li><a class="bold" href="BGRAOpenGL3D.TAttributeVariableInteger.html">TAttributeVariableInteger</a><li><a class="bold" href="BGRAOpenGL3D.TAttributeVariablePoint.html">TAttributeVariablePoint</a><li><a class="bold" href="BGRAOpenGL3D.TAttributeVariablePoint3D.html">TAttributeVariablePoint3D</a><li><a class="bold" href="BGRAOpenGL3D.TAttributeVariablePointF.html">TAttributeVariablePointF</a><li><a class="bold" href="BGRAOpenGL3D.TAttributeVariableSingle.html">TAttributeVariableSingle</a></ul>
 </li>
 <li><a class="bold" href="avifbgra.TAvifReader.html">TAvifReader</a><li><a class="bold" href="avifbgra.TAvifWriter.html">TAvifWriter</a><li><a class="bold" href="BGRAOpenGL.TBGLContext.html">TBGLContext</a><li><a class="bold" href="BGRACanvasGL.TBGLCustomArray.html">TBGLCustomArray</a><ul class="hierarchylevel">
 <li><a class="bold" href="BGRAOpenGL.TBGLArray.html">TBGLArray</a></ul>
@@ -179,7 +182,7 @@
 </li>
 <li><a class="bold" href="BGRACanvasGL.TBGLCustomLighting.html">TBGLCustomLighting</a><li><a class="bold" href="BGRACanvasGL.TBGLCustomShader.html">TBGLCustomShader</a><ul class="hierarchylevel">
 <li><a class="bold" href="BGRAOpenGL3D.TBGLShader3D.html">TBGLShader3D</a><ul class="hierarchylevel">
-<li><a class="bold" href="BGRABlurGL.TBGLBlurShader.html">TBGLBlurShader</a></ul>
+<li><a class="bold" href="BGRABlurGL.TBGLBlurShader.html">TBGLBlurShader</a><li><a class="bold" href="BGRAOpenGL3D.TBGLFullCanvasShader.html">TBGLFullCanvasShader</a></ul>
 </li>
 </ul>
 </li>
@@ -259,13 +262,13 @@
 <li><a class="bold" href="BGRACoordPool3D.TBGRACoordPool3D.html">TBGRACoordPool3D</a><li><a class="bold" href="BGRACoordPool3D.TBGRANormalPool3D.html">TBGRANormalPool3D</a></ul>
 </li>
 <li><a class="bold" href="BGRATypewriter.TBGRAGlyph.html">TBGRAGlyph</a><ul class="hierarchylevel">
-<li><a class="bold" href="BGRATypewriter.TBGRAPolygonalGlyph.html">TBGRAPolygonalGlyph</a></ul>
+<li><a class="bold" href="BGRATypewriter.TBGRAPathGlyph.html">TBGRAPathGlyph</a><li><a class="bold" href="BGRATypewriter.TBGRAPolygonalGlyph.html">TBGRAPolygonalGlyph</a></ul>
 </li>
 <li><a class="bold" href="BGRALayerOriginal.TBGRALayerCustomOriginal.html">TBGRALayerCustomOriginal</a><ul class="hierarchylevel">
 <li><a class="bold" href="BGRAGradientOriginal.TBGRALayerGradientOriginal.html">TBGRALayerGradientOriginal</a><li><a class="bold" href="BGRALayerOriginal.TBGRALayerImageOriginal.html">TBGRALayerImageOriginal</a><li><a class="bold" href="BGRASVGOriginal.TBGRALayerSVGOriginal.html">TBGRALayerSVGOriginal</a></ul>
 </li>
 <li><a class="bold" href="BGRAPolygon.TBGRAMultishapeFiller.html">TBGRAMultishapeFiller</a><li><a class="bold" href="BGRASliceScaling.TBGRAMultiSliceScaling.html">TBGRAMultiSliceScaling</a><li><a class="bold" href="BGRALayerOriginal.TBGRAOriginalDiff.html">TBGRAOriginalDiff</a><ul class="hierarchylevel">
-<li><a class="bold" href="BGRAGradientOriginal.TBGRAGradientOriginalDiff.html">TBGRAGradientOriginalDiff</a><li><a class="bold" href="BGRALayerOriginal.TBGRAImageOriginalDiff.html">TBGRAImageOriginalDiff</a><li><a class="bold" href="BGRASVGOriginal.TBGRASVGOriginalDiff.html">TBGRASVGOriginalDiff</a></ul>
+<li><a class="bold" href="BGRALayerOriginal.TBGRAImageOriginalDiff.html">TBGRAImageOriginalDiff</a><li><a class="bold" href="BGRALayerOriginal.TBGRAOriginalStorageDiff.html">TBGRAOriginalStorageDiff</a><li><a class="bold" href="BGRASVGOriginal.TBGRASVGOriginalDiff.html">TBGRASVGOriginalDiff</a></ul>
 </li>
 <li><a class="bold" href="BGRALayerOriginal.TBGRAOriginalEditor.html">TBGRAOriginalEditor</a><li><a class="bold" href="BGRABitmapTypes.TBGRAResourceManager.html">TBGRAResourceManager</a><li><a class="bold" href="BGRAScene3D.TBGRAScene3D.html">TBGRAScene3D</a><ul class="hierarchylevel">
 <li><a class="bold" href="BGRAOpenGL3D.TBGLScene3D.html">TBGLScene3D</a></ul>
@@ -274,7 +277,7 @@
 <li><a class="bold" href="BGRATextBidi.TBidiLayoutTree.html">TBidiLayoutTree</a></ul>
 </li>
 <li><a class="bold" href="BGRAScene3D.TCamera3D.html">TCamera3D</a><li><a class="bold" href="BGRAUnits.TCSSUnitConverter.html">TCSSUnitConverter</a><ul class="hierarchylevel">
-<li><a class="bold" href="BGRASVG.TSVGUnits.html">TSVGUnits</a></ul>
+<li><a class="bold" href="BGRAUnits.TBGRAImageUnitConverter.html">TBGRAImageUnitConverter</a><li><a class="bold" href="BGRASVG.TSVGUnits.html">TSVGUnits</a></ul>
 </li>
 <li><a class="bold" href="BGRABitmapTypes.TCubicBezierCurve.html">TCubicBezierCurve</a><li><a class="bold" href="BGRABitmapTypes.TCustomColorspace.html">TCustomColorspace</a><ul class="hierarchylevel">
 <li><a class="bold" href="BGRABitmapTypes.TAdobeRGBAColorspace.html">TAdobeRGBAColorspace</a><li><a class="bold" href="BGRABitmapTypes.TBGRAPixelColorspace.html">TBGRAPixelColorspace</a><li><a class="bold" href="BGRABitmapTypes.TByteMaskColorspace.html">TByteMaskColorspace</a><li><a class="bold" href="BGRABitmapTypes.TColorColorspace.html">TColorColorspace</a><li><a class="bold" href="BGRABitmapTypes.TExpandedPixelColorspace.html">TExpandedPixelColorspace</a><li><a class="bold" href="BGRABitmapTypes.TFPColorColorspace.html">TFPColorColorspace</a><li><a class="bold" href="BGRABitmapTypes.TGSBAPixelColorspace.html">TGSBAPixelColorspace</a><li><a class="bold" href="BGRABitmapTypes.THSLAPixelColorspace.html">THSLAPixelColorspace</a><li><a class="bold" href="BGRABitmapTypes.TLabAColorspace.html">TLabAColorspace</a><li><a class="bold" href="BGRABitmapTypes.TLChAColorspace.html">TLChAColorspace</a><li><a class="bold" href="BGRABitmapTypes.TLinearRGBAColorspace.html">TLinearRGBAColorspace</a><li><a class="bold" href="BGRABitmapTypes.TStdCMYKColorspace.html">TStdCMYKColorspace</a><li><a class="bold" href="BGRABitmapTypes.TStdHSLAColorspace.html">TStdHSLAColorspace</a><li><a class="bold" href="BGRABitmapTypes.TStdHSVAColorspace.html">TStdHSVAColorspace</a><li><a class="bold" href="BGRABitmapTypes.TStdRGBAColorspace.html">TStdRGBAColorspace</a><li><a class="bold" href="BGRABitmapTypes.TWordXYZAColorspace.html">TWordXYZAColorspace</a><li><a class="bold" href="BGRABitmapTypes.TXYZAColorspace.html">TXYZAColorspace</a><li><a class="bold" href="BGRABitmapTypes.TYCbCr601Colorspace.html">TYCbCr601Colorspace</a><li><a class="bold" href="BGRABitmapTypes.TYCbCr601JPEGColorspace.html">TYCbCr601JPEGColorspace</a><li><a class="bold" href="BGRABitmapTypes.TYCbCr709Colorspace.html">TYCbCr709Colorspace</a><li><a class="bold" href="BGRABitmapTypes.TYCbCr709JPEGColorspace.html">TYCbCr709JPEGColorspace</a></ul>
@@ -336,7 +339,7 @@
 <li><a class="bold" href="BGRASVGShapes.TSVGMask.html">TSVGMask</a></ul>
 </li>
 <li><a class="bold" href="BGRASVGShapes.TSVGElementWithGradient.html">TSVGElementWithGradient</a><ul class="hierarchylevel">
-<li><a class="bold" href="BGRASVGShapes.TSVGCircle.html">TSVGCircle</a><li><a class="bold" href="BGRASVGShapes.TSVGEllipse.html">TSVGEllipse</a><li><a class="bold" href="BGRASVGShapes.TSVGPath.html">TSVGPath</a><li><a class="bold" href="BGRASVGShapes.TSVGPolypoints.html">TSVGPolypoints</a><li><a class="bold" href="BGRASVGShapes.TSVGRectangle.html">TSVGRectangle</a><li><a class="bold" href="BGRASVGShapes.TSVGTextElement.html">TSVGTextElement</a><ul class="hierarchylevel">
+<li><a class="bold" href="BGRASVGShapes.TSVGCircle.html">TSVGCircle</a><li><a class="bold" href="BGRASVGShapes.TSVGEllipse.html">TSVGEllipse</a><li><a class="bold" href="BGRASVGShapes.TSVGLine.html">TSVGLine</a><li><a class="bold" href="BGRASVGShapes.TSVGPath.html">TSVGPath</a><li><a class="bold" href="BGRASVGShapes.TSVGPolypoints.html">TSVGPolypoints</a><li><a class="bold" href="BGRASVGShapes.TSVGRectangle.html">TSVGRectangle</a><li><a class="bold" href="BGRASVGShapes.TSVGTextElement.html">TSVGTextElement</a><ul class="hierarchylevel">
 <li><a class="bold" href="BGRASVGShapes.TSVGGlyphRef.html">TSVGGlyphRef</a><li><a class="bold" href="BGRASVGShapes.TSVGTextElementWithContent.html">TSVGTextElementWithContent</a><ul class="hierarchylevel">
 <li><a class="bold" href="BGRASVGShapes.TSVGAltGlyph.html">TSVGAltGlyph</a><li><a class="bold" href="BGRASVGShapes.TSVGAltGlyphDef.html">TSVGAltGlyphDef</a><li><a class="bold" href="BGRASVGShapes.TSVGAltGlyphItem.html">TSVGAltGlyphItem</a><li><a class="bold" href="BGRASVGShapes.TSVGTextPath.html">TSVGTextPath</a><li><a class="bold" href="BGRASVGShapes.TSVGTextPositioning.html">TSVGTextPositioning</a><ul class="hierarchylevel">
 <li><a class="bold" href="BGRASVGShapes.TSVGText.html">TSVGText</a><ul class="hierarchylevel">
@@ -353,17 +356,23 @@
 <li><a class="bold" href="BGRASVGShapes.TSVGImage.html">TSVGImage</a><ul class="hierarchylevel">
 <li><a class="bold" href="BGRASVGShapes.TSVGPattern.html">TSVGPattern</a></ul>
 </li>
-<li><a class="bold" href="BGRASVGShapes.TSVGLine.html">TSVGLine</a><li><a class="bold" href="BGRASVGShapes.TSVGMarker.html">TSVGMarker</a><li><a class="bold" href="BGRASVGShapes.TSVGStopGradient.html">TSVGStopGradient</a><li><a class="bold" href="BGRASVGShapes.TSVGStyle.html">TSVGStyle</a></ul>
+<li><a class="bold" href="BGRASVGShapes.TSVGMarker.html">TSVGMarker</a><li><a class="bold" href="BGRASVGShapes.TSVGStopGradient.html">TSVGStopGradient</a><li><a class="bold" href="BGRASVGShapes.TSVGStyle.html">TSVGStyle</a><li><a class="bold" href="BGRASVGShapes.TSVGUse.html">TSVGUse</a></ul>
 </li>
 </ul>
 </li>
 <li><a class="bold" href="BGRASVGType.TSVGDataLink.html">TSVGDataLink</a><li><a class="bold" href="BGRASVGType.TSVGParser.html">TSVGParser</a><li><a class="bold" href="BGRAWriteTiff.TTiffWriterEntry.html">TTiffWriterEntry</a><li><a class="bold" href="BGRAUnicodeText.TUnicodeAnalysis.html">TUnicodeAnalysis</a><li><a class="bold" href="BGRAOpenGL3D.TUniformVariable.html">TUniformVariable</a><ul class="hierarchylevel">
-<li><a class="bold" href="BGRAOpenGL3D.TUniformVariableInteger.html">TUniformVariableInteger</a><li><a class="bold" href="BGRAOpenGL3D.TUniformVariableMatrix4D.html">TUniformVariableMatrix4D</a><li><a class="bold" href="BGRAOpenGL3D.TUniformVariablePoint.html">TUniformVariablePoint</a><li><a class="bold" href="BGRAOpenGL3D.TUniformVariablePoint3D.html">TUniformVariablePoint3D</a><li><a class="bold" href="BGRAOpenGL3D.TUniformVariablePointF.html">TUniformVariablePointF</a><li><a class="bold" href="BGRAOpenGL3D.TUniformVariableSingle.html">TUniformVariableSingle</a></ul>
+<li><a class="bold" href="BGRAOpenGL3D.TUniformVariableColor.html">TUniformVariableColor</a><li><a class="bold" href="BGRAOpenGL3D.TUniformVariableInteger.html">TUniformVariableInteger</a><li><a class="bold" href="BGRAOpenGL3D.TUniformVariableMatrix4D.html">TUniformVariableMatrix4D</a><li><a class="bold" href="BGRAOpenGL3D.TUniformVariablePoint.html">TUniformVariablePoint</a><li><a class="bold" href="BGRAOpenGL3D.TUniformVariablePoint3D.html">TUniformVariablePoint3D</a><li><a class="bold" href="BGRAOpenGL3D.TUniformVariablePointF.html">TUniformVariablePointF</a><li><a class="bold" href="BGRAOpenGL3D.TUniformVariableSingle.html">TUniformVariableSingle</a></ul>
 </li>
 <li><a class="bold" href="BGRAResample.TWideKernelFilter.html">TWideKernelFilter</a><ul class="hierarchylevel">
 <li><a class="bold" href="BGRAResample.TCubicKernel.html">TCubicKernel</a><li><a class="bold" href="BGRAResample.TLanczosKernel.html">TLanczosKernel</a><li><a class="bold" href="BGRAResample.TMitchellKernel.html">TMitchellKernel</a><li><a class="bold" href="BGRAResample.TSplineKernel.html">TSplineKernel</a></ul>
 </li>
 </ul>
+</li>
+<li>TPDFDocument<ul class="hierarchylevel">
+<li><a class="bold" href="BGRAPDF.TBGRAPDFDocument.html">TBGRAPDFDocument</a></ul>
+</li>
+<li>TPDFImageItem<ul class="hierarchylevel">
+<li><a class="bold" href="BGRAPDF.TBGRAPDFImageItem.html">TBGRAPDFImageItem</a></ul>
 </li>
 <li><a class="bold" href="BGRAClasses.html#TPersistent">TPersistent</a><ul class="hierarchylevel">
 <li><a class="bold" href="BGRABitmapTypes.html#TMultiFileContainer">TMultiFileContainer</a><ul class="hierarchylevel">
@@ -375,4 +384,5 @@
 <li><a class="bold" href="UnzipperExt.TUnzipperStreamUtf8.html">TUnzipperStreamUtf8</a></ul>
 </li>
 </ul>
-</div></div></body></html>
+</div></main>
+</body></html>

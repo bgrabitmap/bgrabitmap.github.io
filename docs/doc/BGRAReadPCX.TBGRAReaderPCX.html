@@ -6,23 +6,24 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
 <span id="TBGRAReaderPCX"></span><h1 class="cio">Class TBGRAReaderPCX</h1>
 <div class="sections">
-<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section"><a class="section" href="#PasDoc-Fields">Fields</a></div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div><div class="one_section">Properties</div></div>
+<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section"><a class="section" href="#PasDoc-Fields">Fields</a></div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div><div class="one_section"><a class="section" href="#PasDoc-Properties">Properties</a></div></div>
 <span id="PasDoc-Description"></span><h2 class="unit">Unit</h2>
 <p class="unitlink">
 <a href="BGRAReadPCX.html">BGRAReadPCX</a></p>
 <h2 class="declaration">Declaration</h2>
 <p class="declaration">
 <code>type TBGRAReaderPCX = class(TFPReaderPCX)</code></p>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <p>
 Reader for PCX image format</p>
@@ -31,156 +32,246 @@ Reader for PCX image format</p>
 <li class="thisitem">TBGRAReaderPCX</li></ul><h2 class="overview">Overview</h2>
 <span id="PasDoc-Fields"></span><h3 class="summary">Fields</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code><strong><a href="#FBuffer">FBuffer</a></strong>: packed of byte;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code><strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#FBuffer">FBuffer</a></strong>: packed of byte;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code><strong><a href="#FBufferPos">FBufferPos</a></strong>: integer;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code><strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#FBufferPos">FBufferPos</a></strong>: integer;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code><strong><a href="#FBufferSize">FBufferSize</a></strong>: integer;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code><strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#FBufferSize">FBufferSize</a></strong>: integer;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code><strong><a href="#FBufferStream">FBufferStream</a></strong>: <a href="BGRAClasses.html#TStream">TStream</a>;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code><strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#FBufferStream">FBufferStream</a></strong>: <a href="BGRAClasses.html#TStream">TStream</a>;</code></td>
 </tr>
 </table>
 <span id="PasDoc-Methods"></span><h3 class="summary">Methods</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetNextBufferByte">GetNextBufferByte</a></strong>: byte;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#GetBitsPerPixel">GetBitsPerPixel</a></strong>: byte;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>function <strong><a href="#InternalCheck-TStream-">InternalCheck</a></strong>(Stream: <a href="BGRAClasses.html#TStream">TStream</a>): boolean; override;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#GetGrayScale">GetGrayScale</a></strong>: Boolean;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#CloseReadBuffer">CloseReadBuffer</a></strong>;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#GetNextBufferByte">GetNextBufferByte</a></strong>: byte;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#InitReadBuffer-TStream-integer-">InitReadBuffer</a></strong>(AStream: <a href="BGRAClasses.html#TStream">TStream</a>; ASize: integer);</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#InternalCheck-TStream-">InternalCheck</a></strong>(Stream: <a href="BGRAClasses.html#TStream">TStream</a>): boolean; override;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#InternalRead-TStream-TFPCustomImage-">InternalRead</a></strong>(Stream: <a href="BGRAClasses.html#TStream">TStream</a>; Img: TFPCustomImage); override;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>class function <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#InternalSize-TStream-">InternalSize</a></strong>(Str: <a href="BGRAClasses.html#TStream">TStream</a>): <a href="BGRAClasses.html#TPoint">TPoint</a>; override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#ReadResolutionValues-TFPCustomImage-">ReadResolutionValues</a></strong>(Img: TFPCustomImage);</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>class function <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#TryReadHeader-TStream-TPCXHeader-">TryReadHeader</a></strong>(Stream: <a href="BGRAClasses.html#TStream">TStream</a>; out AHeader: TPCXHeader): boolean;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#ReadScanLine-integer-TStream-">ReadScanLine</a></strong>(Row: integer; Stream: <a href="BGRAClasses.html#TStream">TStream</a>); override;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#CloseReadBuffer">CloseReadBuffer</a></strong>;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#WriteScanLine-integer-TFPCustomImage-">WriteScanLine</a></strong>(Row: integer; Img: TFPCustomImage); override;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#InitReadBuffer-TStream-integer-">InitReadBuffer</a></strong>(AStream: <a href="BGRAClasses.html#TStream">TStream</a>; ASize: integer);</code></td>
+</tr>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#InternalRead-TStream-TFPCustomImage-">InternalRead</a></strong>(Stream: <a href="BGRAClasses.html#TStream">TStream</a>; Img: TFPCustomImage); override;</code></td>
+</tr>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#ReadResolutionValues-TFPCustomImage-">ReadResolutionValues</a></strong>(Img: TFPCustomImage);</code></td>
+</tr>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#ReadScanLine-integer-TStream-">ReadScanLine</a></strong>(Row: integer; Stream: <a href="BGRAClasses.html#TStream">TStream</a>); override;</code></td>
+</tr>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#WriteScanLine-integer-TFPCustomImage-">WriteScanLine</a></strong>(Row: integer; Img: TFPCustomImage); override;</code></td>
 </tr>
 </table>
-<script type="text/javascript" src="navigation.js"></script>
+<span id="PasDoc-Properties"></span><h3 class="summary">Properties</h3>
+<table class="summary wide_list">
+<tr class="list visibility-published">
+<td class="visibility"><span class="badge vis-published">Published</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#BitsPerPixel">BitsPerPixel</a></strong>: byte read <a href="BGRAReadPCX.TBGRAReaderPCX.html#GetBitsPerPixel">GetBitsPerPixel</a>;</code></td>
+</tr>
+<tr class="list2 visibility-published">
+<td class="visibility"><span class="badge vis-published">Published</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#Compressed">Compressed</a></strong>;</code></td>
+</tr>
+<tr class="list visibility-published">
+<td class="visibility"><span class="badge vis-published">Published</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRAReadPCX.TBGRAReaderPCX.html#GrayScale">GrayScale</a></strong>: Boolean read <a href="BGRAReadPCX.TBGRAReaderPCX.html#GetGrayScale">GetGrayScale</a>;</code></td>
+</tr>
+</table>
 <h2 class="description">Description</h2>
 <h3 class="detail">Fields</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="FBuffer"></span><code><strong>FBuffer</strong>: packed of byte;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="FBufferPos"></span><code><strong>FBufferPos</strong>: integer;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="FBufferSize"></span><code><strong>FBufferSize</strong>: integer;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="FBufferStream"></span><code><strong>FBufferStream</strong>: <a href="BGRAClasses.html#TStream">TStream</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
 <h3 class="detail">Methods</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="GetBitsPerPixel"></span><code>function <strong>GetBitsPerPixel</strong>: byte;</code></td>
+</tr>
+<tr><td colspan="2">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="GetGrayScale"></span><code>function <strong>GetGrayScale</strong>: Boolean;</code></td>
+</tr>
+<tr><td colspan="2">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="GetNextBufferByte"></span><code>function <strong>GetNextBufferByte</strong>: byte;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="InternalCheck-TStream-"></span><code>function <strong>InternalCheck</strong>(Stream: <a href="BGRAClasses.html#TStream">TStream</a>): boolean; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="InternalSize-TStream-"></span><code>class function <strong>InternalSize</strong>(Str: <a href="BGRAClasses.html#TStream">TStream</a>): <a href="BGRAClasses.html#TPoint">TPoint</a>; override;</code></td>
+</tr>
+<tr><td colspan="2">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="TryReadHeader-TStream-TPCXHeader-"></span><code>class function <strong>TryReadHeader</strong>(Stream: <a href="BGRAClasses.html#TStream">TStream</a>; out AHeader: TPCXHeader): boolean;</code></td>
+</tr>
+<tr><td colspan="2">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="CloseReadBuffer"></span><code>procedure <strong>CloseReadBuffer</strong>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="InitReadBuffer-TStream-integer-"></span><code>procedure <strong>InitReadBuffer</strong>(AStream: <a href="BGRAClasses.html#TStream">TStream</a>; ASize: integer);</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="InternalRead-TStream-TFPCustomImage-"></span><code>procedure <strong>InternalRead</strong>(Stream: <a href="BGRAClasses.html#TStream">TStream</a>; Img: TFPCustomImage); override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="ReadResolutionValues-TFPCustomImage-"></span><code>procedure <strong>ReadResolutionValues</strong>(Img: TFPCustomImage);</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="ReadScanLine-integer-TStream-"></span><code>procedure <strong>ReadScanLine</strong>(Row: integer; Stream: <a href="BGRAClasses.html#TStream">TStream</a>); override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="WriteScanLine-integer-TFPCustomImage-"></span><code>procedure <strong>WriteScanLine</strong>(Row: integer; Img: TFPCustomImage); override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-</div></div></body></html>
+<h3 class="detail">Properties</h3>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="visibility"><span class="badge vis-published">Published</span></td>
+<td class="itemcode"><span id="BitsPerPixel"></span><code>property <strong>BitsPerPixel</strong>: byte read <a href="BGRAReadPCX.TBGRAReaderPCX.html#GetBitsPerPixel">GetBitsPerPixel</a>;</code></td>
+</tr>
+<tr><td colspan="2">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="visibility"><span class="badge vis-published">Published</span></td>
+<td class="itemcode"><span id="Compressed"></span><code>property <strong>Compressed</strong>;</code></td>
+</tr>
+<tr><td colspan="2">
+<p>
+[1, 4, 8, 24]</p>
+</td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="visibility"><span class="badge vis-published">Published</span></td>
+<td class="itemcode"><span id="GrayScale"></span><code>property <strong>GrayScale</strong>: Boolean read <a href="BGRAReadPCX.TBGRAReaderPCX.html#GetGrayScale">GetGrayScale</a>;</code></td>
+</tr>
+<tr><td colspan="2">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+</div></main>
+</body></html>

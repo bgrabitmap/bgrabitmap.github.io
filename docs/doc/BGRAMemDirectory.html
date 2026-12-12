@@ -6,24 +6,24 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
-<h1 class="unit">Unit BGRAMemDirectory
-<p class="float-boton"><a class="boton" href="https://github.com/bgrabitmap/bgrabitmap/blob/master/bgrabitmap/bgramemdirectory.pas">📄 Source code</a></p></h1>
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
+<h1 class="unit">Unit BGRAMemDirectory</h1>
 <div class="sections">
-<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Uses">Uses</a></div><div class="one_section"><a class="section" href="#PasDoc-Classes">Structures</a></div><div class="one_section">Functions and Procedures</div><div class="one_section"><a class="section" href="#PasDoc-Types">Types</a></div><div class="one_section"><a class="section" href="#PasDoc-Constants">Constants</a></div><div class="one_section">Variables</div></div>
-<span id="PasDoc-Description"></span><script type="text/javascript" src="navigation.js"></script>
-<h2 class="description">Description</h2>
+<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Uses">Uses</a></div><div class="one_section"><a class="section" href="#PasDoc-Classes">Classes, Interfaces, Objects and Records</a></div><div class="one_section"><a class="section" href="#PasDoc-Types">Types</a></div><div class="one_section"><a class="section" href="#PasDoc-Constants">Constants</a></div></div>
+<span id="PasDoc-Description"></span><h2 class="description">Description</h2>
 <p>
 Directory structure stored in memory (can be serialized)</p>
 <span id="PasDoc-Uses"></span><h2 class="uses">Uses</h2>
 <ul class="useslist"><li><a href="BGRAClasses.html">BGRAClasses</a></li><li>SysUtils</li><li><a href="BGRAMultiFileType.html">BGRAMultiFileType</a></li><li>fgl</li></ul><h2 class="overview">Overview</h2>
-<span id="PasDoc-Classes"></span><h3 class="cio">Structures</h3>
+<span id="PasDoc-Classes"></span><h3 class="cio">Classes, Interfaces, Objects and Records</h3>
 <table class="classestable wide_list">
 <tr class="listheader">
 <th class="itemname">Name</th>
@@ -40,33 +40,32 @@ Directory structure stored in memory (can be serialized)</p>
 </table>
 <span id="PasDoc-Types"></span><h3 class="summary">Types</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#TEntryFilename">TEntryFilename</a></strong> = <a href="BGRAMultiFileType.TEntryFilename.html">BGRAMultiFileType.TEntryFilename</a>;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAMemDirectory.html#TEntryFilename">TEntryFilename</a></strong> = <a href="BGRAMultiFileType.TEntryFilename.html">BGRAMultiFileType.TEntryFilename</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code><strong><a href="#TMemDirectoryPath">TMemDirectoryPath</a></strong> = specialize TFPGList&lt;<a href="#TEntryFilename">TEntryFilename</a>&gt;;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAMemDirectory.html#TMemDirectoryPath">TMemDirectoryPath</a></strong> = specialize TFPGList&lt;<a href="BGRAMemDirectory.html#TEntryFilename">TEntryFilename</a>&gt;;</code></td>
 </tr>
 </table>
 <span id="PasDoc-Constants"></span><h3 class="summary">Constants</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#MemDirectoryEntry_FlagCompressed">MemDirectoryEntry_FlagCompressed</a></strong> = 2;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAMemDirectory.html#MemDirectoryEntry_FlagCompressed">MemDirectoryEntry_FlagCompressed</a></strong> = 2;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code><strong><a href="#MemDirectoryEntry_FlagDirectory">MemDirectoryEntry_FlagDirectory</a></strong> = 1;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAMemDirectory.html#MemDirectoryEntry_FlagDirectory">MemDirectoryEntry_FlagDirectory</a></strong> = 1;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#MemDirectoryEntry_FlagSmallEntryPacked">MemDirectoryEntry_FlagSmallEntryPacked</a></strong> = $8000;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAMemDirectory.html#MemDirectoryEntry_FlagSmallEntryPacked">MemDirectoryEntry_FlagSmallEntryPacked</a></strong> = $8000;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code><strong><a href="#MemDirectoryFileHeader">MemDirectoryFileHeader</a></strong> = 'TMemDirectory'#26#0#0;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAMemDirectory.html#MemDirectoryFileHeader">MemDirectoryFileHeader</a></strong> = 'TMemDirectory'#26#0#0;</code></td>
 </tr>
 </table>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <h3 class="detail">Types</h3>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="TEntryFilename"></span><code><strong>TEntryFilename</strong> = <a href="BGRAMultiFileType.TEntryFilename.html">BGRAMultiFileType.TEntryFilename</a>;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -74,16 +73,16 @@ Directory structure stored in memory (can be serialized)</p>
 <a class="normal" href="BGRAMultiFileType.TEntryFilename.html#Filename">Filename</a> for an entry in a multifile container</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="itemcode"><span id="TMemDirectoryPath"></span><code><strong>TMemDirectoryPath</strong> = specialize TFPGList&lt;<a href="#TEntryFilename">TEntryFilename</a>&gt;;</code></td>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="TMemDirectoryPath"></span><code><strong>TMemDirectoryPath</strong> = specialize TFPGList&lt;<a href="BGRAMemDirectory.html#TEntryFilename">TEntryFilename</a>&gt;;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
 <h3 class="detail">Constants</h3>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="MemDirectoryEntry_FlagCompressed"></span><code><strong>MemDirectoryEntry_FlagCompressed</strong> = 2;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -91,15 +90,15 @@ Directory structure stored in memory (can be serialized)</p>
 entry is a directory</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="MemDirectoryEntry_FlagDirectory"></span><code><strong>MemDirectoryEntry_FlagDirectory</strong> = 1;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="MemDirectoryEntry_FlagSmallEntryPacked"></span><code><strong>MemDirectoryEntry_FlagSmallEntryPacked</strong> = $8000;</code></td>
 </tr>
 <tr><td colspan="1">
@@ -107,11 +106,12 @@ entry is a directory</p>
 the stream is compressed</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="MemDirectoryFileHeader"></span><code><strong>MemDirectoryFileHeader</strong> = 'TMemDirectory'#26#0#0;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-</div></div></body></html>
+</div></main>
+</body></html>

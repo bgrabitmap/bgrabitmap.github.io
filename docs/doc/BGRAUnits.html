@@ -6,137 +6,263 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
-<h1 class="unit">Unit BGRAUnits
-<p class="float-boton"><a class="boton" href="https://github.com/bgrabitmap/bgrabitmap/blob/master/bgrabitmap/bgraunits.pas">📄 Source code</a></p></h1>
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
+<h1 class="unit">Unit BGRAUnits</h1>
 <div class="sections">
-<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Uses">Uses</a></div><div class="one_section"><a class="section" href="#PasDoc-Classes">Structures</a></div><div class="one_section"><a class="section" href="#PasDoc-FuncsProcs">Functions and Procedures</a></div><div class="one_section"><a class="section" href="#PasDoc-Types">Types</a></div><div class="one_section"><a class="section" href="#PasDoc-Constants">Constants</a></div><div class="one_section">Variables</div></div>
-<span id="PasDoc-Description"></span><script type="text/javascript" src="navigation.js"></script>
-<h2 class="description">Description</h2>
+<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Uses">Uses</a></div><div class="one_section"><a class="section" href="#PasDoc-Classes">Classes, Interfaces, Objects and Records</a></div><div class="one_section"><a class="section" href="#PasDoc-FuncsProcs">Functions and Procedures</a></div><div class="one_section"><a class="section" href="#PasDoc-Types">Types</a></div><div class="one_section"><a class="section" href="#PasDoc-Constants">Constants</a></div></div>
+<span id="PasDoc-Description"></span><h2 class="description">Description</h2>
 <p>
 Definition of units of measure (distances) used in CSS</p>
 <span id="PasDoc-Uses"></span><h2 class="uses">Uses</h2>
-<ul class="useslist"><li>SysUtils</li><li><a href="BGRABitmapTypes.html">BGRABitmapTypes</a></li></ul><h2 class="overview">Overview</h2>
-<span id="PasDoc-Classes"></span><h3 class="cio">Structures</h3>
+<ul class="useslist"><li>SysUtils</li><li><a href="BGRAClasses.html">BGRAClasses</a></li><li><a href="BGRABitmapTypes.html">BGRABitmapTypes</a></li></ul><h2 class="overview">Overview</h2>
+<span id="PasDoc-Classes"></span><h3 class="cio">Classes, Interfaces, Objects and Records</h3>
 <table class="classestable wide_list">
 <tr class="listheader">
 <th class="itemname">Name</th>
 <th class="itemdesc">Description</th>
 </tr>
 <tr class="list">
+<td class="itemname">Class&nbsp;<a class="bold" href="BGRAUnits.TBGRAImageUnitConverter.html"><code>TBGRAImageUnitConverter</code></a></td>
+<td class="itemdesc">Converter for physical units of an image.</td>
+</tr>
+<tr class="list2">
 <td class="itemname">Class&nbsp;<a class="bold" href="BGRAUnits.TCSSUnitConverter.html"><code>TCSSUnitConverter</code></a></td>
 <td class="itemdesc">Converter for CSS units</td>
 </tr>
-<tr class="list2">
+<tr class="list">
 <td class="itemname">Record&nbsp;<a class="bold" href="BGRAUnits.TFloatWithCSSUnit.html"><code>TFloatWithCSSUnit</code></a></td>
 <td class="itemdesc">Floating-<a class="normal" href="BGRAClasses.html#Point-Integer-Integer-">point</a> <a class="normal" href="BGRAUnits.TFloatWithCSSUnit.html#value">value</a> expressed in a CSS unit</td>
 </tr>
 </table>
 <span id="PasDoc-FuncsProcs"></span><h3 class="summary">Functions and Procedures</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="itemcode"><code>function <strong><a href="#FloatWithCSSUnit-single-TCSSUnit-">FloatWithCSSUnit</a></strong>(AValue: single; AUnit: <a href="#TCSSUnit">TCSSUnit</a>): <a href="BGRAUnits.TFloatWithCSSUnit.html">TFloatWithCSSUnit</a>;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAUnits.html#FloatWithCSSUnit-single-TCSSUnit-">FloatWithCSSUnit</a></strong>(AValue: single; AUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>): <a href="BGRAUnits.TFloatWithCSSUnit.html">TFloatWithCSSUnit</a>;</code></td>
+</tr>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAUnits.html#PhysicalSizeConvert-TCSSUnit-Single-TCSSUnit-TResolutionUnit-Single-">PhysicalSizeConvert</a></strong>(ASourceUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>; ASourceSize: Single; ATargetUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>; AResolutionUnit: <a href="BGRABitmapTypes.html#TResolutionUnit">TResolutionUnit</a>=<a href="BGRABitmapTypes.html#ruPixelsPerInch">ruPixelsPerInch</a>; AResolution: Single = 96): Single; overload;</code></td>
+</tr>
+<tr class="list visibility-published">
+<td class="itemcode"><code>procedure <strong><a href="BGRAUnits.html#PhysicalSizeConvert-TCSSUnit-Single-Single-TCSSUnit-TImageResolutionInfo-">PhysicalSizeConvert</a></strong>(ASourceUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>; var SizeX, SizeY: Single; ATargetUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>; const AResolution: <a href="BGRABitmapTypes.TImageResolutionInfo.html">TImageResolutionInfo</a>); overload;</code></td>
+</tr>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code>procedure <strong><a href="BGRAUnits.html#PhysicalSizeConvert-TPhysicalRect-TCSSUnit-TCustomUniversalBitmap-">PhysicalSizeConvert</a></strong>(var APhysicalRect: <a href="BGRABitmapTypes.TPhysicalRect.html">TPhysicalRect</a>; ATargetUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>; ABitmap: <a href="BGRABitmapTypes.TCustomUniversalBitmap.html">TCustomUniversalBitmap</a>); overload;</code></td>
+</tr>
+<tr class="list visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAUnits.html#PhysicalSizeToPixels-Single-TResolutionUnit-Single-TCSSUnit-">PhysicalSizeToPixels</a></strong>(APhysicalSize: Single; AResolutionUnit: <a href="BGRABitmapTypes.html#TResolutionUnit">TResolutionUnit</a>=<a href="BGRABitmapTypes.html#ruPixelsPerInch">ruPixelsPerInch</a>; AResolution: Single = 96; ASourceUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a> = <a href="BGRAUnits.html#cuCustom">cuCustom</a>): Single; overload;</code></td>
+</tr>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAUnits.html#PhysicalSizeToPixels-TPhysicalRect-TCustomUniversalBitmap-">PhysicalSizeToPixels</a></strong>(const APhysicalRect: <a href="BGRABitmapTypes.TPhysicalRect.html">TPhysicalRect</a>; ABitmap: <a href="BGRABitmapTypes.TCustomUniversalBitmap.html">TCustomUniversalBitmap</a>): <a href="BGRAClasses.html#TRectF">TRectF</a>; overload;</code></td>
+</tr>
+<tr class="list visibility-published">
+<td class="itemcode"><code>procedure <strong><a href="BGRAUnits.html#PhysicalSizeToPixels-Single-Single-TImageResolutionInfo-TCSSUnit-">PhysicalSizeToPixels</a></strong>(var SizeX,SizeY: Single; const AResolution: <a href="BGRABitmapTypes.TImageResolutionInfo.html">TImageResolutionInfo</a>; ASourceUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a> = <a href="BGRAUnits.html#cuCustom">cuCustom</a>); overload;</code></td>
+</tr>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAUnits.html#PhysicalSizeToRoundedPixels-TPhysicalRect-TCustomUniversalBitmap-Boolean-">PhysicalSizeToRoundedPixels</a></strong>(const APhysicalRect: <a href="BGRABitmapTypes.TPhysicalRect.html">TPhysicalRect</a>; ABitmap: <a href="BGRABitmapTypes.TCustomUniversalBitmap.html">TCustomUniversalBitmap</a>; PreserveMoreData: Boolean=False): <a href="BGRAClasses.html#TRect">TRect</a>; overload;</code></td>
+</tr>
+<tr class="list visibility-published">
+<td class="itemcode"><code>function <strong><a href="BGRAUnits.html#PixelsToPhysicalSize-Single-TResolutionUnit-Single-TCSSUnit-">PixelsToPhysicalSize</a></strong>(ASizeInPixels: Single; AResolutionUnit: <a href="BGRABitmapTypes.html#TResolutionUnit">TResolutionUnit</a>=<a href="BGRABitmapTypes.html#ruPixelsPerInch">ruPixelsPerInch</a>; AResolution: Single = 96; ATargetUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a> = <a href="BGRAUnits.html#cuCustom">cuCustom</a>): Single; overload;</code></td>
+</tr>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code>procedure <strong><a href="BGRAUnits.html#PixelsToPhysicalSize-Single-Single-TImageResolutionInfo-TCSSUnit-">PixelsToPhysicalSize</a></strong>(var SizeX,SizeY: Single; const AResolution: <a href="BGRABitmapTypes.TImageResolutionInfo.html">TImageResolutionInfo</a>; ATargetUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a> = <a href="BGRAUnits.html#cuCustom">cuCustom</a>); overload;</code></td>
 </tr>
 </table>
 <span id="PasDoc-Types"></span><h3 class="summary">Types</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#ArrayOfTFloatWithCSSUnit">ArrayOfTFloatWithCSSUnit</a></strong> = array of <a href="BGRAUnits.TFloatWithCSSUnit.html">TFloatWithCSSUnit</a>;</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#ArrayOfTFloatWithCSSUnit">ArrayOfTFloatWithCSSUnit</a></strong> = array of <a href="BGRAUnits.TFloatWithCSSUnit.html">TFloatWithCSSUnit</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code><strong><a href="#ArrayOfTSVGNumber">ArrayOfTSVGNumber</a></strong> = array of <a href="#TSVGNumber">TSVGNumber</a>;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#ArrayOfTSVGNumber">ArrayOfTSVGNumber</a></strong> = array of <a href="BGRAUnits.html#TSVGNumber">TSVGNumber</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#TCSSUnit">TCSSUnit</a></strong> = (...);</code></td>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a></strong> = <a href="BGRABitmapTypes.html#TCSSUnit">BGRABitmapTypes.TCSSUnit</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="itemcode"><code><strong><a href="#TSVGNumber">TSVGNumber</a></strong> = single;</code></td>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#TSVGNumber">TSVGNumber</a></strong> = single;</code></td>
 </tr>
 </table>
 <span id="PasDoc-Constants"></span><h3 class="summary">Constants</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="itemcode"><code><strong><a href="#CSSUnitShortName">CSSUnitShortName</a></strong>: array[<a href="#TCSSUnit">TCSSUnit</a>] of string =
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#CSSUnitName">CSSUnitName</a></strong>: array[<a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>] of string =
+        ('Custom', 'Pixel',
+         'Centimeter','Millimeter',
+         'Inch','Pica','Point',
+         'Font Em', 'Font Ex', 'Percent');</code></td>
+</tr>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#CSSUnitShortName">CSSUnitShortName</a></strong>: array[<a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>] of string =
         ('','px',
          'cm','mm',
          'in','pc','pt',
          'em','ex','%');</code></td>
 </tr>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#cuCentimeter">cuCentimeter</a></strong> = <a href="BGRABitmapTypes.html#cuCentimeter">BGRABitmapTypes.cuCentimeter</a>;</code></td>
+</tr>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#cuCustom">cuCustom</a></strong> = <a href="BGRABitmapTypes.html#cuCustom">BGRABitmapTypes.cuCustom</a>;</code></td>
+</tr>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#cuFontEmHeight">cuFontEmHeight</a></strong> = <a href="BGRABitmapTypes.html#cuFontEmHeight">BGRABitmapTypes.cuFontEmHeight</a>;</code></td>
+</tr>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#cuFontXHeight">cuFontXHeight</a></strong> = <a href="BGRABitmapTypes.html#cuFontXHeight">BGRABitmapTypes.cuFontXHeight</a>;</code></td>
+</tr>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#cuInch">cuInch</a></strong> = <a href="BGRABitmapTypes.html#cuInch">BGRABitmapTypes.cuInch</a>;</code></td>
+</tr>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#cuMillimeter">cuMillimeter</a></strong> = <a href="BGRABitmapTypes.html#cuMillimeter">BGRABitmapTypes.cuMillimeter</a>;</code></td>
+</tr>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#cuPercent">cuPercent</a></strong> = <a href="BGRABitmapTypes.html#cuPercent">BGRABitmapTypes.cuPercent</a>;</code></td>
+</tr>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#cuPica">cuPica</a></strong> = <a href="BGRABitmapTypes.html#cuPica">BGRABitmapTypes.cuPica</a>;</code></td>
+</tr>
+<tr class="list visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#cuPixel">cuPixel</a></strong> = <a href="BGRABitmapTypes.html#cuPixel">BGRABitmapTypes.cuPixel</a>;</code></td>
+</tr>
+<tr class="list2 visibility-published">
+<td class="itemcode"><code><strong><a href="BGRAUnits.html#cuPoint">cuPoint</a></strong> = <a href="BGRABitmapTypes.html#cuPoint">BGRABitmapTypes.cuPoint</a>;</code></td>
+</tr>
 </table>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <h3 class="detail">Functions and Procedures</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="itemcode"><span id="FloatWithCSSUnit-single-TCSSUnit-"></span><code>function <strong>FloatWithCSSUnit</strong>(AValue: single; AUnit: <a href="#TCSSUnit">TCSSUnit</a>): <a href="BGRAUnits.TFloatWithCSSUnit.html">TFloatWithCSSUnit</a>;</code></td>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="FloatWithCSSUnit-single-TCSSUnit-"></span><code>function <strong>FloatWithCSSUnit</strong>(AValue: single; AUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>): <a href="BGRAUnits.TFloatWithCSSUnit.html">TFloatWithCSSUnit</a>;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="PhysicalSizeConvert-TCSSUnit-Single-TCSSUnit-TResolutionUnit-Single-"></span><code>function <strong>PhysicalSizeConvert</strong>(ASourceUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>; ASourceSize: Single; ATargetUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>; AResolutionUnit: <a href="BGRABitmapTypes.html#TResolutionUnit">TResolutionUnit</a>=<a href="BGRABitmapTypes.html#ruPixelsPerInch">ruPixelsPerInch</a>; AResolution: Single = 96): Single; overload;</code></td>
+</tr>
+<tr><td colspan="1">
+<p>
+Converts physical <a class="normal" href="BGRAClasses.html#Size-Integer-Integer-">size</a> from one unit of measurement to another. If <em>ASourceUnit</em> is set to <a class="normal" href="BGRAUnits.html#cuCustom">cuCustom</a>,<a class="normal" href="BGRAUnits.html#cuPixel">cuPixel</a> then <a class="normal" href="BGRAUnits.html#PixelsToPhysicalSize-Single-Single-TImageResolutionInfo-TCSSUnit-">PixelsToPhysicalSize</a> is called If <em>ATargetUnit</em> is set to <a class="normal" href="BGRAUnits.html#cuCustom">cuCustom</a>,<a class="normal" href="BGRAUnits.html#cuPixel">cuPixel</a> then <a class="normal" href="BGRAUnits.html#PhysicalSizeToPixels-TPhysicalRect-TCustomUniversalBitmap-">PhysicalSizeToPixels</a> is called <a class="normal" href="BGRAUnits.html#cuPercent">cuPercent</a> will work only if the procedure with <em>ABitmap</em> param is used.</p>
+</td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="PhysicalSizeConvert-TCSSUnit-Single-Single-TCSSUnit-TImageResolutionInfo-"></span><code>procedure <strong>PhysicalSizeConvert</strong>(ASourceUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>; var SizeX, SizeY: Single; ATargetUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>; const AResolution: <a href="BGRABitmapTypes.TImageResolutionInfo.html">TImageResolutionInfo</a>); overload;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="PhysicalSizeConvert-TPhysicalRect-TCSSUnit-TCustomUniversalBitmap-"></span><code>procedure <strong>PhysicalSizeConvert</strong>(var APhysicalRect: <a href="BGRABitmapTypes.TPhysicalRect.html">TPhysicalRect</a>; ATargetUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>; ABitmap: <a href="BGRABitmapTypes.TCustomUniversalBitmap.html">TCustomUniversalBitmap</a>); overload;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="PhysicalSizeToPixels-Single-TResolutionUnit-Single-TCSSUnit-"></span><code>function <strong>PhysicalSizeToPixels</strong>(APhysicalSize: Single; AResolutionUnit: <a href="BGRABitmapTypes.html#TResolutionUnit">TResolutionUnit</a>=<a href="BGRABitmapTypes.html#ruPixelsPerInch">ruPixelsPerInch</a>; AResolution: Single = 96; ASourceUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a> = <a href="BGRAUnits.html#cuCustom">cuCustom</a>): Single; overload;</code></td>
+</tr>
+<tr><td colspan="1">
+<p>
+Convert physical <a class="normal" href="BGRAClasses.html#Size-Integer-Integer-">size</a> to pixels according to image resolution. If <em>ASourceUnit</em> is set to <a class="normal" href="BGRAUnits.html#cuCustom">cuCustom</a>, <em>ASize</em> is supposed to be in the denominator of the resolution unit (for example cm for pixels/cm). If resolution is ill-defined, it is assumed to be 96 DPI.</p>
+</td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="PhysicalSizeToPixels-TPhysicalRect-TCustomUniversalBitmap-"></span><code>function <strong>PhysicalSizeToPixels</strong>(const APhysicalRect: <a href="BGRABitmapTypes.TPhysicalRect.html">TPhysicalRect</a>; ABitmap: <a href="BGRABitmapTypes.TCustomUniversalBitmap.html">TCustomUniversalBitmap</a>): <a href="BGRAClasses.html#TRectF">TRectF</a>; overload;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="PhysicalSizeToPixels-Single-Single-TImageResolutionInfo-TCSSUnit-"></span><code>procedure <strong>PhysicalSizeToPixels</strong>(var SizeX,SizeY: Single; const AResolution: <a href="BGRABitmapTypes.TImageResolutionInfo.html">TImageResolutionInfo</a>; ASourceUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a> = <a href="BGRAUnits.html#cuCustom">cuCustom</a>); overload;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="PhysicalSizeToRoundedPixels-TPhysicalRect-TCustomUniversalBitmap-Boolean-"></span><code>function <strong>PhysicalSizeToRoundedPixels</strong>(const APhysicalRect: <a href="BGRABitmapTypes.TPhysicalRect.html">TPhysicalRect</a>; ABitmap: <a href="BGRABitmapTypes.TCustomUniversalBitmap.html">TCustomUniversalBitmap</a>; PreserveMoreData: Boolean=False): <a href="BGRAClasses.html#TRect">TRect</a>; overload;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="PixelsToPhysicalSize-Single-TResolutionUnit-Single-TCSSUnit-"></span><code>function <strong>PixelsToPhysicalSize</strong>(ASizeInPixels: Single; AResolutionUnit: <a href="BGRABitmapTypes.html#TResolutionUnit">TResolutionUnit</a>=<a href="BGRABitmapTypes.html#ruPixelsPerInch">ruPixelsPerInch</a>; AResolution: Single = 96; ATargetUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a> = <a href="BGRAUnits.html#cuCustom">cuCustom</a>): Single; overload;</code></td>
+</tr>
+<tr><td colspan="1">
+<p>
+Convert pixels to physical <a class="normal" href="BGRAClasses.html#Size-Integer-Integer-">size</a> according to image resolution. If <em>ASourceUnit</em> is set to <a class="normal" href="BGRAUnits.html#cuCustom">cuCustom</a>, <em>ASize</em> is supposed to be in the denominator of the resolution unit (for example cm for pixels/cm). If resolution is ill-defined, it is assumed to be 96 DPI.</p>
+</td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="PixelsToPhysicalSize-Single-Single-TImageResolutionInfo-TCSSUnit-"></span><code>procedure <strong>PixelsToPhysicalSize</strong>(var SizeX,SizeY: Single; const AResolution: <a href="BGRABitmapTypes.TImageResolutionInfo.html">TImageResolutionInfo</a>; ATargetUnit: <a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a> = <a href="BGRAUnits.html#cuCustom">cuCustom</a>); overload;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
 <h3 class="detail">Types</h3>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="ArrayOfTFloatWithCSSUnit"></span><code><strong>ArrayOfTFloatWithCSSUnit</strong> = array of <a href="BGRAUnits.TFloatWithCSSUnit.html">TFloatWithCSSUnit</a>;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="itemcode"><span id="ArrayOfTSVGNumber"></span><code><strong>ArrayOfTSVGNumber</strong> = array of <a href="#TSVGNumber">TSVGNumber</a>;</code></td>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="ArrayOfTSVGNumber"></span><code><strong>ArrayOfTSVGNumber</strong> = array of <a href="BGRAUnits.html#TSVGNumber">TSVGNumber</a>;</code></td>
 </tr>
 <tr><td colspan="1">
 <p>
 double</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="itemcode"><span id="TCSSUnit"></span><code><strong>TCSSUnit</strong> = (...);</code></td>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="TCSSUnit"></span><code><strong>TCSSUnit</strong> = <a href="BGRABitmapTypes.html#TCSSUnit">BGRABitmapTypes.TCSSUnit</a>;</code></td>
 </tr>
 <tr><td colspan="1">
-<p class="nodescription">This item has no description.</p><h6 class="description_section">Values</h6>
-<ul>
-<li>
-<span id="cuCustom">cuCustom</span></li>
-<li>
-<span id="cuPixel">cuPixel</span></li>
-<li>
-<span id="cuCentimeter">cuCentimeter</span></li>
-<li>
-<span id="cuMillimeter">cuMillimeter</span></li>
-<li>
-<span id="cuInch">cuInch</span></li>
-<li>
-<span id="cuPica">cuPica</span></li>
-<li>
-<span id="cuPoint">cuPoint</span></li>
-<li>
-<span id="cuFontEmHeight">cuFontEmHeight</span></li>
-<li>
-<span id="cuFontXHeight">cuFontXHeight</span></li>
-<li>
-<span id="cuPercent">cuPercent</span></li>
-</ul>
+<p>
+Physical units as defined by CSS</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
 <td class="itemcode"><span id="TSVGNumber"></span><code><strong>TSVGNumber</strong> = single;</code></td>
 </tr>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
 <h3 class="detail">Constants</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="itemcode"><span id="CSSUnitShortName"></span><code><strong>CSSUnitShortName</strong>: array[<a href="#TCSSUnit">TCSSUnit</a>] of string =
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="CSSUnitName"></span><code><strong>CSSUnitName</strong>: array[<a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>] of string =
+        ('Custom', 'Pixel',
+         'Centimeter','Millimeter',
+         'Inch','Pica','Point',
+         'Font Em', 'Font Ex', 'Percent');</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="CSSUnitShortName"></span><code><strong>CSSUnitShortName</strong>: array[<a href="BGRAUnits.html#TCSSUnit">TCSSUnit</a>] of string =
         ('','px',
          'cm','mm',
          'in','pc','pt',
@@ -145,4 +271,75 @@ double</p>
 <tr><td colspan="1">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-</div></div></body></html>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="cuCentimeter"></span><code><strong>cuCentimeter</strong> = <a href="BGRABitmapTypes.html#cuCentimeter">BGRABitmapTypes.cuCentimeter</a>;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="cuCustom"></span><code><strong>cuCustom</strong> = <a href="BGRABitmapTypes.html#cuCustom">BGRABitmapTypes.cuCustom</a>;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="cuFontEmHeight"></span><code><strong>cuFontEmHeight</strong> = <a href="BGRABitmapTypes.html#cuFontEmHeight">BGRABitmapTypes.cuFontEmHeight</a>;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="cuFontXHeight"></span><code><strong>cuFontXHeight</strong> = <a href="BGRABitmapTypes.html#cuFontXHeight">BGRABitmapTypes.cuFontXHeight</a>;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="cuInch"></span><code><strong>cuInch</strong> = <a href="BGRABitmapTypes.html#cuInch">BGRABitmapTypes.cuInch</a>;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="cuMillimeter"></span><code><strong>cuMillimeter</strong> = <a href="BGRABitmapTypes.html#cuMillimeter">BGRABitmapTypes.cuMillimeter</a>;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="cuPercent"></span><code><strong>cuPercent</strong> = <a href="BGRABitmapTypes.html#cuPercent">BGRABitmapTypes.cuPercent</a>;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="cuPica"></span><code><strong>cuPica</strong> = <a href="BGRABitmapTypes.html#cuPica">BGRABitmapTypes.cuPica</a>;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="cuPixel"></span><code><strong>cuPixel</strong> = <a href="BGRABitmapTypes.html#cuPixel">BGRABitmapTypes.cuPixel</a>;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+<table class="detail visibility-published wide_list">
+<tr class="list visibility-published">
+<td class="itemcode"><span id="cuPoint"></span><code><strong>cuPoint</strong> = <a href="BGRABitmapTypes.html#cuPoint">BGRABitmapTypes.cuPoint</a>;</code></td>
+</tr>
+<tr><td colspan="1">
+<p class="nodescription">This item has no description.</p></td></tr>
+</table>
+</div></main>
+</body></html>

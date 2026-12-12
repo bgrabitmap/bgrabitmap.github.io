@@ -6,23 +6,24 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
 <span id="TOnePassFillPolyInfo"></span><h1 class="cio">Class TOnePassFillPolyInfo</h1>
 <div class="sections">
-<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section"><a class="section" href="#PasDoc-Fields">Fields</a></div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div><div class="one_section">Properties</div></div>
+<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section"><a class="section" href="#PasDoc-Fields">Fields</a></div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div></div>
 <span id="PasDoc-Description"></span><h2 class="unit">Unit</h2>
 <p class="unitlink">
 <a href="BGRAFillInfo.html">BGRAFillInfo</a></p>
 <h2 class="declaration">Declaration</h2>
 <p class="declaration">
 <code>type TOnePassFillPolyInfo = class(<a class="normal" href="BGRAFillInfo.TCustomFillPolyInfo.html">TCustomFillPolyInfo</a>)</code></p>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <p>
 Fill information for a polygon assuming that queries are always in increasying Y.</p>
@@ -34,138 +35,138 @@ Fill information for a polygon assuming that queries are always in increasying Y
 <li class="thisitem">TOnePassFillPolyInfo</li></ul><h2 class="overview">Overview</h2>
 <span id="PasDoc-Fields"></span><h3 class="summary">Fields</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code><strong><a href="#FFirstDrawing">FFirstDrawing</a></strong>: <a href="BGRAFillInfo.html#POnePassRecord">POnePassRecord</a>;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code><strong><a href="BGRAFillInfo.TOnePassFillPolyInfo.html#FFirstDrawing">FFirstDrawing</a></strong>: <a href="BGRAFillInfo.html#POnePassRecord">POnePassRecord</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code><strong><a href="#FFirstWaiting">FFirstWaiting</a></strong>: <a href="BGRAFillInfo.html#POnePassRecord">POnePassRecord</a>;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code><strong><a href="BGRAFillInfo.TOnePassFillPolyInfo.html#FFirstWaiting">FFirstWaiting</a></strong>: <a href="BGRAFillInfo.html#POnePassRecord">POnePassRecord</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code><strong><a href="#FOnePass">FOnePass</a></strong>: array of <a href="BGRAFillInfo.TOnePassRecord.html">TOnePassRecord</a>;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code><strong><a href="BGRAFillInfo.TOnePassFillPolyInfo.html#FOnePass">FOnePass</a></strong>: array of <a href="BGRAFillInfo.TOnePassRecord.html">TOnePassRecord</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code><strong><a href="#FShouldInitializeDrawing">FShouldInitializeDrawing</a></strong>: boolean;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code><strong><a href="BGRAFillInfo.TOnePassFillPolyInfo.html#FShouldInitializeDrawing">FShouldInitializeDrawing</a></strong>: boolean;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code><strong><a href="#FSliceIndex">FSliceIndex</a></strong>: integer;</code></td>
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code><strong><a href="BGRAFillInfo.TOnePassFillPolyInfo.html#FSliceIndex">FSliceIndex</a></strong>: integer;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code><strong><a href="#FSortedByY">FSortedByY</a></strong>: array of <a href="BGRAFillInfo.html#POnePassRecord">POnePassRecord</a>;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code><strong><a href="BGRAFillInfo.TOnePassFillPolyInfo.html#FSortedByY">FSortedByY</a></strong>: array of <a href="BGRAFillInfo.html#POnePassRecord">POnePassRecord</a>;</code></td>
 </tr>
 </table>
 <span id="PasDoc-Methods"></span><h3 class="summary">Methods</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>constructor <strong><a href="#Create-arrayofTPointF-boolean-">Create</a></strong>(const points: array of <a href="BGRAClasses.html#TPointF">TPointF</a>; APixelCenteredCoordinates: boolean = true);</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>constructor <strong><a href="BGRAFillInfo.TOnePassFillPolyInfo.html#Create-arrayofTPointF-boolean-">Create</a></strong>(const points: array of <a href="BGRAClasses.html#TPointF">TPointF</a>; APixelCenteredCoordinates: boolean = true);</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#CreateIntersectionArray">CreateIntersectionArray</a></strong>: <a href="BGRABitmapTypes.html#ArrayOfTIntersectionInfo">ArrayOfTIntersectionInfo</a>; <a href="BGRAFillInfo.TCustomFillPolyInfo.html#CreateIntersectionArray">override</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAFillInfo.TOnePassFillPolyInfo.html#CreateIntersectionArray">CreateIntersectionArray</a></strong>: <a href="BGRABitmapTypes.html#ArrayOfTIntersectionInfo">ArrayOfTIntersectionInfo</a>; override;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetSliceIndex">GetSliceIndex</a></strong>: integer; <a href="BGRAFillInfo.TFillShapeInfo.html#GetSliceIndex">override</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAFillInfo.TOnePassFillPolyInfo.html#GetSliceIndex">GetSliceIndex</a></strong>: integer; override;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#ComputeIntersection-single-ArrayOfTIntersectionInfo-integer-">ComputeIntersection</a></strong>(cury: single; var inter: <a href="BGRABitmapTypes.html#ArrayOfTIntersectionInfo">ArrayOfTIntersectionInfo</a>; var nbInter: integer); <a href="BGRAFillInfo.TFillShapeInfo.html#ComputeIntersection-single-ArrayOfTIntersectionInfo-integer-">override</a>;</code></td>
+<tr class="list2 visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAFillInfo.TOnePassFillPolyInfo.html#ComputeIntersection-single-ArrayOfTIntersectionInfo-integer-">ComputeIntersection</a></strong>(cury: single; var inter: <a href="BGRABitmapTypes.html#ArrayOfTIntersectionInfo">ArrayOfTIntersectionInfo</a>; var nbInter: integer); override;</code></td>
 </tr>
 </table>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <h3 class="detail">Fields</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="FFirstDrawing"></span><code><strong>FFirstDrawing</strong>: <a href="BGRAFillInfo.html#POnePassRecord">POnePassRecord</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="FFirstWaiting"></span><code><strong>FFirstWaiting</strong>: <a href="BGRAFillInfo.html#POnePassRecord">POnePassRecord</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="FOnePass"></span><code><strong>FOnePass</strong>: array of <a href="BGRAFillInfo.TOnePassRecord.html">TOnePassRecord</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="FShouldInitializeDrawing"></span><code><strong>FShouldInitializeDrawing</strong>: boolean;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="FSliceIndex"></span><code><strong>FSliceIndex</strong>: integer;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
 <td class="itemcode"><span id="FSortedByY"></span><code><strong>FSortedByY</strong>: array of <a href="BGRAFillInfo.html#POnePassRecord">POnePassRecord</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
 <h3 class="detail">Methods</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="Create-arrayofTPointF-boolean-"></span><code>constructor <strong>Create</strong>(const points: array of <a href="BGRAClasses.html#TPointF">TPointF</a>; APixelCenteredCoordinates: boolean = true);</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="CreateIntersectionArray"></span><code>function <strong>CreateIntersectionArray</strong>: <a href="BGRABitmapTypes.html#ArrayOfTIntersectionInfo">ArrayOfTIntersectionInfo</a>; <a href="BGRAFillInfo.TCustomFillPolyInfo.html#CreateIntersectionArray">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="CreateIntersectionArray"></span><code>function <strong>CreateIntersectionArray</strong>: <a href="BGRABitmapTypes.html#ArrayOfTIntersectionInfo">ArrayOfTIntersectionInfo</a>; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="inheritdescription">This item has no description. Showing description inherited from <a class="normal" href="BGRAFillInfo.TFillShapeInfo.html#CreateIntersectionArray">TFillShapeInfo.CreateIntersectionArray</a>.</p><p>
 create an array that will contain computed intersections. you may augment, in this case, use <a class="normal" href="BGRAFillInfo.TFillShapeInfo.html#CreateIntersectionInfo">CreateIntersectionInfo</a> for new items</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="GetSliceIndex"></span><code>function <strong>GetSliceIndex</strong>: integer; <a href="BGRAFillInfo.TFillShapeInfo.html#GetSliceIndex">override</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="GetSliceIndex"></span><code>function <strong>GetSliceIndex</strong>: integer; override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="inheritdescription">This item has no description. Showing description inherited from <a class="normal" href="BGRAFillInfo.TFillShapeInfo.html#GetSliceIndex">TFillShapeInfo.GetSliceIndex</a>.</p><p>
 can be called after <a class="normal" href="BGRAFillInfo.TFillShapeInfo.html#ComputeAndSort-single-ArrayOfTIntersectionInfo-integer-boolean-">ComputeAndSort</a> or <a class="normal" href="BGRAFillInfo.TFillShapeInfo.html#ComputeIntersection-single-ArrayOfTIntersectionInfo-integer-">ComputeIntersection</a> to determine the current horizontal slice so that it can be checked if the intermediates scanlines can be skipped</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="protected.gif" alt="Protected" title="Protected"></a></td>
-<td class="itemcode"><span id="ComputeIntersection-single-ArrayOfTIntersectionInfo-integer-"></span><code>procedure <strong>ComputeIntersection</strong>(cury: single; var inter: <a href="BGRABitmapTypes.html#ArrayOfTIntersectionInfo">ArrayOfTIntersectionInfo</a>; var nbInter: integer); <a href="BGRAFillInfo.TFillShapeInfo.html#ComputeIntersection-single-ArrayOfTIntersectionInfo-integer-">override</a>;</code></td>
+<table class="detail visibility-protected wide_list">
+<tr class="list visibility-protected">
+<td class="visibility"><span class="badge vis-protected">Protected</span></td>
+<td class="itemcode"><span id="ComputeIntersection-single-ArrayOfTIntersectionInfo-integer-"></span><code>procedure <strong>ComputeIntersection</strong>(cury: single; var inter: <a href="BGRABitmapTypes.html#ArrayOfTIntersectionInfo">ArrayOfTIntersectionInfo</a>; var nbInter: integer); override;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="inheritdescription">This item has no description. Showing description inherited from <a class="normal" href="BGRAFillInfo.TFillShapeInfo.html#ComputeIntersection-single-ArrayOfTIntersectionInfo-integer-">TFillShapeInfo.ComputeIntersection</a>.</p><p>
 compute intersections. the array must be big enough</p>
 </td></tr>
 </table>
-</div></div></body></html>
+</div></main>
+</body></html>

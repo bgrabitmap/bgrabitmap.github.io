@@ -6,23 +6,24 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
 <span id="IBGRALight3D"></span><h1 class="cio">Interface IBGRALight3D</h1>
 <div class="sections">
-<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section">Fields</div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div><div class="one_section"><a class="section" href="#PasDoc-Properties">Properties</a></div></div>
+<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div><div class="one_section"><a class="section" href="#PasDoc-Properties">Properties</a></div></div>
 <span id="PasDoc-Description"></span><h2 class="unit">Unit</h2>
 <p class="unitlink">
 <a href="BGRASceneTypes.html">BGRASceneTypes</a></p>
 <h2 class="declaration">Declaration</h2>
 <p class="declaration">
 <code>type IBGRALight3D = interface(IInterface)</code></p>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <p>
 Interface of a light for a 3D scene</p>
@@ -36,264 +37,264 @@ Interface of a light for a 3D scene</p>
 <li class="thisitem">IBGRALight3D</li></ul><h2 class="overview">Overview</h2>
 <span id="PasDoc-Methods"></span><h3 class="summary">Methods</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetAsObject">GetAsObject</a></strong>: TObject;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRASceneTypes.IBGRALight3D.html#GetAsObject">GetAsObject</a></strong>: TObject;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetColor">GetColor</a></strong>: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRASceneTypes.IBGRALight3D.html#GetColor">GetColor</a></strong>: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetColoredLight">GetColoredLight</a></strong>: boolean;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRASceneTypes.IBGRALight3D.html#GetColoredLight">GetColoredLight</a></strong>: boolean;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetColorF">GetColorF</a></strong>: <a href="BGRABitmapTypes.html#TColorF">TColorF</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRASceneTypes.IBGRALight3D.html#GetColorF">GetColorF</a></strong>: <a href="BGRABitmapTypes.html#TColorF">TColorF</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetColorInt">GetColorInt</a></strong>: <a href="BGRAColorInt.TColorInt65536.html">TColorInt65536</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRASceneTypes.IBGRALight3D.html#GetColorInt">GetColorInt</a></strong>: <a href="BGRAColorInt.TColorInt65536.html">TColorInt65536</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetLightnessF">GetLightnessF</a></strong>: single;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRASceneTypes.IBGRALight3D.html#GetLightnessF">GetLightnessF</a></strong>: single;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetMinIntensity">GetMinIntensity</a></strong>: single;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRASceneTypes.IBGRALight3D.html#GetMinIntensity">GetMinIntensity</a></strong>: single;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#IsDirectional">IsDirectional</a></strong>: boolean;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRASceneTypes.IBGRALight3D.html#IsDirectional">IsDirectional</a></strong>: boolean;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#ComputeDiffuseAndSpecularColor-PSceneLightingContext-">ComputeDiffuseAndSpecularColor</a></strong>(Context: <a href="BGRASceneTypes.html#PSceneLightingContext">PSceneLightingContext</a>);</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRASceneTypes.IBGRALight3D.html#ComputeDiffuseAndSpecularColor-PSceneLightingContext-">ComputeDiffuseAndSpecularColor</a></strong>(Context: <a href="BGRASceneTypes.html#PSceneLightingContext">PSceneLightingContext</a>);</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#ComputeDiffuseColor-PSceneLightingContext-">ComputeDiffuseColor</a></strong>(Context: <a href="BGRASceneTypes.html#PSceneLightingContext">PSceneLightingContext</a>);</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRASceneTypes.IBGRALight3D.html#ComputeDiffuseColor-PSceneLightingContext-">ComputeDiffuseColor</a></strong>(Context: <a href="BGRASceneTypes.html#PSceneLightingContext">PSceneLightingContext</a>);</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#ComputeDiffuseLightness-PSceneLightingContext-">ComputeDiffuseLightness</a></strong>(Context: <a href="BGRASceneTypes.html#PSceneLightingContext">PSceneLightingContext</a>);</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRASceneTypes.IBGRALight3D.html#ComputeDiffuseLightness-PSceneLightingContext-">ComputeDiffuseLightness</a></strong>(Context: <a href="BGRASceneTypes.html#PSceneLightingContext">PSceneLightingContext</a>);</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#SetColor-TBGRAPixel-">SetColor</a></strong>(const AValue: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>);</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRASceneTypes.IBGRALight3D.html#SetColor-TBGRAPixel-">SetColor</a></strong>(const AValue: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>);</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#SetColorF-TColorF-">SetColorF</a></strong>(const AValue: <a href="BGRABitmapTypes.html#TColorF">TColorF</a>);</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRASceneTypes.IBGRALight3D.html#SetColorF-TColorF-">SetColorF</a></strong>(const AValue: <a href="BGRABitmapTypes.html#TColorF">TColorF</a>);</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#SetColorInt-TColorInt65536-">SetColorInt</a></strong>(const AValue: <a href="BGRAColorInt.TColorInt65536.html">TColorInt65536</a>);</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRASceneTypes.IBGRALight3D.html#SetColorInt-TColorInt65536-">SetColorInt</a></strong>(const AValue: <a href="BGRAColorInt.TColorInt65536.html">TColorInt65536</a>);</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#SetMinIntensity-single-">SetMinIntensity</a></strong>(const AValue: single);</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRASceneTypes.IBGRALight3D.html#SetMinIntensity-single-">SetMinIntensity</a></strong>(const AValue: single);</code></td>
 </tr>
 </table>
 <span id="PasDoc-Properties"></span><h3 class="summary">Properties</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>property <strong><a href="#Color">Color</a></strong>: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a> read <a href="#GetColor">GetColor</a> write <a href="#SetColor-TBGRAPixel-">SetColor</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRASceneTypes.IBGRALight3D.html#Color">Color</a></strong>: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a> read <a href="BGRASceneTypes.IBGRALight3D.html#GetColor">GetColor</a> write <a href="BGRASceneTypes.IBGRALight3D.html#SetColor-TBGRAPixel-">SetColor</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>property <strong><a href="#ColoredLight">ColoredLight</a></strong>: boolean read <a href="#GetColoredLight">GetColoredLight</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRASceneTypes.IBGRALight3D.html#ColoredLight">ColoredLight</a></strong>: boolean read <a href="BGRASceneTypes.IBGRALight3D.html#GetColoredLight">GetColoredLight</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>property <strong><a href="#ColorF">ColorF</a></strong>: <a href="BGRABitmapTypes.html#TColorF">TColorF</a> read <a href="#GetColorF">GetColorF</a> write <a href="#SetColorF-TColorF-">SetColorF</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRASceneTypes.IBGRALight3D.html#ColorF">ColorF</a></strong>: <a href="BGRABitmapTypes.html#TColorF">TColorF</a> read <a href="BGRASceneTypes.IBGRALight3D.html#GetColorF">GetColorF</a> write <a href="BGRASceneTypes.IBGRALight3D.html#SetColorF-TColorF-">SetColorF</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>property <strong><a href="#ColorInt">ColorInt</a></strong>: <a href="BGRAColorInt.TColorInt65536.html">TColorInt65536</a> read <a href="#GetColorInt">GetColorInt</a> write <a href="#SetColorInt-TColorInt65536-">SetColorInt</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRASceneTypes.IBGRALight3D.html#ColorInt">ColorInt</a></strong>: <a href="BGRAColorInt.TColorInt65536.html">TColorInt65536</a> read <a href="BGRASceneTypes.IBGRALight3D.html#GetColorInt">GetColorInt</a> write <a href="BGRASceneTypes.IBGRALight3D.html#SetColorInt-TColorInt65536-">SetColorInt</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>property <strong><a href="#LightnessF">LightnessF</a></strong>: single read <a href="#GetLightnessF">GetLightnessF</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRASceneTypes.IBGRALight3D.html#LightnessF">LightnessF</a></strong>: single read <a href="BGRASceneTypes.IBGRALight3D.html#GetLightnessF">GetLightnessF</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>property <strong><a href="#MinIntensity">MinIntensity</a></strong>: single read <a href="#GetMinIntensity">GetMinIntensity</a> write <a href="#SetMinIntensity-single-">SetMinIntensity</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>property <strong><a href="BGRASceneTypes.IBGRALight3D.html#MinIntensity">MinIntensity</a></strong>: single read <a href="BGRASceneTypes.IBGRALight3D.html#GetMinIntensity">GetMinIntensity</a> write <a href="BGRASceneTypes.IBGRALight3D.html#SetMinIntensity-single-">SetMinIntensity</a>;</code></td>
 </tr>
 </table>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <h3 class="detail">Methods</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="GetAsObject"></span><code>function <strong>GetAsObject</strong>: TObject;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="GetColor"></span><code>function <strong>GetColor</strong>: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="GetColoredLight"></span><code>function <strong>GetColoredLight</strong>: boolean;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="GetColorF"></span><code>function <strong>GetColorF</strong>: <a href="BGRABitmapTypes.html#TColorF">TColorF</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="GetColorInt"></span><code>function <strong>GetColorInt</strong>: <a href="BGRAColorInt.TColorInt65536.html">TColorInt65536</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="GetLightnessF"></span><code>function <strong>GetLightnessF</strong>: single;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="GetMinIntensity"></span><code>function <strong>GetMinIntensity</strong>: single;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="IsDirectional"></span><code>function <strong>IsDirectional</strong>: boolean;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="ComputeDiffuseAndSpecularColor-PSceneLightingContext-"></span><code>procedure <strong>ComputeDiffuseAndSpecularColor</strong>(Context: <a href="BGRASceneTypes.html#PSceneLightingContext">PSceneLightingContext</a>);</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="ComputeDiffuseColor-PSceneLightingContext-"></span><code>procedure <strong>ComputeDiffuseColor</strong>(Context: <a href="BGRASceneTypes.html#PSceneLightingContext">PSceneLightingContext</a>);</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="ComputeDiffuseLightness-PSceneLightingContext-"></span><code>procedure <strong>ComputeDiffuseLightness</strong>(Context: <a href="BGRASceneTypes.html#PSceneLightingContext">PSceneLightingContext</a>);</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="SetColor-TBGRAPixel-"></span><code>procedure <strong>SetColor</strong>(const AValue: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>);</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="SetColorF-TColorF-"></span><code>procedure <strong>SetColorF</strong>(const AValue: <a href="BGRABitmapTypes.html#TColorF">TColorF</a>);</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="SetColorInt-TColorInt65536-"></span><code>procedure <strong>SetColorInt</strong>(const AValue: <a href="BGRAColorInt.TColorInt65536.html">TColorInt65536</a>);</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="SetMinIntensity-single-"></span><code>procedure <strong>SetMinIntensity</strong>(const AValue: single);</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
 <h3 class="detail">Properties</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="Color"></span><code>property <strong>Color</strong>: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a> read <a href="#GetColor">GetColor</a> write <a href="#SetColor-TBGRAPixel-">SetColor</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="Color"></span><code>property <strong>Color</strong>: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a> read <a href="BGRASceneTypes.IBGRALight3D.html#GetColor">GetColor</a> write <a href="BGRASceneTypes.IBGRALight3D.html#SetColor-TBGRAPixel-">SetColor</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="ColoredLight"></span><code>property <strong>ColoredLight</strong>: boolean read <a href="#GetColoredLight">GetColoredLight</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="ColoredLight"></span><code>property <strong>ColoredLight</strong>: boolean read <a href="BGRASceneTypes.IBGRALight3D.html#GetColoredLight">GetColoredLight</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="ColorF"></span><code>property <strong>ColorF</strong>: <a href="BGRABitmapTypes.html#TColorF">TColorF</a> read <a href="#GetColorF">GetColorF</a> write <a href="#SetColorF-TColorF-">SetColorF</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="ColorF"></span><code>property <strong>ColorF</strong>: <a href="BGRABitmapTypes.html#TColorF">TColorF</a> read <a href="BGRASceneTypes.IBGRALight3D.html#GetColorF">GetColorF</a> write <a href="BGRASceneTypes.IBGRALight3D.html#SetColorF-TColorF-">SetColorF</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="ColorInt"></span><code>property <strong>ColorInt</strong>: <a href="BGRAColorInt.TColorInt65536.html">TColorInt65536</a> read <a href="#GetColorInt">GetColorInt</a> write <a href="#SetColorInt-TColorInt65536-">SetColorInt</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="ColorInt"></span><code>property <strong>ColorInt</strong>: <a href="BGRAColorInt.TColorInt65536.html">TColorInt65536</a> read <a href="BGRASceneTypes.IBGRALight3D.html#GetColorInt">GetColorInt</a> write <a href="BGRASceneTypes.IBGRALight3D.html#SetColorInt-TColorInt65536-">SetColorInt</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="LightnessF"></span><code>property <strong>LightnessF</strong>: single read <a href="#GetLightnessF">GetLightnessF</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="LightnessF"></span><code>property <strong>LightnessF</strong>: single read <a href="BGRASceneTypes.IBGRALight3D.html#GetLightnessF">GetLightnessF</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="MinIntensity"></span><code>property <strong>MinIntensity</strong>: single read <a href="#GetMinIntensity">GetMinIntensity</a> write <a href="#SetMinIntensity-single-">SetMinIntensity</a>;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="MinIntensity"></span><code>property <strong>MinIntensity</strong>: single read <a href="BGRASceneTypes.IBGRALight3D.html#GetMinIntensity">GetMinIntensity</a> write <a href="BGRASceneTypes.IBGRALight3D.html#SetMinIntensity-single-">SetMinIntensity</a>;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-</div></div></body></html>
+</div></main>
+</body></html>

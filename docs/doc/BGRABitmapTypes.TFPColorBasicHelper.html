@@ -6,80 +6,80 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
 <span id="TFPColorBasicHelper"></span><h1 class="cio">Record TFPColorBasicHelper</h1>
 <div class="sections">
-<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section">Hierarchy</div><div class="one_section">Fields</div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div><div class="one_section">Properties</div></div>
+<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div></div>
 <span id="PasDoc-Description"></span><h2 class="unit">Unit</h2>
 <p class="unitlink">
 <a href="BGRABitmapTypes.html">BGRABitmapTypes</a></p>
 <h2 class="declaration">Declaration</h2>
 <p class="declaration">
 <code>type TFPColorBasicHelper = record helper for TFPColor</code></p>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <p>
 Helper for basic conversions of TFPColor</p>
 <h2 class="overview">Overview</h2>
 <span id="PasDoc-Methods"></span><h3 class="summary">Methods</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#ToBGRAPixel">ToBGRAPixel</a></strong>: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRABitmapTypes.TFPColorBasicHelper.html#ToBGRAPixel">ToBGRAPixel</a></strong>: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#ToColor">ToColor</a></strong>: <a href="BGRAGraphics.html#TColor">TColor</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRABitmapTypes.TFPColorBasicHelper.html#ToColor">ToColor</a></strong>: <a href="BGRAGraphics.html#TColor">TColor</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#ToExpanded-boolean-">ToExpanded</a></strong>(AGammaExpansion: boolean = true): <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRABitmapTypes.TFPColorBasicHelper.html#ToExpanded-boolean-">ToExpanded</a></strong>(AGammaExpansion: boolean = true): <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#ToGSBAPixel-boolean-">ToGSBAPixel</a></strong>(AGammaExpansion: boolean = true): <a href="BGRABitmapTypes.TGSBAPixel.html">TGSBAPixel</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRABitmapTypes.TFPColorBasicHelper.html#ToGSBAPixel-boolean-">ToGSBAPixel</a></strong>(AGammaExpansion: boolean = true): <a href="BGRABitmapTypes.TGSBAPixel.html">TGSBAPixel</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#ToHSLAPixel-boolean-">ToHSLAPixel</a></strong>(AGammaExpansion: boolean = true): <a href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a>;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRABitmapTypes.TFPColorBasicHelper.html#ToHSLAPixel-boolean-">ToHSLAPixel</a></strong>(AGammaExpansion: boolean = true): <a href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a>;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#FromBGRAPixel-TBGRAPixel-">FromBGRAPixel</a></strong>(AValue: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>);</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRABitmapTypes.TFPColorBasicHelper.html#FromBGRAPixel-TBGRAPixel-">FromBGRAPixel</a></strong>(AValue: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>);</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#FromColor-TColor-">FromColor</a></strong>(const AValue: <a href="BGRAGraphics.html#TColor">TColor</a>);</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRABitmapTypes.TFPColorBasicHelper.html#FromColor-TColor-">FromColor</a></strong>(const AValue: <a href="BGRAGraphics.html#TColor">TColor</a>);</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#FromExpanded-TExpandedPixel-boolean-">FromExpanded</a></strong>(const AValue: <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; AGammaCompression: boolean = true);</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRABitmapTypes.TFPColorBasicHelper.html#FromExpanded-TExpandedPixel-boolean-">FromExpanded</a></strong>(const AValue: <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; AGammaCompression: boolean = true);</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#FromGSBAPixel-THSLAPixel-boolean-">FromGSBAPixel</a></strong>(const AValue: <a href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a>; AGammaCompression: boolean = true); overload;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRABitmapTypes.TFPColorBasicHelper.html#FromGSBAPixel-TGSBAPixel-boolean-">FromGSBAPixel</a></strong>(const AValue: <a href="BGRABitmapTypes.TGSBAPixel.html">TGSBAPixel</a>; AGammaCompression: boolean = true); overload;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#FromGSBAPixel-TGSBAPixel-boolean-">FromGSBAPixel</a></strong>(const AValue: <a href="BGRABitmapTypes.TGSBAPixel.html">TGSBAPixel</a>; AGammaCompression: boolean = true); overload;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRABitmapTypes.TFPColorBasicHelper.html#FromGSBAPixel-THSLAPixel-boolean-">FromGSBAPixel</a></strong>(const AValue: <a href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a>; AGammaCompression: boolean = true); overload;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#FromHSLAPixel-THSLAPixel-boolean-">FromHSLAPixel</a></strong>(const AValue: <a href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a>; AGammaCompression: boolean = true);</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRABitmapTypes.TFPColorBasicHelper.html#FromHSLAPixel-THSLAPixel-boolean-">FromHSLAPixel</a></strong>(const AValue: <a href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a>; AGammaCompression: boolean = true);</code></td>
 </tr>
 </table>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <h3 class="detail">Methods</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="ToBGRAPixel"></span><code>function <strong>ToBGRAPixel</strong>: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>;</code></td>
 </tr>
 <tr><td colspan="2">
@@ -87,9 +87,9 @@ Helper for basic conversions of TFPColor</p>
 Converts to <a class="normal" href="BGRAGraphics.html#TColor">TColor</a> (8-bit)</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="ToColor"></span><code>function <strong>ToColor</strong>: <a href="BGRAGraphics.html#TColor">TColor</a>;</code></td>
 </tr>
 <tr><td colspan="2">
@@ -97,9 +97,9 @@ Converts to <a class="normal" href="BGRAGraphics.html#TColor">TColor</a> (8-bit)
 Converts to <a class="normal" href="BGRAGraphics.html#TColor">TColor</a> (8-bit without alpha)</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="ToExpanded-boolean-"></span><code>function <strong>ToExpanded</strong>(AGammaExpansion: boolean = true): <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>;</code></td>
 </tr>
 <tr><td colspan="2">
@@ -107,9 +107,9 @@ Converts to <a class="normal" href="BGRAGraphics.html#TColor">TColor</a> (8-bit 
 Converts to <a class="normal" href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a> (linear)</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="ToGSBAPixel-boolean-"></span><code>function <strong>ToGSBAPixel</strong>(AGammaExpansion: boolean = true): <a href="BGRABitmapTypes.TGSBAPixel.html">TGSBAPixel</a>;</code></td>
 </tr>
 <tr><td colspan="2">
@@ -117,9 +117,9 @@ Converts to <a class="normal" href="BGRABitmapTypes.TExpandedPixel.html">TExpand
 Converts to <a class="normal" href="BGRABitmapTypes.TGSBAPixel.html">TGSBAPixel</a> (linear)</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="ToHSLAPixel-boolean-"></span><code>function <strong>ToHSLAPixel</strong>(AGammaExpansion: boolean = true): <a href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a>;</code></td>
 </tr>
 <tr><td colspan="2">
@@ -127,9 +127,9 @@ Converts to <a class="normal" href="BGRABitmapTypes.TGSBAPixel.html">TGSBAPixel<
 Converts to <a class="normal" href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a> (linear)</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="FromBGRAPixel-TBGRAPixel-"></span><code>procedure <strong>FromBGRAPixel</strong>(AValue: <a href="BGRABitmapTypes.TBGRAPixel.html">TBGRAPixel</a>);</code></td>
 </tr>
 <tr><td colspan="2">
@@ -137,9 +137,9 @@ Converts to <a class="normal" href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel<
 Converts from <a class="normal" href="BGRAGraphics.html#TColor">TColor</a> (8-bit)</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="FromColor-TColor-"></span><code>procedure <strong>FromColor</strong>(const AValue: <a href="BGRAGraphics.html#TColor">TColor</a>);</code></td>
 </tr>
 <tr><td colspan="2">
@@ -147,9 +147,9 @@ Converts from <a class="normal" href="BGRAGraphics.html#TColor">TColor</a> (8-bi
 Converts from <a class="normal" href="BGRAGraphics.html#TColor">TColor</a> (8-bit without alpha)</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="FromExpanded-TExpandedPixel-boolean-"></span><code>procedure <strong>FromExpanded</strong>(const AValue: <a href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a>; AGammaCompression: boolean = true);</code></td>
 </tr>
 <tr><td colspan="2">
@@ -157,19 +157,9 @@ Converts from <a class="normal" href="BGRAGraphics.html#TColor">TColor</a> (8-bi
 Converts from <a class="normal" href="BGRABitmapTypes.TExpandedPixel.html">TExpandedPixel</a> (linear)</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="FromGSBAPixel-THSLAPixel-boolean-"></span><code>procedure <strong>FromGSBAPixel</strong>(const AValue: <a href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a>; AGammaCompression: boolean = true); overload;</code></td>
-</tr>
-<tr><td colspan="2">
-<p>
-Converts from <a class="normal" href="BGRABitmapTypes.TGSBAPixel.html">TGSBAPixel</a> (linear) assuming the <a class="normal" href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a> record contains GSBA colorspace</p>
-</td></tr>
-</table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="FromGSBAPixel-TGSBAPixel-boolean-"></span><code>procedure <strong>FromGSBAPixel</strong>(const AValue: <a href="BGRABitmapTypes.TGSBAPixel.html">TGSBAPixel</a>; AGammaCompression: boolean = true); overload;</code></td>
 </tr>
 <tr><td colspan="2">
@@ -177,9 +167,19 @@ Converts from <a class="normal" href="BGRABitmapTypes.TGSBAPixel.html">TGSBAPixe
 Converts from <a class="normal" href="BGRABitmapTypes.TGSBAPixel.html">TGSBAPixel</a> (linear)</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="FromGSBAPixel-THSLAPixel-boolean-"></span><code>procedure <strong>FromGSBAPixel</strong>(const AValue: <a href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a>; AGammaCompression: boolean = true); overload;</code></td>
+</tr>
+<tr><td colspan="2">
+<p>
+Converts from <a class="normal" href="BGRABitmapTypes.TGSBAPixel.html">TGSBAPixel</a> (linear) assuming the <a class="normal" href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a> record contains GSBA colorspace</p>
+</td></tr>
+</table>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="FromHSLAPixel-THSLAPixel-boolean-"></span><code>procedure <strong>FromHSLAPixel</strong>(const AValue: <a href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a>; AGammaCompression: boolean = true);</code></td>
 </tr>
 <tr><td colspan="2">
@@ -187,4 +187,5 @@ Converts from <a class="normal" href="BGRABitmapTypes.TGSBAPixel.html">TGSBAPixe
 Converts from <a class="normal" href="BGRABitmapTypes.THSLAPixel.html">THSLAPixel</a> (linear)</p>
 </td></tr>
 </table>
-</div></div></body></html>
+</div></main>
+</body></html>

@@ -6,23 +6,24 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
 <span id="TGlyphCursorUtf8"></span><h1 class="cio">Record TGlyphCursorUtf8</h1>
 <div class="sections">
-<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section">Hierarchy</div><div class="one_section">Fields</div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div><div class="one_section">Properties</div></div>
+<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div></div>
 <span id="PasDoc-Description"></span><h2 class="unit">Unit</h2>
 <p class="unitlink">
 <a href="BGRAUTF8.html">BGRAUTF8</a></p>
 <h2 class="declaration">Declaration</h2>
 <p class="declaration">
 <code>type TGlyphCursorUtf8 = record</code></p>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <p>
 Cursor to go through a UTF8 text glyph by glyph.</p>
@@ -34,7 +35,7 @@ Cursor to go through a UTF8 text glyph by glyph.</p>
 <p>Example drawing wavy text using <code>TGlyphCursorUtf8</code> on a <a class="normal" href="BGRACanvas2D.TBGRACanvas2D.html">TBGRACanvas2D</a>: </p>
 
 <pre class="longcode">
-<span class="pascal_keyword">uses</span> ..., BGRAUTF8, BGRACanvas2D;
+<span class="pascal_keyword">uses</span> ..., BGRAUTF8, BGRAClasses, BGRACanvas2D;
 
 <span class="pascal_keyword">procedure</span> WavyText(ctx: TBGRACanvas2D; AText: <span class="pascal_keyword">string</span>; X,Y,
   AWavePosDeg, AWaveStepDeg, AWaveSize: single);
@@ -51,8 +52,8 @@ Cursor to go through a UTF8 text glyph by glyph.</p>
     <span class="pascal_keyword">else</span>
       glyphText := glyph.GlyphUtf8;
     ctx.fillText(glyphText, x,y + AWaveSize*Sin(AWavePosDeg*Pi/<span class="pascal_numeric">180</span>));
-    x += ctx.measureText(glyphText).width;
-    AWavePosDeg += AWaveStepDeg;
+    IncF(x, ctx.measureText(glyphText).width);
+    IncF(AWavePosDeg, AWaveStepDeg);
   <span class="pascal_keyword">end</span>;
 <span class="pascal_keyword">end</span>;</pre>
 
@@ -60,29 +61,28 @@ Cursor to go through a UTF8 text glyph by glyph.</p>
 <h2 class="overview">Overview</h2>
 <span id="PasDoc-Methods"></span><h3 class="summary">Methods</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#EndOfString">EndOfString</a></strong>: boolean;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAUTF8.TGlyphCursorUtf8.html#EndOfString">EndOfString</a></strong>: boolean;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>function <strong><a href="#GetNextGlyph">GetNextGlyph</a></strong>: <a href="BGRAUTF8.TGlyphUtf8.html">TGlyphUtf8</a>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>function <strong><a href="BGRAUTF8.TGlyphCursorUtf8.html#GetNextGlyph">GetNextGlyph</a></strong>: <a href="BGRAUTF8.TGlyphUtf8.html">TGlyphUtf8</a>;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>class function <strong><a href="#New-string-TFontBidiMode-">New</a></strong>(const textUTF8: string; ABidiMode: <a href="BGRAUnicode.html#TFontBidiMode">TFontBidiMode</a>): <a href="BGRAUTF8.TGlyphCursorUtf8.html">TGlyphCursorUtf8</a>; static;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>class function <strong><a href="BGRAUTF8.TGlyphCursorUtf8.html#New-string-TFontBidiMode-">New</a></strong>(const textUTF8: string; ABidiMode: <a href="BGRAUnicode.html#TFontBidiMode">TFontBidiMode</a>): <a href="BGRAUTF8.TGlyphCursorUtf8.html">TGlyphCursorUtf8</a>; static;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>procedure <strong><a href="#Rewind">Rewind</a></strong>;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>procedure <strong><a href="BGRAUTF8.TGlyphCursorUtf8.html#Rewind">Rewind</a></strong>;</code></td>
 </tr>
 </table>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <h3 class="detail">Methods</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="EndOfString"></span><code>function <strong>EndOfString</strong>: boolean;</code></td>
 </tr>
 <tr><td colspan="2">
@@ -90,9 +90,9 @@ Cursor to go through a UTF8 text glyph by glyph.</p>
 Indicate whether the end of the string has bee reached</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="GetNextGlyph"></span><code>function <strong>GetNextGlyph</strong>: <a href="BGRAUTF8.TGlyphUtf8.html">TGlyphUtf8</a>;</code></td>
 </tr>
 <tr><td colspan="2">
@@ -100,9 +100,9 @@ Indicate whether the end of the string has bee reached</p>
 Advance and retrieve the next glyph</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="New-string-TFontBidiMode-"></span><code>class function <strong>New</strong>(const textUTF8: string; ABidiMode: <a href="BGRAUnicode.html#TFontBidiMode">TFontBidiMode</a>): <a href="BGRAUTF8.TGlyphCursorUtf8.html">TGlyphCursorUtf8</a>; static;</code></td>
 </tr>
 <tr><td colspan="2">
@@ -110,9 +110,9 @@ Advance and retrieve the next glyph</p>
 Initialize a record with the given parameters</p>
 </td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="Rewind"></span><code>procedure <strong>Rewind</strong>;</code></td>
 </tr>
 <tr><td colspan="2">
@@ -120,4 +120,5 @@ Initialize a record with the given parameters</p>
 <a class="normal" href="introduction.html#Start">Start</a> all over again from the first character</p>
 </td></tr>
 </table>
-</div></div></body></html>
+</div></main>
+</body></html>

@@ -6,30 +6,31 @@
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="tipuesearch/tipuesearch.css">
 
-<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=4">
+<link rel="StyleSheet" type="text/css" href="pasdoc.css?v=5">
 </head>
 <body>
-<div class="container"><div class="navigation">
-<h2><a href="index.html">Getting started</a></h2><ul><li><a href="AllUnits.html">Units</a></li><li><a href="ClassHierarchy.html">Class Hierarchy</a></li><li><a href="AllClasses.html">Structures</a></li><li><a href="AllTypes.html">Types</a></li><li><a href="AllVariables.html">Variables</a></li><li><a href="AllConstants.html">Constants</a></li><li><a href="AllFunctions.html">Functions and Procedures</a></li><li><a href="AllIdentifiers.html">All Identifiers</a></li><li><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
+<div class="navigation">
+<h2><a href="index.html">Getting started</a></h2><ul class="nav flex-column px-3"><li class="nav-item"><a class="nav-link px-2 py-1" href="AllUnits.html">Units</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="ClassHierarchy.html">Class Hierarchy</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllClasses.html">Classes, Interfaces, Objects and Records</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllTypes.html">Types</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllVariables.html">Variables</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllConstants.html">Constants</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllFunctions.html">Functions and Procedures</a></li><li class="nav-item"><a class="nav-link px-2 py-1" href="AllIdentifiers.html">Identifiers</a></li><li class="nav-item pt-2 px-2"><form class="search-form" action="tipue_results.html"><div class="search-input"><input type="text" name="q" id="tipue_search_input" pattern=".{1,}" title="At least 1 characters" required><div class="search-button"><input type="button" id="tipue_search_button" onclick="this.form.submit();"></div></div></form>
 <div style="clear: both"></div>
-</li></ul></div><div class="content">
+</li></ul></div>
+<main class="pasdoc-content content">
+<div class="container-fluid py-3 px-4">
 <span id="ColorspaceCollection"></span><h1 class="cio">Class ColorspaceCollection</h1>
 <div class="sections">
-<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section">Fields</div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div><div class="one_section">Properties</div></div>
+<div class="one_section"><a class="section" href="#PasDoc-Description">Description</a></div><div class="one_section"><a class="section" href="#PasDoc-Hierarchy">Hierarchy</a></div><div class="one_section"><a class="section" href="#PasDoc-Methods">Methods</a></div></div>
 <span id="PasDoc-Description"></span><h2 class="unit">Unit</h2>
 <p class="unitlink">
 <a href="BGRABitmapTypes.html">BGRABitmapTypes</a></p>
 <h2 class="declaration">Declaration</h2>
 <p class="declaration">
 <code>type ColorspaceCollection = class(TObject)</code></p>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <p>
 The collection of all colorspaces and conversions between them.</p>
 <p>
 
 
-<p>Colorspaces are derived from <a class="normal" href="BGRABitmapTypes.TCustomColorspace.html">TCustomColorspace</a> type. Conversions are of TColorspaceConvertArrayProc type.
+<p>Colorspaces are derived from <a class="normal" href="BGRABitmapTypes.TCustomColorspace.html">TCustomColorspace</a> type. Conversions are of <a class="normal" href="BGRABitmapTypes.html#TColorspaceConvertArrayProc">TColorspaceConvertArrayProc</a> type.
 
 <p>There may not be a direct conversion between two colorspaces. In this case, the conversion is bridged with an intermediate colorspace.</p>
 <span id="PasDoc-Hierarchy"></span><h2 class="hierarchy">Hierarchy</h2>
@@ -37,92 +38,92 @@ The collection of all colorspaces and conversions between them.</p>
 <li class="thisitem">ColorspaceCollection</li></ul><h2 class="overview">Overview</h2>
 <span id="PasDoc-Methods"></span><h3 class="summary">Methods</h3>
 <table class="summary wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>class function <strong><a href="#GetBridgedConversion-TColorspaceAny-TColorspaceAny-">GetBridgedConversion</a></strong>(ASource: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; ADest: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>): <a href="BGRABitmapTypes.TBridgedConversion.html">TBridgedConversion</a>; static;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>class function <strong><a href="BGRABitmapTypes.ColorspaceCollection.html#GetBridgedConversion-TColorspaceAny-TColorspaceAny-">GetBridgedConversion</a></strong>(ASource: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; ADest: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>): <a href="BGRABitmapTypes.TBridgedConversion.html">TBridgedConversion</a>; static;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>class function <strong><a href="#GetCount">GetCount</a></strong>: integer; static;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>class function <strong><a href="BGRABitmapTypes.ColorspaceCollection.html#GetCount">GetCount</a></strong>: integer; static;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>class function <strong><a href="#GetDirectConversion-TColorspaceAny-TColorspaceAny-">GetDirectConversion</a></strong>(ASource: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; ADest: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>): TColorspaceConvertArrayProc; static;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>class function <strong><a href="BGRABitmapTypes.ColorspaceCollection.html#GetDirectConversion-TColorspaceAny-TColorspaceAny-">GetDirectConversion</a></strong>(ASource: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; ADest: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>): <a href="BGRABitmapTypes.html#TColorspaceConvertArrayProc">TColorspaceConvertArrayProc</a>; static;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>class function <strong><a href="#GetItem-integer-">GetItem</a></strong>(AIndex: integer): <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; static;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>class function <strong><a href="BGRABitmapTypes.ColorspaceCollection.html#GetItem-integer-">GetItem</a></strong>(AIndex: integer): <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; static;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>class function <strong><a href="#IndexOf-TColorspaceAny-">IndexOf</a></strong>(AColorspace: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>): integer; static;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>class function <strong><a href="BGRABitmapTypes.ColorspaceCollection.html#IndexOf-TColorspaceAny-">IndexOf</a></strong>(AColorspace: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>): integer; static;</code></td>
 </tr>
-<tr class="list2">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>class procedure <strong><a href="#Add-TColorspaceAny-">Add</a></strong>(AColorspace: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>); static;</code></td>
+<tr class="list2 visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>class procedure <strong><a href="BGRABitmapTypes.ColorspaceCollection.html#Add-TColorspaceAny-">Add</a></strong>(AColorspace: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>); static;</code></td>
 </tr>
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><code>class procedure <strong><a href="#AddConversion-TColorspaceAny-TColorspaceAny-TColorspaceConvertArrayProc-">AddConversion</a></strong>(ASource: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; ADest: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; AConversion: TColorspaceConvertArrayProc); static;</code></td>
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><code>class procedure <strong><a href="BGRABitmapTypes.ColorspaceCollection.html#AddConversion-TColorspaceAny-TColorspaceAny-TColorspaceConvertArrayProc-">AddConversion</a></strong>(ASource: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; ADest: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; AConversion: <a href="BGRABitmapTypes.html#TColorspaceConvertArrayProc">TColorspaceConvertArrayProc</a>); static;</code></td>
 </tr>
 </table>
-<script type="text/javascript" src="navigation.js"></script>
 <h2 class="description">Description</h2>
 <h3 class="detail">Methods</h3>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="GetBridgedConversion-TColorspaceAny-TColorspaceAny-"></span><code>class function <strong>GetBridgedConversion</strong>(ASource: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; ADest: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>): <a href="BGRABitmapTypes.TBridgedConversion.html">TBridgedConversion</a>; static;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="GetCount"></span><code>class function <strong>GetCount</strong>: integer; static;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="GetDirectConversion-TColorspaceAny-TColorspaceAny-"></span><code>class function <strong>GetDirectConversion</strong>(ASource: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; ADest: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>): TColorspaceConvertArrayProc; static;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="GetDirectConversion-TColorspaceAny-TColorspaceAny-"></span><code>class function <strong>GetDirectConversion</strong>(ASource: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; ADest: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>): <a href="BGRABitmapTypes.html#TColorspaceConvertArrayProc">TColorspaceConvertArrayProc</a>; static;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="GetItem-integer-"></span><code>class function <strong>GetItem</strong>(AIndex: integer): <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; static;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="IndexOf-TColorspaceAny-"></span><code>class function <strong>IndexOf</strong>(AColorspace: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>): integer; static;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
 <td class="itemcode"><span id="Add-TColorspaceAny-"></span><code>class procedure <strong>Add</strong>(AColorspace: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>); static;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-<table class="detail wide_list">
-<tr class="list">
-<td class="visibility"><a href="legend.html"><img  src="public.gif" alt="Public" title="Public"></a></td>
-<td class="itemcode"><span id="AddConversion-TColorspaceAny-TColorspaceAny-TColorspaceConvertArrayProc-"></span><code>class procedure <strong>AddConversion</strong>(ASource: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; ADest: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; AConversion: TColorspaceConvertArrayProc); static;</code></td>
+<table class="detail visibility-public wide_list">
+<tr class="list visibility-public">
+<td class="visibility"><span class="badge vis-public">Public</span></td>
+<td class="itemcode"><span id="AddConversion-TColorspaceAny-TColorspaceAny-TColorspaceConvertArrayProc-"></span><code>class procedure <strong>AddConversion</strong>(ASource: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; ADest: <a href="BGRABitmapTypes.html#TColorspaceAny">TColorspaceAny</a>; AConversion: <a href="BGRABitmapTypes.html#TColorspaceConvertArrayProc">TColorspaceConvertArrayProc</a>); static;</code></td>
 </tr>
 <tr><td colspan="2">
 <p class="nodescription">This item has no description.</p></td></tr>
 </table>
-</div></div></body></html>
+</div></main>
+</body></html>
