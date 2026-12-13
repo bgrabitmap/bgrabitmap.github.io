@@ -8,8 +8,7 @@ program transparency;
 
 uses
   {$IFDEF UNIX}cthreads, cwstring,{$ENDIF}
-  Classes, SysUtils, BGRABitmap, BGRABitmapTypes, BGRAGrayscaleMask,
-  BGRAGradientScanner;
+  Classes, SysUtils, BGRABitmap, BGRABitmapTypes, BGRAGrayscaleMask;
 
 const
   ImageWidth = 360;
@@ -41,7 +40,6 @@ end;
 procedure DrawFade(bmp: TBGRABitmap);
 var
   mask: TGrayscaleMask;
-  gradient: TBGRAGradientScanner;
   i: integer;
 begin
   // an opaque picture
@@ -52,12 +50,12 @@ begin
     bmp.FillEllipseAntialias(30 + i * 50, 110 + 40 * sin(i), 22, 22,
       BGRA(255, 255, 255, 120));
 
-  // the mask, one byte per pixel: white is kept, black becomes transparent
+  // the mask, one byte per pixel: 255 is kept, 0 becomes transparent,
+  // values in between are a linear opacity
   mask := TGrayscaleMask.Create(bmp.Width, bmp.Height);
-  gradient := TBGRAGradientScanner.Create(BGRAWhite, BGRABlack, gtRadial,
+  mask.GradientFill(0, 0, mask.Width, mask.Height,
+    TByteMask.New(255), TByteMask.New(0), gtRadial,
     PointF(180, 110), PointF(360, 110));
-  mask.Fill(gradient, dmSet);
-  gradient.Free;
   bmp.ApplyMask(mask);
   mask.Free;
 end;
